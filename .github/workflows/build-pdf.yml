@@ -1,0 +1,54 @@
+name: Build SSC 2027 PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "book/**"
+      - "scripts/**"
+      - "requirements.txt"
+      - ".github/workflows/build-pdf.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-ssc-pdf
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Bengali fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-core
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Generate PDF
+        run: python scripts/build_book.py
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SSC-2027-Suggestion-PDF
+          path: dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
+          if-no-files-found: error
+          retention-days: 90
+      - name: Commit generated PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
+          if git diff --cached --quiet; then
+            echo "PDF is already up to date"
+          else
+            git commit -m "Build downloadable SSC 2027 suggestion PDF"
+            git push
+          fi
