@@ -272,3 +272,34 @@ ExaminerPro-র প্রকাশিত chapter-tag summary থেকে নি
 - **জীববিজ্ঞান:** খাদ্য-পুষ্টি-পরিপাক ৫, গ্যাসীয় বিনিময় ৪, চলন ৪, জীবনপাঠ ৩, জীবকোষ ও টিস্যু ৩, কোষ বিভাজন ৩, জীবে পরিবহণ ৩, সমন্বয় ৩, প্রজনন ৩, বংশগতি ৩, জীবনীশক্তি ২, রেচন ২, জীবের পরিবেশ ২, জীবপ্রযুক্তি ১।
 
 **২০২৩–২০২৫-এর তুলনা:** কয়েকটি অধ্যায় একাধিক বছরে ফিরে এসেছে, কিন্তু এই তালিকা এখনো ঢাকা বোর্ড-কেন্দ্রিক। একই অধ্যায়ের প্রশ্ন-উপপ্রশ্নের ট্যাগ-সংখ্যা একক প্রশ্নসংখ্যা নয়। চূড়ান্ত দশ-বছরের frequency তৈরির আগে সব রেকর্ড একই chapter taxonomy-তে map করে duplicate এবং multi-chapter CQ আলাদা করতে হবে।
+
+
+## ১৭. বাংলা ও ইংরেজি পত্র: উৎস-ইনভেন্টরি ও প্রশ্নপ্যাটার্ন যাচাই
+
+বিজ্ঞান/গণিতের মতো বাংলা ও ইংরেজির জন্য এক জায়গায় ২০১৬–২০২৫-এর সম্পূর্ণ, উন্মুক্ত, একই-ফরম্যাটের chapter-frequency table পাওয়া যায়নি। আলাদা প্রশ্নব্যাংক, PDF এবং গাইড-আর্কাইভে ছড়িয়ে থাকা তথ্য থেকে নিচের রেকর্ডগুলো যাচাই করা হয়েছে:
+
+- **বাংলা ১ম:** Proyash-এ ঢাকা বোর্ড ২০১৬, ২০১৭ ও ২০১৯-এর ৪০/৪১টি প্রশ্নের রেকর্ড দেখা যায়; ২০২০-এর প্রশ্ন অন্য আর্কাইভেও পাওয়া যায়। ২০১৭-এর কিছু অংশ login-gated। ২০১৮ সালের Proyash all-board archive-এ বাংলা ১ম পত্র তালিকাভুক্ত।
+- **বাংলা ২য়:** ২০১৭ সালের ঢাকা বোর্ড প্রশ্নের পূর্ণ পাঠ PDF/প্রশ্নসংকলনে পাওয়া গেছে; ২০১৮ সালের Proyash archive-এ বাংলা ২য় পত্র তালিকাভুক্ত; ২০২৫-এর MCQ প্রশ্নব্যাংকে ব্যাকরণ-ট্যাগ দেখা গেছে। ২০১৬–২০২৫-এর সব বছরের একই ধরনের question-level count এখনো প্রতিষ্ঠিত নয়।
+- **English 1st:** ২০১৭ ঢাকা বোর্ডের PDF-এ reading comprehension, MCQ, short answer, flow chart, summary ও writing task দেখা যায়। Proyash-এ ২০১৯, ২০২০ ও ২০২২-এর ঢাকা বোর্ড পৃষ্ঠা পাওয়া গেছে; ২০২২-এর প্রশ্ন ৫০ নম্বরের reduced-format paper হিসেবে চিহ্নিত। ২০২০-এও ১২টি প্রশ্ন-আইটেমের platform listing দেখা যায়।
+- **English 2nd:** ২০১৬ ঢাকা বোর্ডের grammar/composition PDF এবং ২০১৭-এর পূর্ণ প্রশ্নপত্র পাওয়া গেছে; ২০১৮ combined-board paper এবং ২০১৯/২০২০-এর task samples গাইড-আর্কাইভে আছে। ২০২৫ প্রশ্নব্যাংকে gap filling, suitable words, sentence making, right form of verbs, narration ও transformation-এর task format দেখা গেছে।
+
+**এ পর্যায়ে বাংলা/ইংরেজির দশ-বছরের অধ্যায়-ফ্রিকোয়েন্সি গণনা সম্পূর্ণ বলা যাবে না।** বিশেষত ২০২১ সালে বাংলা/ইংরেজি/সাধারণ গণিতের নিয়মিত পরীক্ষা হয়নি; ওই বছরের কোনো third-party archive record থাকলে তা মূল প্রশ্নপত্র ছাড়া গণনায় ঢুকবে না। ২০২২-এর বাংলা/ইংরেজি/গণিতকে reduced-syllabus year হিসেবে আলাদা রাখতে হবে।
+
+**ভাষা-পত্রের উৎস:**
+- Proyash all-board archive: https://proyash.study/past-questions/ssc/all-board
+- Proyash Dhaka 2016 Bangla 1st: https://proyash.study/past-questions/ssc/dhaka-board/2016/ssc-bangla-1st
+- Proyash Dhaka 2017 Bangla 1st: https://proyash.study/past-questions/ssc/dhaka-board/2017/ssc-bangla-1st
+- Proyash Dhaka 2019 Bangla 1st: https://proyash.study/past-questions/ssc/dhaka-board/2019/ssc-bangla-1st
+- Somadhan Dhaka 2020 Bangla 1st: https://somadhan.app/board-questions/ssc/dhaka/2020/বাংলা-১ম-পত্র
+- Dhaka 2017 English 1st PDF: https://teachingbd24.wordpress.com/wp-content/uploads/2017/10/english-1st-paper-question-2017-dhaka-board.pdf
+- Dhaka 2017 English 2nd PDF: https://teachingbd247.wordpress.com/wp-content/uploads/2019/11/ssc-english-2nd-paper-question-2017-dhaka-board.pdf
+- Dhaka 2016 English 2nd: https://nctbguide.online/ssc/board-questions/dhaka-board-2016/english-2nd/
+- Proyash Dhaka 2019 English 1st: https://proyash.study/past-questions/ssc/dhaka-board/2019/ssc-english-1st
+- Proyash Dhaka 2020 English 1st: https://proyash.study/past-questions/ssc/dhaka-board/2020/ssc-english-1st
+- Proyash Dhaka 2022 English 1st: https://proyash.study/past-questions/ssc/dhaka-board/2022/ssc-english-1st
+
+## ১৮. বর্তমান পূর্ণতা-পরীক্ষা (সৎ অগ্রগতি প্রতিবেদন)
+
+এই পর্যায়ে ঢাকা বোর্ডের বিজ্ঞান ও সাধারণ গণিতের ২০১৬–২০২৫ আর্কাইভের বড় অংশের year-level chapter-tag summary সংগ্রহ করা হয়েছে; ২০২১ সালের সীমিত সিলেবাস এবং ২০২২ সালের সংক্ষিপ্ত সিলেবাস আলাদা করা হয়েছে। বাংলা/ইংরেজি পত্রের জন্য বিভিন্ন বছরের প্রশ্ন-উৎস পাওয়া গেলেও সব বছরের পূর্ণ প্রশ্ন-স্তরের extraction ও পুনরাবৃত্তি-গণনা এখনো অসম্পূর্ণ। অন্য আটটি সাধারণ শিক্ষা বোর্ডের সব বিষয়/বছরের প্রশ্ন একই মানে যাচাই করাও বাকি।
+
+অতএব এই নথি এখনো **প্রাথমিক/আংশিক নিরীক্ষা**; “সম্পূর্ণ ১০ বছরের সব বোর্ডের প্রশ্ন গণনা শেষ” এমন দাবি করা হচ্ছে না। পরবর্তী পর্যায়ে প্রতি বোর্ড-সাল-পত্রের raw question ledger তৈরি, question fingerprint দিয়ে duplicate detection, CQ subpart normalization এবং ২০২৭ NCTB syllabus mapping সম্পন্ন না হওয়া পর্যন্ত final ranking বা recurrence percentage প্রকাশ করা যাবে না।
