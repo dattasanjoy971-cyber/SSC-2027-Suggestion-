@@ -1,3 +1,15 @@
 subject,year,board_or_institution,paper,chapter,question_type,page_or_question,url,verification_status,notes
-all,2027,NCTB,official_syllabus,all,official_guideline,,https://bkhsl.edu.bd/uploads/file_uploads/ssc_exam_2027.pdf,official_document,Controlling syllabus and marks distribution
+all,2027,NCTB,official_syllabus,all,official_guideline,,https://bkhsl.edu.bd/uploads/file_uploads/ssc_exam_2027.pdf,official_document,Controlling syllabus and marks distribution; recheck latest official notice
 all,,Dhaka Education Board,setter_moderator_manual,all,question_setting_guidance,,https://dhakaeducationboard.gov.bd/index.php/site/cms/24590,official_source,Guidance not past exam papers
+all,2015-2025,Proyash,all_board_archive,all,MCQ_archive,,https://proyash.study/past-questions/ssc/all-board,archive_index,Index reports 2504 MCQs; individual question metadata must be verified before use
+all,,Satt Academy,board_question_bank,all,question_bank,,https://sattacademy.com/board-exams/নবম-দশম-শ্রেণি-মাধ্যমিক,archive_index,Use filters to record exact year board subject and question
+all,,Somadhan,board_questions,all,question_archive,,https://somadhan.app/board-questions,archive_index,Individual question and answer must be checked
+English 1st/2nd,2026,Nobodoot,school_college_test_papers,all,test_paper,184-page PDF,https://www.nobodoot.com/index.php/downloads,download_index,English 2026 test paper collection; institution and page required per item
+General Mathematics,2026,Nobodoot,school_college_test_papers,all,test_paper,31-page PDF,https://www.nobodoot.com/index.php/downloads,download_index,Math 2026 test paper collection; institution and page required per item
+Bangla 1st/2nd,2024,Nobodoot,school_college_test_papers,all,test_paper,76-page PDF,https://www.nobodoot.com/index.php/downloads,download_index,Bangla 2024 test paper collection; exact paper and page required per item
+Bangla 1st,2025,Udvash,question_bank,all,question_bank,PDF,https://udvash.com/media/Files/UDVASH/Materials/2025/SSCQB25/SSCQB25Bangla1st.pdf,third_party_question_bank,Use only as cross-reference; do not reproduce lengthy copyrighted content
+English 1st,2025,Udvash,question_bank,all,question_bank,PDF,https://udvash.com/media/Files/UDVASH/Materials/2025/SSCQB25/SSCQB25English1st.pdf,third_party_question_bank,Use only as cross-reference; do not reproduce lengthy copyrighted content
+English 2nd,2025,Udvash,question_bank,all,question_bank,PDF,https://udvash.com/media/Files/UDVASH/Materials/2025/SSCQB25/SSCQB25English2nd.pdf,third_party_question_bank,Use only as cross-reference; do not reproduce lengthy copyrighted content
+Physics,2025,Udvash,question_bank,all,question_bank,PDF,https://udvash.com/media/Files/UDVASH/Materials/2025/SSCQB25/SSCQB25Physics.pdf,third_party_question_bank,Use only as cross-reference; do not reproduce lengthy copyrighted content
+Chemistry,2025,Udvash,question_bank,all,question_bank,PDF,https://udvash.com/media/Files/UDVASH/Materials/2025/SSCQB25/SSCQB25Chemistry.pdf,third_party_question_bank,Use only as cross-reference; do not reproduce lengthy copyrighted content
+Biology,2025,Udvash,question_bank,all,question_bank,PDF,https://udvash.com/media/Files/UDVASH/Materials/2025/SSCQB25/SSCQB25Biology.pdf,third_party_question_bank,Use only as cross-reference; do not reproduce lengthy copyrighted content
