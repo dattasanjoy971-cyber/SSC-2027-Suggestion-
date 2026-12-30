@@ -33,3 +33,6 @@ Use the 2027 NCTB syllabus as the controlling source. Compare 2016–2025 papers
 - Somadhan archive: https://somadhan.app/board-questions
 - Nobodoot test-paper downloads: https://www.nobodoot.com/index.php/downloads
 - Udvash question-bank index: https://udvash.com/
+
+## Preliminary research audit
+The first evidence-based 2016–2025 source audit is in `research/2016-2025-preliminary-audit.md`. It distinguishes visible question-level evidence from archive-only coverage and does not claim recurrence until cross-year extraction is complete.
