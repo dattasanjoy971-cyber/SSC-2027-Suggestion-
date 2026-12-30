@@ -46,3 +46,5 @@ Practise only the writing task types included in the official 2027 syllabus. Dra
 - Writing follows the prescribed format and word limit.
 
 **Source note:** This passage is original practice material, not a past board passage.
+## ২০২৫ ঢাকা বোর্ড প্রশ্নব্যাংক পর্যবেক্ষণ
+English for Today/English 1st-এর MCQ ও CQ পৃষ্ঠা পাওয়া গেছে; MCQ পৃষ্ঠায় ৭টি আইটেম উল্লেখ আছে। এই পর্যায়ে passage বা textbook unit অনুযায়ী পূর্ণ বিশ্লেষণ করা হয়নি। তাই নির্দিষ্ট ইউনিটকে “কমন” বা উচ্চ পুনরাবৃত্তির দাবি করা হচ্ছে না। উৎস: https://sattacademy.com/board-exams/english-first-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
