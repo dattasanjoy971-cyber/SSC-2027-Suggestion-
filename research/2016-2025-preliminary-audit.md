@@ -75,3 +75,23 @@ English for Today/English 1st-এর MCQ এবং CQ আলাদা প্র�
 - ২০১৯ ঢাকা জীববিজ্ঞান CQ: https://sattacademy.com/board-exams/জীববিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2019/written
 - ২০২৫ ঢাকা বাংলা ২য় MCQ: https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
 - ২০২৫ ঢাকা English 1st MCQ: https://sattacademy.com/board-exams/english-first-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+
+## ৮. ২০২৫ ঢাকা বোর্ড: গণিত ও ইংরেজি/বাংলা ২য় পত্রের নমুনা
+
+### সাধারণ গণিত
+২০২৫ ঢাকা বোর্ডের দৃশ্যমান MCQ ও CQ প্রশ্নব্যাংকে সেট ও ফাংশন, ত্রিকোণমিতিক অনুপাত, বীজগাণিতিক রাশি, বাস্তব সংখ্যা, সূচক ও লগারিদম, পরিসংখ্যান, বীজগাণিতিক অনুপাত-সমানুপাত, সসীম/সমান্তর ধারা, রেখা-কোণ-ত্রিভুজ, বৃত্ত এবং ব্যবহারিক জ্যামিতির প্রশ্ন-ট্যাগ দেখা যায়। MCQ পৃষ্ঠায় ৩০টি এবং CQ পৃষ্ঠায় ৪৪টি আইটেম উল্লেখ আছে। এটি ২০২৫ ঢাকা বোর্ডের একটি বছরের তালিকা, বহু বছরের পুনরাবৃত্তি নয়।
+
+### বাংলা ২য় পত্র
+২০২৫ ঢাকা বোর্ডের MCQ-তে বাচ্য, যতিচিহ্ন, বাগধারা, প্রতিশব্দ, বিপরীত শব্দ, ধ্বনি-বর্ণ, সন্ধি, সমাস, প্রত্যয় ও উপসর্গের নমুনা দৃশ্যমান।
+
+### English 1st
+২০২৫ ঢাকা বোর্ড English for Today পত্রের MCQ ও CQ প্রশ্নব্যাংক পৃষ্ঠা পাওয়া গেছে। MCQ পৃষ্ঠায় ৭টি MCQ উল্লেখ আছে; CQ পৃষ্ঠাও তালিকাভুক্ত। পূর্ণ passage/unit-wise প্রশ্ন বিশ্লেষণ এখনো বাকি।
+
+### English 2nd
+২০২৫ ঢাকা বোর্ড English Grammar & Composition CQ পৃষ্ঠায় gap filling with clues, suitable words, sentence making, right form of verbs, narration ও sentence transformation-এর অনুশীলন/প্রশ্ন নমুনা দেখা যায়। পৃষ্ঠায় ৩৫টি CQ আইটেম উল্লেখ আছে। এগুলো এক বছরের পরীক্ষার ধরন, পুনরাবৃত্তির হার নয়।
+
+**অতিরিক্ত উৎস:**
+- ২০২৫ ঢাকা গণিত MCQ: https://sattacademy.com/board-exams/গণিত-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- ২০২৫ ঢাকা গণিত CQ: https://sattacademy.com/board-exams/গণিত-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/written
+- ২০২৫ ঢাকা English 2nd CQ: https://sattacademy.com/board-exams/english-2nd-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/written
+- ২০২৫ ঢাকা English 1st MCQ: https://sattacademy.com/board-exams/english-first-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
