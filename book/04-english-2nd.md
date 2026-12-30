@@ -58,3 +58,5 @@ Time is a valuable resource because it cannot be stored or recovered once it has
 - Writing an informal tone in a formal letter/email.
 
 **Important:** Confirm the exact grammar and writing task list against the official 2027 syllabus before finalising the print edition.
+## ২০২৫ ঢাকা বোর্ড প্রশ্নব্যাংক পর্যবেক্ষণ
+দৃশ্যমান CQ নমুনায় gap filling with clues, suitable words, sentence making, right form of verbs, narration এবং sentence transformation-এর কাজ দেখা যায়। এগুলো grammar practice-এর জন্য ব্যবহার করো; এক বছরের প্রশ্নের ধরনকে বহু বছরের পুনরাবৃত্তি হিসেবে ধরা যাবে না। উৎস: https://sattacademy.com/board-exams/english-2nd-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/written
