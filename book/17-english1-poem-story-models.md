@@ -289,8 +289,8 @@ The questions and answers below are original practice material written in our ow
    **Model answer:** She has to continue wearing damaged shoes that hurt her feet. The consequence reminds her that an attractive purchase cannot replace a necessary one.
 3. Why does Bassanio need a loan?
    **Model answer:** He wants to travel to Belmont and try to win Portia's hand in marriage. He seeks financial support because he cannot meet the expense on his own.
-4. What does the lead casket teach about humility?
-   **Model answer:** It suggests that a worthy person should not be guided by outward splendour or pride. Humility and sound judgement matter more than impressive appearance.
+4. Which casket does Bassanio choose, and what does his choice reveal?
+   **Model answer:** Bassanio chooses the lead casket. His choice shows that he is not guided by outward wealth and is willing to risk everything for what he values.
 5. How does Portia's argument change the direction of the trial?
    **Model answer:** She interprets the bond so strictly that Shylock cannot carry out the demanded penalty without violating its terms. This shifts the legal advantage away from him.
 6. Why is the ending of “The Story of an Hour” unexpected?
