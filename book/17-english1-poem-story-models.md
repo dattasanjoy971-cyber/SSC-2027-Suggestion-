@@ -451,7 +451,7 @@ The questions and answers below are original practice material written in our ow
 ### Question 9. Answer any five of the following questions from the stories in your textbook. (2×5=10)
 
 1. How does the story show that Sonabhan's love is not limited to human beings?
-   **Model answer:** She treats Moti as a beloved member of her household and grieves deeply when he dies. Her affection extends to an pet rooster.
+   **Model answer:** She treats Moti as a beloved member of her household and grieves deeply when he dies. Her affection extends to a pet rooster.
 2. Why is Rosamond's decision an example of poor judgement?
    **Model answer:** She chooses an attractive jar despite needing shoes and despite her mother's warning. She judges by appearance instead of examining usefulness.
 3. What makes Antonio's agreement with Shylock dangerous?
