@@ -45,6 +45,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Rebase on the latest main so concurrent research commits do not reject the PDF push.
+          git fetch origin main
+          git rebase origin/main
           git add dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
           if git diff --cached --quiet; then
             echo "PDF is already up to date"
