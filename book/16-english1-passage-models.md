@@ -58,7 +58,7 @@ Syllabus reference used for the lesson mapping: https://www.babarenglish.com/pos
 
 **Read the passage and answer questions 1 and 2.**
 
-Sonabhan lived with her only son, Ameen, in a village. Her husband had died, and Ameen was the centre of her life. When he decided to join the Liberation War, Sonabhan became deeply worried. She knew that her son wanted to serve his country, but the thought of losing him filled her with fear. In his absence, she found comfort in Moti, a beloved animal companion. She treated Moti as a member of her family and protected him from harm. When Moti died, Sonabhan buried him beside her husband's grave. The incident revealed how deeply she valued affection and companionship. The story portrays a lonely woman's emotional world through her relationships with her son and an animal.
+Sonabhan lived with her only son, Ameen, in a village. Her husband had died, and Ameen was the centre of her life. When he decided to join the Liberation War, Sonabhan became deeply worried. She knew that her son wanted to serve his country, but the thought of losing him filled her with fear. In his absence, she found comfort in Moti, Ameen's young rooster and a beloved companion. She treated Moti as a member of her family and protected him from harm. When Moti died, Sonabhan buried him beside her husband's grave. The incident revealed how deeply she valued affection and companionship. The story portrays a lonely woman's emotional world through her relationships with her son and an animal.
 
 #### Question 1. Choose the correct answer. (1×7=7)
 
@@ -171,24 +171,24 @@ Rivers are essential to the life and economy of Bangladesh. They carry water and
 #### Question 1. Choose the correct answer. (1×7=7)
 
 1. What does a river carry that helps agriculture?
-   - (a) Plastic  (b) Fertile silt  (c) Smoke  (d) Oil
+   - (a) Fertile silt  (b) Plastic  (c) Smoke  (d) Oil
 2. Which activity can pollute river water?
-   - (a) Planting trees  (b) Dumping waste  (c) Reading books  (d) Rainfall
+   - (a) Planting trees  (b) Reading books  (c) Dumping waste  (d) Rainfall
 3. What may communities lose because of river erosion?
-   - (a) Homes and farmland  (b) Schools only  (c) Roads in every case  (d) Mountains
+   - (a) Mountains  (b) Schools only  (c) Roads in every case  (d) Homes and farmland
 4. According to the passage, rivers change their courses—
    - (a) only because of people  (b) naturally as well as through human interference  (c) never  (d) only in winter
 5. What is needed to protect rivers?
-   - (a) Unplanned construction  (b) Responsible resource use  (c) More waste dumping  (d) Uncontrolled sand removal
+   - (a) Responsible resource use  (b) Unplanned construction  (c) More waste dumping  (d) Uncontrolled sand removal
 6. The word “essential” means—
-   - (a) unnecessary  (b) very important  (c) harmful  (d) temporary
+   - (a) unnecessary  (b) harmful  (c) very important  (d) temporary
 7. What is the central message of the passage?
    - (a) Rivers should be exploited for quick profit.
-   - (b) River protection needs responsible action.
-   - (c) Agriculture does not need rivers.
-   - (d) River communities should leave the country.
+   - (b) Agriculture does not need rivers.
+   - (c) River communities should leave the country.
+   - (d) River protection needs responsible action.
 
-**Answer key:** 1(b), 2(b), 3(a), 4(b), 5(b), 6(b), 7(b).
+**Answer key:** 1(a), 2(c), 3(d), 4(b), 5(a), 6(c), 7(d).
 
 #### Question 2. Answer the following questions. (2×5=10)
 
@@ -385,24 +385,24 @@ Climate is influenced by natural processes, but human activities can change the 
 #### Question 1. Choose the correct answer. (1×7=7)
 
 1. Which activities release greenhouse gases?
-   - (a) Burning fossil fuels  (b) Reading books  (c) Recycling paper only  (d) Walking
+   - (a) Reading books  (b) Recycling paper only  (c) Walking  (d) Burning fossil fuels
 2. Deforestation reduces the number of trees that absorb—
-   - (a) oxygen  (b) carbon dioxide  (c) nitrogen  (d) water vapour
+   - (a) carbon dioxide  (b) oxygen  (c) nitrogen  (d) water vapour
 3. Greenhouse gases trap more—
-   - (a) heat  (b) soil  (c) sound  (d) dust
+   - (a) soil  (b) sound  (c) heat  (d) dust
 4. Which is mentioned as an effect of climate change?
    - (a) Fixed rainfall everywhere  (b) Rising sea levels  (c) Fewer seasons  (d) No heat events
 5. Who may find it harder to protect themselves?
-   - (a) Poor communities  (b) Only tourists  (c) Only scientists  (d) No one
+   - (a) Only tourists  (b) Only scientists  (c) No one  (d) Poor communities
 6. The word “hazards” means—
-   - (a) dangers  (b) celebrations  (c) rewards  (d) inventions
+   - (a) celebrations  (b) rewards  (c) dangers  (d) inventions
 7. What is the main idea?
    - (a) Climate change is unrelated to people.
    - (b) Human action can contribute to climate change and help reduce its risks.
    - (c) Forests have no climate role.
    - (d) Only individuals are responsible.
 
-**Answer key:** 1(a), 2(b), 3(a), 4(b), 5(a), 6(a), 7(b).
+**Answer key:** 1(d), 2(a), 3(c), 4(b), 5(d), 6(c), 7(b).
 
 #### Question 2. Answer the following questions. (2×5=10)
 
