@@ -22,8 +22,8 @@ English First Paper is 100 marks: Reading 70 + Writing 30. The passage practice 
 
 | Bank | Target | Completed in this file |
 |---|---:|---:|
-| Seen Passage Models | 20 | 4 reviewed; 16 draft |
-| Unseen Passage Models | 20 | 4 reviewed; 16 draft |
+| Seen Passage Models | 20 | 8 reviewed; 12 draft |
+| Unseen Passage Models | 20 | 8 reviewed; 12 draft |
 | **Total** | **40** | **8 reviewed; 32 draft** |
 
 The earlier lesson-wise 20 MCQ + 20 written sets are supplementary material only. They do not count as any of the 40 passage models. Pairs 05–20 are retained as working drafts pending syllabus-source alignment and item-by-item editorial verification; their presence does not mean they are complete.
@@ -480,15 +480,15 @@ NCTB's 2027 assessment/mark-distribution notice (published 6 February 2025) is t
 A pastime is an activity people enjoy in their free time. It may be indoor or outdoor, individual or social. Some people enjoy gardening, drawing, stamp collecting or listening to music. Others prefer walking, playing games or reading. A good pastime refreshes the mind and may develop useful skills. Reading can increase knowledge and improve language ability, while outdoor games help maintain physical fitness. People choose hobbies according to their interests, time and opportunities. However, a pastime should not become an excuse to neglect study, work or family duties. Wise time management allows people to enjoy leisure and remain responsible.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. A pastime is enjoyed during— (a) free time (b) examination (c) illness (d) sleep.
-2. Which is an outdoor pastime? (a) walking (b) stamp collecting (c) drawing (d) listening to music.
-3. Reading may improve— (a) language ability (b) height (c) weather (d) traffic.
-4. Outdoor games help maintain— (a) physical fitness (b) laziness (c) noise (d) pollution.
-5. People choose hobbies according to their— (a) interests (b) shoe size (c) neighbours' age (d) house colour.
-6. “Neglect” means— (a) fail to care for (b) improve (c) arrange (d) protect.
-7. A responsible pastime should not interfere with— (a) duties (b) imagination (c) recreation (d) relaxation.
+1. A pastime is enjoyed during— (a) examination (b) free time (c) illness (d) sleep.
+2. Which is an outdoor pastime? (a) stamp collecting (b) walking (c) drawing (d) listening to music.
+3. Reading may improve— (a) height (b) language ability (c) weather (d) traffic.
+4. Outdoor games help maintain— (a) laziness (b) physical fitness (c) noise (d) pollution.
+5. People choose hobbies according to their— (a) shoe size (b) interests (c) neighbours' age (d) house colour.
+6. “Neglect” means— (a) improve (b) fail to care for (c) arrange (d) protect.
+7. A responsible pastime should not interfere with— (a) imagination (b) duties (c) recreation (d) relaxation.
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(b), 2(b), 3(b), 4(b), 5(b), 6(b), 7(b).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What is a pastime?
@@ -566,15 +566,15 @@ Community radio can help people in coastal areas prepare for cyclones. Local pre
 Reading is a useful pastime because it develops both knowledge and imagination. A regular reader becomes familiar with new words, sentence patterns and different ways of expressing ideas. This habit can improve spelling, comprehension and writing. Books also introduce readers to people, places and events beyond their personal experience. Newspapers and reliable magazines help them understand current affairs. A learner who finds reading difficult can begin with short stories or articles on familiar subjects. Gradually, the learner may move to longer and more challenging texts. A library and a fixed daily reading period can make the habit easier to maintain. Reading is most rewarding when people reflect on ideas instead of memorising words mechanically.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. Reading develops knowledge and— (a) imagination (b) noise (c) waste (d) anger.
-2. A regular reader learns new— (a) words (b) accidents (c) diseases (d) excuses.
-3. Reading can improve— (a) comprehension (b) rainfall (c) traffic (d) eyesight instantly.
-4. Which source helps readers follow current affairs? (a) reliable newspapers (b) empty pages (c) toy catalogues only (d) random rumours.
-5. A beginner should start with— (a) short familiar texts (b) the longest book (c) no reading (d) blind memorisation.
-6. “Gradually” means— (a) step by step (b) suddenly (c) never (d) carelessly.
-7. Reading is rewarding when readers— (a) reflect on ideas (b) memorise mechanically (c) ignore meaning (d) avoid texts.
+1. Reading develops knowledge and— (a) noise (b) imagination (c) waste (d) anger.
+2. A regular reader learns new— (a) accidents (b) words (c) diseases (d) excuses.
+3. Reading can improve— (a) rainfall (b) comprehension (c) traffic (d) eyesight instantly.
+4. Which source helps readers follow current affairs? (a) empty pages (b) reliable newspapers (c) toy catalogues only (d) random rumours.
+5. A beginner should start with— (a) the longest book (b) short familiar texts (c) no reading (d) blind memorisation.
+6. “Gradually” means— (a) suddenly (b) step by step (c) never (d) carelessly.
+7. Reading is rewarding when readers— (a) memorise mechanically (b) reflect on ideas (c) ignore meaning (d) avoid texts.
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(b), 2(b), 3(b), 4(b), 5(b), 6(b), 7(b).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. Why is reading considered a useful pastime?
@@ -652,15 +652,15 @@ A school in a crowded town converted an unused rooftop into a garden. Before sta
 Nepal is a landlocked country in South Asia. The Himalayan mountain range extends along its northern region, and Mount Everest stands on the border between Nepal and China. The country has a varied landscape of high mountains, valleys, rivers, forests and plains. Its natural beauty attracts visitors who enjoy trekking, mountaineering and cultural tourism. Tourism provides work for guides, hotel staff and transport operators. Nepal is also known for its temples, festivals and traditional arts. Visitors should respect local customs and avoid damaging the fragile mountain environment. Responsible tourism can support local livelihoods while protecting the natural and cultural heritage that makes Nepal special.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. Nepal is in— (a) South Asia (b) Europe (c) Africa (d) South America.
-2. Nepal is a— (a) landlocked country (b) large island (c) desert state (d) coastal peninsula.
-3. Mount Everest is on the Nepal-China— (a) border (b) coastline (c) railway (d) plain.
-4. Which activity attracts visitors? (a) trekking (b) deep-sea diving (c) desert sailing (d) whale hunting.
-5. Tourism provides work for— (a) guides (b) astronauts only (c) sailors only (d) miners only.
-6. “Fragile” means— (a) easily damaged (b) permanent (c) unlimited (d) noisy.
-7. Responsible tourists should— (a) respect local customs (b) damage forests (c) litter trails (d) ignore heritage.
+1. Nepal is in— (a) Europe (b) South Asia (c) Africa (d) South America.
+2. Nepal is a— (a) large island (b) landlocked country (c) desert state (d) coastal peninsula.
+3. Mount Everest is on the Nepal-China— (a) coastline (b) border (c) railway (d) plain.
+4. Which activity attracts visitors? (a) deep-sea diving (b) trekking (c) desert sailing (d) whale hunting.
+5. Tourism provides work for— (a) astronauts only (b) guides (c) sailors only (d) miners only.
+6. “Fragile” means— (a) permanent (b) easily damaged (c) unlimited (d) noisy.
+7. Responsible tourists should— (a) damage forests (b) respect local customs (c) litter trails (d) ignore heritage.
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(b), 2(b), 3(b), 4(b), 5(b), 6(b), 7(b).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What makes Nepal geographically distinctive?
@@ -738,15 +738,15 @@ A student noticed that rainwater flowing through a roadside drain often looked m
 A dream may be a personal ambition or a hope for a better world. It gives people a goal and encourages them to make plans. A student may dream of becoming a doctor, teacher, scientist or artist. Another person may dream of a society where people enjoy equal rights and live without discrimination. Dreams become meaningful when they are connected with effort. Knowledge, discipline and patience help people move towards their goals. Difficulties and failure may slow progress, but they can also teach valuable lessons. A dream should not remain an empty wish; it should inspire responsible action. When individuals work for their own progress while respecting others, their dreams can contribute to society.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. A dream may be a personal— (a) ambition (b) accident (c) punishment (d) rumour.
-2. A dream gives people— (a) a goal (b) an excuse (c) a disease (d) a delay.
-3. Which quality supports progress? (a) discipline (b) idleness (c) dishonesty (d) carelessness.
-4. A better society should be free from— (a) discrimination (b) equal rights (c) respect (d) cooperation.
-5. Failure may teach— (a) valuable lessons (b) only fear (c) nothing at all (d) selfishness.
-6. “Ambition” means— (a) a strong desire to achieve something (b) a random event (c) a physical illness (d) a short rest.
-7. A dream should inspire— (a) responsible action (b) empty wishes (c) discrimination (d) neglect.
+1. A dream may be a personal— (a) accident (b) ambition (c) punishment (d) rumour.
+2. A dream gives people— (a) an excuse (b) a goal (c) a disease (d) a delay.
+3. Which quality supports progress? (a) idleness (b) discipline (c) dishonesty (d) carelessness.
+4. A better society should be free from— (a) equal rights (b) discrimination (c) respect (d) cooperation.
+5. Failure may teach— (a) only fear (b) valuable lessons (c) nothing at all (d) selfishness.
+6. “Ambition” means— (a) a random event (b) a strong desire to achieve something (c) a physical illness (d) a short rest.
+7. A dream should inspire— (a) empty wishes (b) responsible action (c) discrimination (d) neglect.
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(b), 2(b), 3(b), 4(b), 5(b), 6(b), 7(b).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What are the two kinds of dreams mentioned in the passage?
