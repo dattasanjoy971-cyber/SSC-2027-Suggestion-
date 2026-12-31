@@ -11,10 +11,13 @@ The document states the 2027 exam will follow the full syllabus. The linked copy
 | Bangla 2nd | Written 70: paragraph 10 (1/2), letter/correspondence or report 10 (1/2), summary/essence 10 (1/2), expansion 10 (1/2), translation into Bangla 10 (1/2), essay 20 (1/3). Grammar MCQ 30, all answer. |
 | English 1st | Reading 70: seen comprehension MCQ 7, short answers 10, gap filling 5; unseen: information transfer 5, summary 10, matching 5, rearranging 8, poem questions 10 (any 5/8), story questions 10 (any 5/8). Writing 30: completing story 15 and dialogue 15. |
 | English 2nd | Grammar 60: gap filling with clues 10, substitution table 5, right form of verbs 10, changing sentences 10, tag questions 5, suffix/prefix 5, preposition 5, connectors 5, punctuation/capitalisation 5. Writing 40: paragraph 10, e-mail/letter/application 10, short composition 20. |
-| General Mathematics | 100: creative 50, short answer 20, MCQ 30. Creative 7: Algebra 2, Geometry 2, Trigonometry & Mensuration 1, Statistics 2; answer 5 with at least one from each section. Short answer 15, answer 10. MCQ 30 all answer; stated approximate distribution: Algebra 12–15, Geometry 10–13, Trigonometry & Mensuration plus Statistics 5. |
+| General Mathematics | 100: creative 50, short answer 20, MCQ 30. Creative 8: Algebra 2, Geometry 2, Trigonometry & Mensuration 2, Statistics 2; answer 5 with at least one from each section. Short answer 15, answer 10. MCQ 30 all answer; stated approximate distribution: Algebra 12–15, Geometry 10–13, Trigonometry & Mensuration plus Statistics 5. |
 | Physics | 100: theory 75 (creative 40, short answer 10, MCQ 25) + practical 25. Theory: 7 creative answer 4; 7 short answer answer 5; 25 MCQ all answer. Practical: experiment/performance 15, result explanation 5, viva 5. |
 | Chemistry | Same science pattern as Physics: theory 75 (creative 40, short answer 10, MCQ 25) + practical 25. |
 | Biology | Same science pattern as Physics: theory 75 (creative 40, short answer 10, MCQ 25) + practical 25. |
+
+## Source reconciliation note
+The canonical government e-Gov Cloud download of the same NCTB-titled 7-page notice was opened and cross-checked on 31 December 2026: https://drive.egovcloud.gov.bd/index.php/s/gFsEkHX33WKLut2/download . Its PDF text states General Mathematics has 8 creative questions: 2 Algebra, 2 Geometry, 2 Trigonometry & Mensuration, and 2 Statistics; answer 5 with at least one from each section. This corrects a conflicting 7-question reading in one text extraction/mirror. The government-cloud copy is preferred for this item.
 
 ## Corrections required in the current draft
 - The generic statements “English 1st Reading 70 + Writing 30” and “English 2nd Grammar 60 + Writing 40” are totals only; final chapters must train every listed item separately.
