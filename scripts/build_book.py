@@ -75,6 +75,16 @@ def inline(value):
             lambda m: "<font name='Latin'>" + m.group(0) + "</font>", parts[i])
     return "".join(parts)
 
+def is_internal_heading(text):
+    terms = (
+        "archive", "database", "data ledger", "github", "source log",
+        "public suggestion", "প্রশ্ন-উৎস", "প্রশ্নব্যাংক", "প্রশ্ন-আর্কাইভ",
+        "বিগত প্রশ্ন থেকে", "দশ বছরের প্রশ্ন", "১০ বছরের প্রশ্ন",
+        "source register", "coverage audit", "aggregate",
+    )
+    value = text.casefold()
+    return any(term.casefold() in value for term in terms)
+
 def parse_md(path, available_width):
     story, para = [], []
     lines = path.read_text(encoding="utf-8").splitlines()
@@ -83,8 +93,22 @@ def parse_md(path, available_width):
             story.append(Paragraph(inline(" ".join(para)), styles["Bodyx"]))
             para.clear()
     i = 0
+    skip_level = 0
     while i < len(lines):
         line = lines[i].strip()
+        heading_level = 1 if line.startswith("# ") else 2 if line.startswith("## ") else 3 if line.startswith("### ") else 0
+        if skip_level:
+            if heading_level and heading_level <= skip_level:
+                skip_level = 0
+            else:
+                i += 1
+                continue
+        if heading_level:
+            heading_text = line[heading_level+1:].strip()
+            if is_internal_heading(heading_text):
+                skip_level = heading_level
+                i += 1
+                continue
         if line.startswith("|") and line.endswith("|"):
             flush()
             rows = []
@@ -234,12 +258,22 @@ def main():
     story.append(Spacer(1, 4*mm))
     for path in chapters:
         headings = []
+        skip_level = 0
         for raw in path.read_text(encoding="utf-8").splitlines():
             line = raw.strip()
-            if line.startswith("# ") or line.startswith("## "):
-                depth = 0 if line.startswith("# ") else 1
-                title = line[2:] if depth == 0 else line[3:]
-                headings.append((depth, title))
+            depth = 1 if line.startswith("# ") else 2 if line.startswith("## ") else 3 if line.startswith("### ") else 0
+            if skip_level:
+                if depth and depth <= skip_level:
+                    skip_level = 0
+                else:
+                    continue
+            if depth:
+                title = line[depth+1:].strip()
+                if is_internal_heading(title):
+                    skip_level = depth
+                    continue
+                if depth <= 2:
+                    headings.append((0 if depth == 1 else 1, title))
         for depth, title in headings:
             style = styles["H2x"] if depth == 0 else styles["Smallx"]
             story.append(Paragraph(("• " if depth == 0 else "　– ") + inline(title), style))
