@@ -239,16 +239,16 @@ Urban trees improve city life by absorbing carbon dioxide, providing shade, trap
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
 
-(a) The students discussed how the schoolyard could become greener.  
-(b) Their teacher explained why young trees needed regular care.  
-(c) They selected a suitable place for planting.  
-(d) The school arranged a tree-planting day.  
-(e) Students planted several young trees.  
-(f) They formed groups to water and protect the plants.  
-(g) After some months, the trees began to grow well.  
-(h) The project taught everyone that caring for nature takes time.
+(a) The school arranged a tree-planting day.  
+(b) The students discussed how the schoolyard could become greener.  
+(c) They formed groups to water and protect the plants.  
+(d) They selected a suitable place for planting.  
+(e) The project taught everyone that caring for nature takes time.  
+(f) Their teacher explained why young trees needed regular care.  
+(g) Students planted several young trees.  
+(h) After some months, the trees began to grow well.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** (b), (f), (d), (a), (g), (c), (h), (e).
 
 ## Model Pair 03
 
@@ -343,16 +343,16 @@ Safe drinking water protects health, but clear-looking water may still contain g
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
 
-(a) A community noticed that several families were storing drinking water in open containers.  
-(b) A health worker visited the area and explained safe storage.  
-(c) The residents cleaned their water containers.  
-(d) They began keeping the containers covered.  
-(e) The school arranged a hygiene-awareness session.  
-(f) Children shared the new habits with their families.  
-(g) The community also agreed to keep waste away from the nearby pond.  
-(h) Gradually, safe-water practices became part of their daily routine.
+(a) The school arranged a hygiene-awareness session.  
+(b) A community noticed that several families were storing drinking water in open containers.  
+(c) The community also agreed to keep waste away from the nearby pond.  
+(d) The residents cleaned their water containers.  
+(e) A health worker visited the area and explained safe storage.  
+(f) Gradually, safe-water practices became part of their daily routine.  
+(g) They began keeping the containers covered.  
+(h) Children shared the new habits with their families.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** (b), (e), (d), (g), (a), (h), (c), (f).
 
 
 
@@ -453,16 +453,16 @@ Cyclone preparedness can save lives. Families should know their shelter and evac
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
 
-(a) The weather office issued a cyclone warning.  
-(b) A local volunteer informed the families in the village.  
-(c) Families packed drinking water, food and medicine.  
-(d) They moved towards the nearby cyclone shelter.  
-(e) Volunteers helped older residents reach the shelter.  
-(f) The storm passed over the coastal area.  
-(g) The families waited until the authorities declared it safe.  
-(h) They returned home carefully and checked for damage.
+(a) The storm passed over the coastal area.  
+(b) The weather office issued a cyclone warning.  
+(c) They returned home carefully and checked for damage.  
+(d) Families packed drinking water, food and medicine.  
+(e) A local volunteer informed the families in the village.  
+(f) The families waited until the authorities declared it safe.  
+(g) Volunteers helped older residents reach the shelter.  
+(h) They moved towards the nearby cyclone shelter.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** (b), (e), (d), (h), (g), (a), (f), (c).
 
 
 ## Editorial verification notes
