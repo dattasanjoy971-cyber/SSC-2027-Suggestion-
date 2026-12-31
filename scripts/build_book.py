@@ -8,8 +8,9 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
     BaseDocTemplate, Frame, PageTemplate, Paragraph, Spacer, PageBreak,
-    Table, TableStyle, TableOfContents
+    Table, TableStyle
 )
+from reportlab.platypus.tableofcontents import TableOfContents
 from xml.sax.saxutils import escape
 import re
 
