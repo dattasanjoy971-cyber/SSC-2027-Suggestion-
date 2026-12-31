@@ -29,7 +29,7 @@ for n in range(1, 11):
         errors.append(f"Completing-story Model {n:02d}: answer is too short ({len(words)} words)")
     if "**Moral:**" not in block:
         errors.append(f"Completing-story Model {n:02d}: missing moral")
-for n in range(1, 6):
+for n in range(1, 11):
     title = re.search(rf"^### Model {n:02d} — (.+)$", part_b, re.M)
     if not title:
         errors.append(f"Missing dialogue Model {n:02d}")
