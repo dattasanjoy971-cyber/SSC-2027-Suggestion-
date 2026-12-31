@@ -929,7 +929,10 @@
 
 ### ২০২৫ English First Paper — নয় বোর্ডের PDF inventory
 
-RS Academy BD-এর ২৮ পৃষ্ঠার secondary compilation-এ ঢাকা, রাজশাহী, কুমিল্লা, যশোর, চট্টগ্রাম, সিলেট, বরিশাল, দিনাজপুর ও ময়মনসিংহ বোর্ডের অংশের PDF page range এবং দৃশ্যমান reading/writing theme আলাদা inventory-তে রাখা হয়েছে: `data/english1-2025-board-inventory.csv`। এটি ২০২৫ সালের syllabus-ভিত্তিক paper inventory; SSC 2027 pattern-এর সঙ্গে এক করে দেখা যাবে না। এই ধাপে প্রশ্নগুলো ledger-এ transcribe করা হয়নি, তাই নয়টি coverage row-তেই `questions_transcribed=0` বজায় আছে।
+RS Academy BD-এর ২৮ পৃষ্ঠার secondary compilation-এ ঢাকা, রাজশাহী, কুমিল্লা, যশোর, চট্টগ্রাম, সিলেট, বরিশাল, দিনাজপুর ও ময়মনসিংহ বোর্ডের অংশের PDF page range এবং দৃশ্যমান reading/writing theme আলাদা inventory-তে রাখা হয়েছে: `data/english1-2025-board-inventory.csv`। এটি ২০২৫ সালের syllabus-ভিত্তিক paper inventory; SSC 2027 pattern-এর সঙ্গে এক করে দেখা যাবে না। 
+**২০২৫ সালের এক-বছরের পর্যবেক্ষণ:** মে দিবসের passage ঢাকা ও দিনাজপুরে; ষাট গম্বুজ মসজিদ রাজশাহী ও যশোরে; ড. মুহাম্মদ শহীদুল্লাহর জীবনী ঢাকা ও যশোরে; গ্রিনহাউস গ্যাস/জলবায়ু পরিবর্তনের বিষয় কুমিল্লা ও বরিশালে দেখা গেছে। এগুলো আপাতত topic-level overlap; মূল প্রশ্নের পূর্ণ wording তুলনা না করা পর্যন্ত exact duplicate হিসেবে গণনা করা হয়নি। এক বছরের এই পর্যবেক্ষণকে ১০ বছরের recurrence বা ২০২৭ prediction হিসেবে ব্যবহার করা যাবে না।
+
+এই ধাপে প্রশ্নগুলো ledger-এ transcribe করা হয়নি, তাই নয়টি coverage row-তেই `questions_transcribed=0` বজায় আছে।
 
 
 | বোর্ড | PDF পৃষ্ঠা | মুদ্রিত পৃষ্ঠা | Q1–2 Seen passage-এর বিষয় |
