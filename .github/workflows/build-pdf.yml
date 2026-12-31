@@ -46,17 +46,24 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Preserve the generated binary, move to the latest main, then commit it.
-          # Rebasing two different PDF binaries causes an unresolvable merge conflict.
+          # Preserve generated binary; retry if another content commit advances main during build.
           generated="$RUNNER_TEMP/SSC_2027_Suggestion_Sanjoy_Datta.pdf"
           cp dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf "$generated"
-          git fetch origin main
-          git reset --hard origin/main
-          cp "$generated" dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
-          git add dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
-          if git diff --cached --quiet; then
-            echo "PDF is already up to date"
-          else
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp "$generated" dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
+            git add dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
+            if git diff --cached --quiet; then
+              echo "PDF is already up to date"
+              exit 0
+            fi
             git commit -m "Build downloadable SSC 2027 suggestion PDF"
-            git push origin HEAD:main
-          fi
+            if git push origin HEAD:main; then
+              echo "PDF committed successfully on attempt $attempt"
+              exit 0
+            fi
+            echo "Push race on attempt $attempt; retrying against latest main"
+          done
+          echo "Could not publish PDF after five attempts"
+          exit 1
