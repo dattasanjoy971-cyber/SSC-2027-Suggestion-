@@ -363,3 +363,18 @@ ExaminerPro-র প্রকাশিত chapter-tag summary থেকে নি
 - Satt Academy Dhaka English 2nd archive: https://sattacademy.com/board-exams/নবম-দশম-শ্রেণি-মাধ্যমিক?board=ঢাকা-বোর্ড&subject=english-grammar-composition
 - Satt Academy 2024 Bangla 2nd all-board: https://sattacademy.com/board-exams/নবম-দশম-শ্রেণি-মাধ্যমিক?subject=বাংলা-ভাষার-ব্যাকরণ-ও-নির্মিতি-নতুন-সংস্করণ&year=2024
 - 10 Minute School Bangla 2nd all-board 2016: https://10minuteschool.com/content/ssc-bangla-2nd-paper-all-board-question-solution-2016/
+
+
+## ১০. ২০২৬-১২-৩১: অতিরিক্ত archive discovery ও market benchmark
+
+### নতুন archive index পাওয়া গেছে
+- Proyash all-board page বর্তমানে ২০১৫–২০২৫ সময়সীমার ২৫০৪টি MCQ দাবি করে; Dhaka Board page ৬৩২৫টি MCQ দাবি করে। এগুলো সাইটের aggregate counter; unique original board-question সংখ্যা নয় এবং প্রশ্ন-স্তরের ledger ছাড়া frequency-তে ব্যবহার করা হয়নি.
+- TeachingBD-তে ২০১৬–২০১৮ সালের Bangla/English version এবং ২০১৯ সালের all-board archive index পাওয়া গেছে। ২০১৭ subject index-এ বাংলা ১ম/২য়, English 2nd, গণিত, পদার্থ, রসায়ন ও জীববিজ্ঞানের লিংক দেখানো হয়েছে। English 1st-এর একটি লেবেলে ২০১৬ লেখা—সম্ভাব্য typo; মূল ফাইল না দেখে কোনো record count করা হবে না.
+- Elzone-এ English 1st/2nd-এর ২০১৯ ও ২০২০ সালের নয়টি সাধারণ বোর্ডের index link দেখা যায়। প্রতিটি লিংক থেকে মূল প্রশ্ন/scan উদ্ধার ও metadata যাচাই বাকি.
+- Bangladesh Open University SSC textbook directory-তে SSC textbook PDF ও কিছু ২০২২/২০২৪/২০২৫/২০২৬ edition পাওয়া যায়; এটি chapter mapping-এর সহায়ক, board-question archive নয়.
+
+### Panjeree benchmark: প্রকাশ্য বিবরণ
+একটি Panjeree SSC 2027 Test Papers Made Easy catalogue description-এ previous board exam questions, renowned school test papers, exclusive model tests এবং MCQ explanations থাকার কথা বলা হয়েছে। এটি প্রকাশক/বিক্রেতার product description; স্বাধীন prediction accuracy বা প্রকৃত common rate-এর প্রমাণ নয়। Full book-এর অপ্রকাশ্য অংশ সম্পর্কে অনুমান করা হয়নি.
+
+### বর্তমান গবেষণা সিদ্ধান্ত
+নতুন index-গুলো archive discovery-র পরিসর বাড়িয়েছে, কিন্তু এখনও প্রশ্ন-স্তরের ২০১৬–২০২৫ ledger পূরণ হয়নি। অতএব এই পর্যায়ে কোনো subject/chapter-কে empirical A/B/C recurrence priority দেওয়া হচ্ছে না; verified question coverage ৫০% না হওয়া পর্যন্ত সংশ্লিষ্ট chapter status হবে NE (not enough evidence)। A/B/C ranking-এর নিয়ম `research/evidence-led-priority-methodology.md`-এ নির্ধারিত.
