@@ -1056,5 +1056,5 @@ The student understood that even a small act of kindness can make a great differ
 
 - Completing-story models drafted: 20 of 20.
 - Dialogue models drafted: 20 of 20.
-- Each model includes a complete practice answer; independent language review remains pending.
+- Each completing story is at least 100 words and each dialogue has at least 10 speaking turns; the automated structural audit is integrated into GitHub Actions and has passed. Independent language review remains pending.
 - The prompts are practice topics, not verified predictions or a substitute for analysis of the complete board-question archive.
