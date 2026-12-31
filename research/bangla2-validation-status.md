@@ -1,6 +1,6 @@
 # SSC 2027 Bangla Second Paper — validation status
 
-**Status: first structured model bank drafted; all 160 questions and model answers received an AI-assisted editorial pass on 31 December 2026. The GitHub structural audit passes. Exact textbook line-by-line cross-check and independent teacher sign-off remain pending.**
+**Status as of 31 December 2026: the 49-chapter NCTB-aligned chapter-wise draft now contains 980 questions and 980 model answers (20 per chapter). The earlier eight-topic bank contains a separate 160-item set that received an AI-assisted editorial pass. The new 980-item chapter-wise bank has not yet received a complete line-by-line editorial review. GitHub structural checks verify counts and numbering only; linguistic accuracy, answer quality, exact syllabus mapping and independent teacher sign-off remain pending.**
 
 ## Confirmed assessment pattern
 
@@ -114,9 +114,9 @@ Textbook detail pages consulted for the first four chapters:
 
 **Updated drafting status:** 49/49 textbook chapters have 20 question-and-answer items each (980 total). This is a drafting/count status, not a final editorial sign-off. Do not call Bangla Second Paper chapter-wise complete until all 49 chapters are populated and reviewed.
 
-## AI-assisted editorial pass — 31 December 2026
+## AI-assisted editorial pass on the initial 160-item topic bank — 31 December 2026
 
-All 160 prompts and their answer keys were reread after the structural bank was assembled. This pass checked whether the question stem has one defensible answer, whether the answer follows the stem, whether the example is within secondary-school grammar scope, and whether the composition answer responds to the assigned form.
+All 160 prompts in `book/14-chapter-wise-question-bank.md` and their answer keys were reread after that eight-topic bank was assembled. This review does not cover all 980 chapter-wise questions in `book/15-bangla2-chapter-wise.md`. This pass checked whether the question stem has one defensible answer, whether the answer follows the stem, whether the example is within secondary-school grammar scope, and whether the composition answer responds to the assigned form.
 
 Corrections and refinements made:
 - Changed a non-transformational example (`হিম + আলয়`) in the Sandhi section to the standard sandhi example `মহা + ঋষি = মহর্ষি`.
@@ -143,13 +143,12 @@ This is a structural check only. It cannot establish that every grammatical clas
 
 ## Remaining review gates
 
-1. Compare all 140 grammar MCQs with the exact current NCTB Class 9–10 Bangla Grammar and Composition textbook; verify textbook terminology and any exceptions.
-2. Recheck each sandhi split, compound classification, case relation, voice conversion and narration conversion against textbook examples.
-3. Review spelling, word usage, idiom, sentence condensation and proverb items for standard forms.
-4. Independently edit all 20 composition answers for formal structure, register, length, relevance and factual accuracy.
-5. Verify that the MCQ set adequately represents the revised scope, including explanation-based composition items, sentence condensation and proverbs.
-6. Compare the final set with any official corrigendum issued after the 22 September 2025 amendment.
-7. Obtain an independent Bangla teacher's review before claiming specialist certification.
+1. **49-chapter bank:** review all 980 questions and 980 model answers in `book/15-bangla2-chapter-wise.md` against the exact NCTB textbook chapter by chapter; check one defensible answer per MCQ, language, examples, completeness and mark-appropriate depth.
+2. **Composition chapters:** independently edit all 20 paragraph, 20 summary/gist, 20 idea-expansion, 20 letter, 20 news-report and 20 essay responses for length, formal structure, register, factual accuracy and task relevance.
+3. Recheck each sandhi split, compound classification, case relation, voice conversion and narration conversion against the current textbook; in particular, preserve the current six-case framework including সম্বন্ধ কারক and treat গৌণকর্ম as কর্মকারক.
+4. Review spelling, word usage, idiom, sentence condensation and proverb items for standard forms.
+5. Compare the final set with any official corrigendum issued after the 22 September 2025 amendment.
+6. Obtain an independent Bangla teacher's review before claiming specialist certification.
 
 ## Source references
 
@@ -157,4 +156,4 @@ This is a structural check only. It cannot establish that every grammatical clas
 - NCTB revised Bangla Second Paper structure, 22 September 2025 (board-hosted copy): https://www.barisalboard.gov.bd/webroot/newscorner/dcontroller-3697221928592.pdf
 - SSC 2027 Bangla subject/topic cross-check: https://www.shikkhaweb.com/ssc/2027/syllabus/bangla
 
-**Decision:** Do not mark Bangla Second Paper complete yet. The 160-item bank and structural CI check are in place; linguistic and answer-quality review remains in progress.
+**Decision:** 49/49 chapters are drafted with 20 items each, but Bangla Second Paper is **not signed off**. The 980-item chapter-wise bank still requires full editorial and answer-quality review. The structural CI audit is not a substitute for that review.
