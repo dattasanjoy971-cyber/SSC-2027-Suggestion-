@@ -38,6 +38,12 @@ This list describes task types, not measured recurrence percentages.
 ### A. Gap filling with clues / suitable words
 Read the whole passage before filling blanks. Check article, preposition, word class, tense, agreement, collocation and meaning. A clue box word may need a different form.
 
+### Articles (especially within cloze passages)
+- Use **a** before a singular countable noun beginning with a consonant sound; use **an** before a vowel sound (an hour, a university).
+- Use **the** for a specific/previously identified noun, unique objects, superlatives and many geographical names as required by convention.
+- Use no article for plural/uncountable nouns in general statements (Books are useful; water is essential).
+- Article choice depends on sound, countability and meaning, not merely the first written letter.
+
 ### B. Substitution table
 Match subject + verb + complement so every sentence is grammatical and meaningful. Do not connect fragments merely because they fit the same column.
 
