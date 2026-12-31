@@ -24,9 +24,9 @@ English First Paper is 100 marks: Reading 70 + Writing 30. The passage practice 
 |---|---:|---:|
 | Seen Passage Models | 20 | 20 reviewed; 0 draft |
 | Unseen Passage Models | 20 | 20 reviewed; 0 draft |
-| **Total** | **40** | **40 initial editorial pass; pending final audit** |
+| **Total** | **40** | **40 initial editorial pass; automated structure audit passed** |
 
-The earlier lesson-wise 20 MCQ + 20 written sets are supplementary material only. They do not count as any of the 40 passage models. All 20 pairs now have syllabus mapping or a clearly stated topic basis. The full bank still requires final item-by-item answer verification, source cross-checking and a successful build before it can be called complete. Pairs 01–16 have undergone an initial editorial pass; this is not independent subject-expert certification.
+The earlier lesson-wise 20 MCQ + 20 written sets are supplementary material only. They do not count as any of the 40 passage models. All 20 pairs have syllabus mapping or a clearly stated topic basis. An initial editorial pass and automated item-count audit have been completed: each model has 7 MCQs, 5 short answers, 5 gap-fill items, 5 information-transfer items, 5 matching rows and 8 rearranging sentences. The automated audit checks structure and counts, not factual accuracy or exam-board endorsement. Seen passages are original practice adaptations based on prescribed lessons, not verbatim textbook extracts; unseen passages are original. Independent subject-specialist review remains pending.
 
 
 ## SSC 2027 syllabus coverage control
