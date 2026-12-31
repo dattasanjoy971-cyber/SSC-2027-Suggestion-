@@ -926,3 +926,8 @@
 **ডেটাবেজ পরিবর্তন:** নতুন ছয়টি উৎস source-register-এ যোগ হয়েছে। English 1st-এর ৯টি বোর্ডের source availability board-year coverage-এ যোগ হয়েছে; প্রতিটি সারিতে transcribed ও answer-verified সংখ্যা এখনো ০। আগের ৯২টি ledger occurrence অপরিবর্তিত—এগুলো এখনো ২০২৫ সালের আংশিক নমুনা, দশ বছরের পূর্ণ ডেটাবেজ নয়।
 
 বিস্তারিত সংগ্রহ লগ: research/2025-source-recovery-log.md। পরবর্তী ধাপে PDF-গুলোর প্রতিটি পৃষ্ঠা থেকে বোর্ড, প্রশ্ন নম্বর, বিভাগ, অধ্যায় ও প্রশ্নের ধরন আলাদা করে ledger-এ তুলতে হবে। উৎসের পৃষ্ঠা পাওয়া মানেই প্রশ্ন ডেটাবেজে অন্তর্ভুক্ত হয়েছে—এমন নয়।
+
+### ২০২৫ English First Paper — নয় বোর্ডের PDF inventory
+
+RS Academy BD-এর ২৮ পৃষ্ঠার secondary compilation-এ ঢাকা, রাজশাহী, কুমিল্লা, যশোর, চট্টগ্রাম, সিলেট, বরিশাল, দিনাজপুর ও ময়মনসিংহ বোর্ডের অংশের PDF page range এবং দৃশ্যমান reading/writing theme আলাদা inventory-তে রাখা হয়েছে: `data/english1-2025-board-inventory.csv`। এটি ২০২৫ সালের syllabus-ভিত্তিক paper inventory; SSC 2027 pattern-এর সঙ্গে এক করে দেখা যাবে না। এই ধাপে প্রশ্নগুলো ledger-এ transcribe করা হয়নি, তাই নয়টি coverage row-তেই `questions_transcribed=0` বজায় আছে। Original board scan cross-check এবং item-level extraction বাকি।
+
