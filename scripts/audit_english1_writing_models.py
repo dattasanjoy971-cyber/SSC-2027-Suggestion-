@@ -40,8 +40,8 @@ for n in range(1, 21):
     turns = re.findall(r"^\*\*[A-Z][A-Za-z ]+:\*\*", block, re.M)
     if len(turns) < 10:
         errors.append(f"Dialogue Model {n:02d}: expected at least 10 speaking turns, found {len(turns)}")
-if "all 20 models in each section are drafted here" not in text:
-    errors.append("Staged 5-of-20 progress disclosure missing")
+if "all 20 models in each section are drafted here" not in text.casefold():
+    errors.append("Full 20-of-20 progress disclosure missing")
 if errors:
     print("English First Paper writing-model audit FAILED:")
     print("\n".join(f"- {e}" for e in errors))
