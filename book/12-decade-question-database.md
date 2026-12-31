@@ -438,3 +438,97 @@
 
 ## ৭. এই batch-এর completeness warning
 এই appendix-এ ৩০টি রেকর্ড আছে; এগুলো কেবল ২০২৫ বাংলা ২য় পত্রের ঢাকা, ময়মনসিংহ ও যশোর বোর্ডের ৩০টি দৃশ্যমান প্রশ্নের মধ্যে প্রথম ১০টি করে। প্রতিটি বোর্ডের বাকি ২০টি MCQ, CQ/লিখিত অংশ, অন্য বিষয়, অন্য বছর ও অন্য বোর্ড এখনো সংগ্রহাধীন। সুতরাং এই batch-কে পূর্ণ দশ বছরের ডেটাবেজ বা পূর্ণ সাজেশন হিসেবে ব্যবহার করা যাবে না।
+
+## ৮. ২০২৫ ঢাকা পদার্থবিজ্ঞান: দৃশ্যমান প্রশ্ন-রেকর্ড
+
+### SSC25-DHK-PHY-MCQ-01
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Physics Theory
+- বিভাগ/নম্বর/ধরন: MCQ / 1 / MCQ
+- অধ্যায়: ভৌত রাশি এবং তার পরিমাপ
+- উৎস-লোকেটর: Satt Academy, visible page 1, MCQ item 1
+- URL: https://sattacademy.com/board-exams/পদার্থবিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+- নোট: Question stem visible in archive; original board scan and full page-set not yet cross-checked; answer verification pending.
+
+### SSC25-DHK-PHY-MCQ-02
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Physics Theory
+- বিভাগ/নম্বর/ধরন: MCQ / 2 / MCQ
+- অধ্যায়: ভৌত রাশি এবং তার পরিমাপ
+- উৎস-লোকেটর: Satt Academy, visible page 1, MCQ item 2
+- URL: https://sattacademy.com/board-exams/পদার্থবিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+- নোট: Question stem visible in archive; original board scan and full page-set not yet cross-checked; answer verification pending.
+
+### SSC25-DHK-PHY-MCQ-03
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Physics Theory
+- বিভাগ/নম্বর/ধরন: MCQ / 3 / MCQ
+- অধ্যায়: চল বিদ্যুৎ
+- উৎস-লোকেটর: Satt Academy, visible page 1, MCQ item 3
+- URL: https://sattacademy.com/board-exams/পদার্থবিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+- নোট: Question stem visible in archive; original board scan and full page-set not yet cross-checked; answer verification pending.
+
+### SSC25-DHK-PHY-MCQ-04
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Physics Theory
+- বিভাগ/নম্বর/ধরন: MCQ / 4 / MCQ
+- অধ্যায়: কাজ, ক্ষমতা ও শক্তি
+- উৎস-লোকেটর: Satt Academy, visible page 1, MCQ item 4
+- URL: https://sattacademy.com/board-exams/পদার্থবিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+- নোট: Question stem visible in archive; original board scan and full page-set not yet cross-checked; answer verification pending.
+
+### SSC25-DHK-PHY-MCQ-05
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Physics Theory
+- বিভাগ/নম্বর/ধরন: MCQ / 5 / MCQ
+- অধ্যায়: আলোর প্রতিসরণ
+- উৎস-লোকেটর: Satt Academy, visible page 1, MCQ item 5
+- URL: https://sattacademy.com/board-exams/পদার্থবিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+- নোট: Question stem visible in archive; original board scan and full page-set not yet cross-checked; answer verification pending.
+
+### SSC25-DHK-PHY-MCQ-06
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Physics Theory
+- বিভাগ/নম্বর/ধরন: MCQ / 6 / MCQ
+- অধ্যায়: বস্তুর ওপর তাপের প্রভাব
+- উৎস-লোকেটর: Satt Academy, visible page 1, MCQ item 6
+- URL: https://sattacademy.com/board-exams/পদার্থবিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+- নোট: Question stem visible in archive; original board scan and full page-set not yet cross-checked; answer verification pending.
+
+### SSC25-DHK-PHY-MCQ-07
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Physics Theory
+- বিভাগ/নম্বর/ধরন: MCQ / 7 / MCQ
+- অধ্যায়: ভৌত রাশি এবং তার পরিমাপ
+- উৎস-লোকেটর: Satt Academy, visible page 1, MCQ item 7
+- URL: https://sattacademy.com/board-exams/পদার্থবিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+- নোট: Question stem visible in archive; original board scan and full page-set not yet cross-checked; answer verification pending.
+
+### SSC25-DHK-PHY-MCQ-08
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Physics Theory
+- বিভাগ/নম্বর/ধরন: MCQ / 8 / MCQ
+- অধ্যায়: ভৌত রাশি এবং তার পরিমাপ
+- উৎস-লোকেটর: Satt Academy, visible page 1, MCQ item 8
+- URL: https://sattacademy.com/board-exams/পদার্থবিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+- নোট: Question stem visible in archive; original board scan and full page-set not yet cross-checked; answer verification pending.
+
+### SSC25-DHK-PHY-CQ-01
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Physics Theory
+- বিভাগ/নম্বর/ধরন: CQ / 1 / CQ
+- অধ্যায়: বল
+- উৎস-লোকেটর: Satt Academy, visible page 1, CQ item 1
+- URL: https://sattacademy.com/board-exams/পদার্থবিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+- নোট: Question stem visible in archive; original board scan and full page-set not yet cross-checked; answer verification pending.
+
+### SSC25-DHK-PHY-CQ-02
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Physics Theory
+- বিভাগ/নম্বর/ধরন: CQ / 2 / CQ
+- অধ্যায়: বল
+- উৎস-লোকেটর: Satt Academy, visible page 1, CQ item 2
+- URL: https://sattacademy.com/board-exams/পদার্থবিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+- নোট: Question stem visible in archive; original board scan and full page-set not yet cross-checked; answer verification pending.
+
+**সীমাবদ্ধতা:** উৎস-পৃষ্ঠায় ২৫ MCQ ও ৪০ CQ item বলা হলেও এই batch-এ ৮টি MCQ এবং CQ stimulus-এর অধীনে দৃশ্যমান ২টি subquestion metadata-ই নথিভুক্ত হয়েছে। পূর্ণ প্রশ্নপত্র নয়।
