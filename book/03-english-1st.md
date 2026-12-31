@@ -163,49 +163,109 @@ The current Class 9–10 *English for Today* contents index lists 17 units and 7
 
 ### Lesson 1.2 — “Girl” (Jamaica Kincaid)
 
-1. **Who is the speaker addressing in the text?**  
-   **Answer:** A mother or maternal figure is addressing a young girl.
-2. **What is the dominant form of the speaker’s language?**  
-   **Answer:** The text is mainly a rapid sequence of instructions and warnings.
-3. **What kinds of everyday tasks are mentioned?**  
-   **Answer:** The instructions include washing clothes, cooking, sewing, cleaning, gardening and preparing meals.
-4. **Why does the speaker repeatedly tell the girl how to behave?**  
-   **Answer:** The speaker wants to teach her the social rules and expectations placed on girls and women.
-5. **What does the repeated instructional pattern create?**  
-   **Answer:** It creates a commanding rhythm and conveys the pressure of constant advice.
-6. **How does the girl’s brief response affect the text?**  
-   **Answer:** Her short interruption shows that she has her own voice, although it is often overshadowed by the speaker’s instructions.
-7. **What does the advice about walking and speaking reveal?**  
-   **Answer:** It reveals strict social expectations about female behaviour and reputation.
-8. **Why are household skills emphasised?**  
-   **Answer:** The speaker treats domestic work as an important part of the girl’s preparation for adult life.
-9. **What does the text suggest about gender roles?**  
-   **Answer:** It suggests that society assigns girls many rules and responsibilities based on traditional gender expectations.
-10. **Is the speaker’s advice entirely negative? Explain.**  
-    **Answer:** No. Some advice is practical and protective, but much of it is controlling and shaped by social prejudice.
-11. **Choose the closest meaning of “harbor” in the context of a plant.**  
-    (A) Shelter (B) Destroy (C) Sell (D) Remove  
-    **Answer: (A) Shelter.**
-12. **Choose the closest meaning of “squeeze” in the context of checking bread.**  
-    (A) Throw (B) Press gently (C) Cut (D) Bake  
-    **Answer: (B) Press gently.**
-13. **Which literary technique is created by the repeated instructions?**  
-    (A) Repetition (B) Rhyme scheme (C) Personification only (D) Flashback  
-    **Answer: (A) Repetition.**
-14. **What is the likely effect of the long chain of instructions?**  
-    **Answer:** It makes the reader feel the intensity and pressure of the speaker’s expectations.
-15. **Why does the girl question the speaker about the baker?**  
-    **Answer:** Her question challenges the assumptions behind the warning and reveals that she is not merely a passive listener.
-16. **What conflict is suggested in the text?**  
-    **Answer:** The text suggests a conflict between the mother’s expectations and the girl’s emerging independence.
-17. **What is one major theme of “Girl”?**  
-    **Answer:** A major theme is the way gender expectations and social rules shape a girl’s identity.
-18. **How does the speaker’s tone change or remain consistent?**  
-    **Answer:** The tone remains mostly commanding and instructive, with moments of warning and concern.
-19. **Why is the text relevant to discussions of identity?**  
-    **Answer:** It shows how family and society influence a young person’s behaviour, choices and sense of self.
-20. **Give a suitable alternative title for the text.**  
-    **Answer:** “A Mother’s Instructions” is suitable because the text is built around advice given to a daughter.
+#### Part A — 20 MCQs
+1. Who is the speaker addressing?  
+   (A) A teacher (B) A young girl (C) A group of workers (D) A neighbour  
+   **Answer: (B) A young girl.**
+2. What is the text mainly made of?  
+   (A) Instructions and warnings (B) A travel diary (C) A debate (D) A news report  
+   **Answer: (A) Instructions and warnings.**
+3. Which household activity is mentioned?  
+   (A) Washing clothes (B) Repairing engines (C) Building roads (D) Flying planes  
+   **Answer: (A) Washing clothes.**
+4. What do many instructions concern?  
+   (A) Domestic skills and behaviour (B) Astronomy (C) Sports rules (D) Trade law  
+   **Answer: (A) Domestic skills and behaviour.**
+5. What effect does repetition create?  
+   (A) A forceful rhythm (B) A fixed rhyme (C) A comic ending (D) A change of narrator  
+   **Answer: (A) A forceful rhythm.**
+6. What does advice about public conduct reveal?  
+   (A) Concern about reputation (B) Dislike of education (C) Interest in politics (D) Fear of travel  
+   **Answer: (A) Concern about reputation.**
+7. What is the speaker's usual tone?  
+   (A) Commanding (B) Indifferent (C) Celebratory (D) Playful  
+   **Answer: (A) Commanding.**
+8. What do the girl's brief interruptions show?  
+   (A) She has a voice of her own (B) She has left the room (C) She agrees with everything (D) She is the narrator  
+   **Answer: (A) She has a voice of her own.**
+9. What is suggested by the household instructions?  
+   (A) Domestic work is expected of girls (B) The girl is a doctor (C) The speaker rejects all work (D) The girl lives alone  
+   **Answer: (A) Domestic work is expected of girls.**
+10. Which tension is central to the text?  
+   (A) Tradition and independence (B) War and peace (C) City and village (D) Science and religion  
+   **Answer: (A) Tradition and independence.**
+11. Which literary device is prominent?  
+   (A) Repetition (B) Onomatopoeia only (C) Epic simile (D) Rhyme scheme  
+   **Answer: (A) Repetition.**
+12. Why does the speaker give so much advice?  
+   (A) To prepare the girl for adult roles (B) To describe a journey (C) To teach mathematics (D) To entertain guests  
+   **Answer: (A) To prepare the girl for adult roles.**
+13. What do warnings about behaviour imply?  
+   (A) Girls face strict social expectations (B) Girls have no social roles (C) Reputation is irrelevant (D) The girl is elderly  
+   **Answer: (A) Girls face strict social expectations.**
+14. How can the speaker's attitude best be described?  
+   (A) Concern mixed with control (B) Complete indifference (C) Pure amusement (D) Open hostility only  
+   **Answer: (A) Concern mixed with control.**
+15. What do the girl's questions reveal?  
+   (A) She thinks about the instructions (B) She cannot hear (C) She changes the setting (D) She ends the story  
+   **Answer: (A) She thinks about the instructions.**
+16. Which is a major theme?  
+   (A) Gender expectations shape identity (B) Industrial growth (C) Tourism (D) Military strategy  
+   **Answer: (A) Gender expectations shape identity.**
+17. What does the long flow of commands suggest?  
+   (A) Pressure and limited response (B) A relaxed conversation (C) A formal speech (D) A scientific report  
+   **Answer: (A) Pressure and limited response.**
+18. Closest meaning of 'squeeze'?  
+   (A) Press (B) Scatter (C) Release (D) Ignore  
+   **Answer: (A) Press.**
+19. Closest meaning of 'harbour' as a verb?  
+   (A) Shelter (B) Destroy (C) Divide (D) Reject  
+   **Answer: (A) Shelter.**
+20. What is a balanced reading of the advice?  
+   (A) Practical guidance and restrictive norms (B) Only recipes (C) No concern at all (D) Pure entertainment  
+   **Answer: (A) Practical guidance and restrictive norms.**
+ 
+#### Part B — 20 Written questions with model answers
+1. **Describe the relationship between the speaker and the girl.**  
+   **Answer:** The speaker appears to be the girl's mother or a maternal figure. She gives her advice about household work and social behaviour. Their relationship combines affection, authority and expectations.
+2. **What is the main form of the text?**  
+   **Answer:** It is a continuous stream of instructions and warnings, interrupted briefly by the girl's responses.
+3. **Mention four activities included in the instructions.**  
+   **Answer:** The speaker discusses washing clothes, cooking, sewing and cleaning. She also mentions gardening and food preparation.
+4. **Why does the speaker emphasise household skills?**  
+   **Answer:** She believes the girl should learn practical skills expected of women in her community. This reflects traditional domestic roles.
+5. **How does repetition contribute to the text?**  
+   **Answer:** Repeated commands create a strong rhythm and make the advice seem endless. They convey the pressure of social expectations.
+6. **What do instructions about public behaviour reveal?**  
+   **Answer:** They show that the speaker is concerned about the girl's reputation and believes society judges girls by strict standards.
+7. **How are traditional gender roles presented?**  
+   **Answer:** The speaker links womanhood with domestic duties and careful behaviour, reflecting conventional expectations placed on women.
+8. **Does the speaker show concern for the girl?**  
+   **Answer:** Yes. Some advice is protective and practical, but it can also be controlling because it leaves little room for personal choice.
+9. **Why are the girl's interruptions important?**  
+   **Answer:** They show that she is not entirely passive. She tries to question or clarify the instructions, although her voice is limited.
+10. **What does the girl's question about the baker suggest?**  
+   **Answer:** It shows that she is listening critically and trying to understand the speaker's warning rather than accepting every statement silently.
+11. **Explain the effect of the continuous flow of instructions.**  
+   **Answer:** It makes readers feel the pressure of receiving one command after another and reflects how social rules shape a young girl's life.
+12. **How does the speaker's tone affect the reader?**  
+   **Answer:** The commanding tone conveys authority. The concern behind some advice also suggests that the speaker wants to prepare the girl for adult life.
+13. **What conflict is suggested in the text?**  
+   **Answer:** The text suggests tension between the speaker's traditional expectations and the girl's developing individuality.
+14. **How is identity shaped in the text?**  
+   **Answer:** Family teaching and social expectations influence how the girl is expected to work, speak and behave, shaping her developing identity.
+15. **Why can some instructions be considered protective?**  
+   **Answer:** They teach useful skills and warn the girl about social situations that may expose her to criticism or difficulty.
+16. **Why can some instructions be restrictive?**  
+   **Answer:** They impose narrow standards and leave little space for the girl's own choices, making her responsible for constantly meeting others' expectations.
+17. **Identify two major themes.**  
+   **Answer:** Two major themes are the influence of gender expectations and the tension between parental authority and a young person's independence.
+18. **How does the text connect family life with society?**  
+   **Answer:** The speaker teaches domestic skills and public manners, showing that family instruction is influenced by wider community expectations.
+19. **Give a short critical appreciation of the text.**  
+   **Answer:** Jamaica Kincaid's 'Girl' uses a continuous series of instructions to explore authority, gender roles and identity. Repetition creates pressure, while the girl's brief interruptions suggest an emerging independent voice.
+20. **What message can modern readers take from the text?**  
+   **Answer:** Readers can value practical guidance while questioning unfair restrictions based on gender. Young people should be prepared for life and also allowed to develop their own identities.
 
 ### Lesson 1.3 — “O Me! O Life!” (Walt Whitman)
 
