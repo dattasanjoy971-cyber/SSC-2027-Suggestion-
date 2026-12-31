@@ -63,21 +63,21 @@ Sonabhan lived with her only son, Ameen, in a village. Her husband had died, and
 #### Question 1. Choose the correct answer. (1×7=7)
 
 1. Where did Sonabhan live?
-   - (a) In a city  (b) In a village  (c) In a forest  (d) In a town
+   - (a) In a city  (b) In a forest  (c) In a town  (d) In a village
 2. Who was the centre of Sonabhan's life?
-   - (a) Her neighbour  (b) Her brother  (c) Ameen  (d) Moti
+   - (a) Ameen  (b) Her neighbour  (c) Her brother  (d) Moti
 3. Why did Sonabhan become worried?
-   - (a) Ameen wanted to join the Liberation War  (b) She lost her house  (c) She moved to a city  (d) Moti ran away
+   - (a) She lost her house  (b) She moved to a city  (c) Ameen wanted to join the Liberation War  (d) Moti ran away
 4. What did Sonabhan find in Moti?
    - (a) A business partner  (b) A family companion  (c) A guard  (d) A farm worker
 5. Where was Moti buried?
-   - (a) Near the river  (b) In the market  (c) Beside her husband's grave  (d) In the schoolyard
+   - (a) Beside her husband's grave  (b) Near the river  (c) In the market  (d) In the schoolyard
 6. The word “companion” means—
-   - (a) enemy  (b) friend  (c) stranger  (d) customer
+   - (a) enemy  (b) stranger  (c) friend  (d) customer
 7. Which theme is most evident in the passage?
-   - (a) Industrialisation  (b) Affection and loneliness  (c) Tourism  (d) Political rivalry
+   - (a) Industrialisation  (b) Tourism  (c) Political rivalry  (d) Affection and loneliness
 
-**Answer key:** 1(b), 2(c), 3(a), 4(b), 5(c), 6(b), 7(b).
+**Answer key:** 1(d), 2(a), 3(c), 4(b), 5(a), 6(c), 7(d).
 
 #### Question 2. Answer the following questions. (2×5=10)
 
@@ -278,21 +278,21 @@ Environmental pollution is a serious problem because it affects air, water and s
 #### Question 1. Choose the correct answer. (1×7=7)
 
 1. Which of the following is affected by environmental pollution?
-   - (a) Air only  (b) Water only  (c) Soil only  (d) Air, water and soil
+   - (a) Air only  (b) Water only  (c) Air, water and soil  (d) Soil only
 2. Smoke from vehicles and factories mainly pollutes—
-   - (a) air  (b) underground minerals  (c) sunlight  (d) forests only
+   - (a) underground minerals  (b) sunlight  (c) forests only  (d) air
 3. What can pollute rivers?
-   - (a) Untreated industrial waste  (b) Clean rainwater  (c) Fresh air  (d) Sunlight
+   - (a) Clean rainwater  (b) Untreated industrial waste  (c) Fresh air  (d) Sunlight
 4. Excessive chemicals may damage—
    - (a) soil  (b) the moon  (c) stars  (d) sound
 5. Which action can individuals take?
-   - (a) Dump waste into rivers  (b) Dispose of waste properly  (c) Burn more plastic  (d) Ignore cleanliness
+   - (a) Dump waste into rivers  (b) Burn more plastic  (c) Dispose of waste properly  (d) Ignore cleanliness
 6. The word “enforce” means—
-   - (a) cancel  (b) make people obey  (c) forget  (d) hide
+   - (a) cancel  (b) forget  (c) hide  (d) make people obey
 7. The passage suggests that pollution control requires—
-   - (a) only individual action  (b) only government action  (c) both personal and organised action  (d) no action
+   - (a) both personal and organised action  (b) only government action  (c) no action  (d) only individual action
 
-**Answer key:** 1(d), 2(a), 3(a), 4(a), 5(b), 6(b), 7(c).
+**Answer key:** 1(c), 2(d), 3(b), 4(a), 5(c), 6(d), 7(a).
 
 #### Question 2. Answer the following questions. (2×5=10)
 
