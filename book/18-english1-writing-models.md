@@ -4,7 +4,7 @@
 
 This file contains original practice models for the writing section of SSC 2027 English First Paper. The prescribed pattern assigns 15 marks to completing a story and 15 marks to dialogue writing. Each story completion has a supplied opening cue, a complete continuation, a suitable title and a clear ending. Each dialogue is written as a natural exchange with relevant points and a closing.
 
-These are original model answers, not copied board questions. Topic selection is for broad practice and does not claim to predict the examination. The first ten models in each section are drafted here; the remaining ten per section are planned. The final book will require a language, length and syllabus review.
+These are original model answers, not copied board questions. Topic selection is for broad practice and does not claim to predict the examination. The first fifteen models in each section are drafted here; the remaining five per section are planned. The final book will require a language, length and syllabus review.
 
 ---
 
@@ -540,9 +540,262 @@ The incident taught the goat to think before taking a risk.
 
 ## Progress and verification
 
-- Completing-story models drafted: 10 of 20.
-- Dialogue models drafted: 10 of 20.
+- Completing-story models drafted: 15 of 20.
+- Dialogue models drafted: 15 of 20.
 - Each model includes a complete practice answer; independent language review remains pending.
 - The prompts are practice topics, not verified predictions or a substitute for analysis of the complete board-question archive.
 
+
+
+### Model 11 — The Greedy Dog
+
+**Question:** Complete the story and give it a suitable title.
+
+One day, a dog found a piece of meat near a market. It was very happy and decided to take it to a quiet place to eat. On its way, it had to cross a narrow bridge over a stream.
+
+**Model answer — Greed Brings Loss**
+
+As the dog crossed the bridge, it looked down into the clear water. It saw its own reflection and mistook it for another dog carrying a larger piece of meat. The greedy dog wanted that piece too.
+
+It opened its mouth and barked at the reflection. At once, the meat slipped from its mouth and fell into the water. The current carried it away. The dog searched for the meat but could not find it.
+
+It returned home hungry and disappointed. It then realised that it had lost what it already had because it wanted more.
+
+**Moral:** Be content with what you have; greed brings loss.
+
+### Model 12 — The Pied Piper of Hamelin
+
+**Question:** Complete the story and give it a suitable title.
+
+Long ago, the town of Hamelin was troubled by a large number of rats. They entered houses, spoiled food and spread fear among the people. The townspeople did not know how to get rid of them.
+
+**Model answer — Keep Your Promises**
+
+One day, a strange piper came to the town and promised to drive away the rats in return for a payment. The mayor agreed. The piper began to play his pipe, and the rats followed him out of the town towards a river. They were swept away, and the people became free from the trouble.
+
+But when the piper returned for his payment, the mayor refused to give him the promised money. The piper became angry and played his pipe again. This time, the children of the town followed him out of the town.
+
+The people were frightened and regretted the mayor's dishonesty. They searched for the children and finally understood the seriousness of breaking a promise. The mayor arranged to pay the piper, and the town learned a lasting lesson.
+
+**Moral:** Always keep your promises.
+
+### Model 13 — Slow and Steady Wins the Race
+
+**Question:** Complete the story and give it a suitable title.
+
+One day, a hare met a tortoise on a forest path. The hare laughed at the tortoise for moving so slowly. The tortoise calmly challenged the hare to a race.
+
+**Model answer — Slow and Steady Wins the Race**
+
+The hare accepted the challenge with great confidence. Soon the race began. The hare ran very fast and went far ahead. Looking back, it saw the tortoise moving slowly and thought there was no chance of losing.
+
+The hare decided to rest under a tree. It fell asleep. Meanwhile, the tortoise continued moving at the same steady pace. It did not stop or become discouraged.
+
+After some time, the tortoise passed the sleeping hare and reached the finishing point. When the hare woke up, it ran as fast as it could, but it was too late. The tortoise had already won.
+
+The hare learned that overconfidence and carelessness can destroy even a strong competitor's chances.
+
+**Moral:** Slow and steady wins the race.
+
+### Model 14 — Bayazid's Love for His Mother
+
+**Question:** Complete the story and give it a suitable title.
+
+Bayazid Bostami was a devoted son. He loved and respected his mother deeply. One night, his mother woke up and asked him to bring her a glass of water.
+
+**Model answer — Love and Respect for Parents**
+
+Bayazid immediately went to fetch water, but he found that there was no water in the house. He went outside to a nearby source and brought some water. By the time he returned, his mother had fallen asleep.
+
+He did not want to disturb her rest. So he stood beside her bed, holding the glass and waiting patiently. The night passed, but he continued to wait. In the morning, his mother woke up and saw him standing there.
+
+She was moved by his devotion and prayed for him. Bayazid felt happy because he had been able to serve his mother. His conduct became an example of respect and love for parents.
+
+**Moral:** Serving and respecting parents is a noble duty.
+
+### Model 15 — The Two Cats and the Monkey
+
+**Question:** Complete the story and give it a suitable title.
+
+One day, two cats found a piece of bread on the road. Both wanted to eat it, but neither was willing to share equally. Soon they began to quarrel over the bread.
+
+**Model answer — Do Not Let Others Exploit Your Quarrel**
+
+A clever monkey was passing by. Seeing the cats quarrelling, it offered to divide the bread fairly. The cats agreed and gave the bread to the monkey.
+
+The monkey broke the bread into two pieces, but one piece looked larger than the other. It took a bite from the larger piece to make them equal. Now the other piece became larger, so it took a bite from that one too.
+
+The monkey continued doing this until only two tiny pieces remained. It ate those pieces as its fee and left. The cats realised that their quarrel had allowed the monkey to take all the bread.
+
+They regretted their foolishness and decided to share fairly in the future.
+
+**Moral:** Quarrelling can make others take advantage of you.
+
+---
+
+### Model 11 — Duties of a Student
+
+**Question:** Write a dialogue between you and your friend about the duties of a student.
+
+**Model answer**
+
+**You:** Hello, Imran. What do you think is the main duty of a student?
+
+**Imran:** A student's first duty is to study sincerely and gain knowledge.
+
+**You:** Is academic study enough?
+
+**Imran:** No. Students should also develop honesty, discipline and good manners.
+
+**You:** They should respect teachers and parents too.
+
+**Imran:** Certainly. They should follow school rules and help maintain a positive learning environment.
+
+**You:** What about society?
+
+**Imran:** Students can help others, keep their surroundings clean and take part in social activities.
+
+**You:** Should they take part in games and cultural programmes?
+
+**Imran:** Yes. These activities develop teamwork, confidence and creativity.
+
+**You:** I think students should also use technology responsibly.
+
+**Imran:** I agree. They must avoid wasting time online and use digital resources for learning.
+
+**You:** A responsible student can become a good citizen.
+
+**Imran:** Exactly. Our actions today shape our future.
+
+### Model 12 — Benefits of Early Rising
+
+**Question:** Write a dialogue between you and your friend about the benefits of early rising.
+
+**Model answer**
+
+**You:** Good morning, Sajal. You are looking fresh today.
+
+**Sajal:** Good morning. I have developed the habit of getting up early.
+
+**You:** What benefits have you noticed?
+
+**Sajal:** The morning is quiet, so I can study with better concentration. I also have enough time for exercise.
+
+**You:** Does it help you manage your day?
+
+**Sajal:** Yes. I can plan my tasks without rushing.
+
+**You:** Some people find it difficult to wake up early.
+
+**Sajal:** They should go to bed at a regular time and avoid using phones late at night.
+
+**You:** Is early rising useful for health?
+
+**Sajal:** A regular sleep routine supports health, but we must also get enough sleep.
+
+**You:** That is important. Waking early after sleeping too little is not healthy.
+
+**Sajal:** Exactly. The key is a balanced routine.
+
+**You:** I will try to follow one from tonight.
+
+**Sajal:** Good. Start gradually and be consistent.
+
+### Model 13 — Village Life and City Life
+
+**Question:** Write a dialogue between you and your friend about the advantages and disadvantages of village life and city life.
+
+**Model answer**
+
+**You:** Hello, Rina. Would you prefer to live in a village or a city?
+
+**Rina:** I like both for different reasons. Village life is peaceful and close to nature.
+
+**You:** Villages often have fresh air, open spaces and strong community relationships.
+
+**Rina:** Yes, but some villages have limited access to specialised hospitals, higher education and certain jobs.
+
+**You:** Cities offer more educational institutions, hospitals and employment opportunities.
+
+**Rina:** They also provide better transport and access to many services.
+
+**You:** But city life can be noisy, crowded and expensive.
+
+**Rina:** Traffic congestion and air pollution are serious problems too.
+
+**You:** How can villages develop?
+
+**Rina:** We need better roads, schools, healthcare, internet and job opportunities.
+
+**You:** Cities also need better planning and greener public spaces.
+
+**Rina:** Exactly. Development should improve people's quality of life everywhere.
+
+### Model 14 — Female Education
+
+**Question:** Write a dialogue between you and your friend about the importance of female education.
+
+**Model answer**
+
+**You:** Hello, Nusrat. Why is female education important for national development?
+
+**Nusrat:** Because education gives girls knowledge, confidence and the ability to make informed decisions.
+
+**You:** Does it benefit families too?
+
+**Nusrat:** Yes. Educated women can contribute to family income, health awareness and children's education.
+
+**You:** It also helps reduce early marriage and harmful social practices.
+
+**Nusrat:** Correct. Every girl should have the opportunity to complete her education safely.
+
+**You:** What prevents some girls from attending school?
+
+**Nusrat:** Poverty, distance, unsafe transport, discrimination and lack of facilities can create barriers.
+
+**You:** How can we address these problems?
+
+**Nusrat:** Families, schools and government should provide support, safe learning environments and financial assistance where needed.
+
+**You:** Boys and men should also support equal opportunities.
+
+**Nusrat:** Certainly. Education is a right, not a privilege.
+
+**You:** An educated girl can help build an educated nation.
+
+**Nusrat:** I completely agree.
+
+### Model 15 — Climate Change and Its Effects
+
+**Question:** Write a dialogue between you and your friend about climate change and its effects.
+
+**Model answer**
+
+**You:** Hello, Fahim. Have you noticed the unusual heat and changing weather patterns?
+
+**Fahim:** Yes. Climate change is affecting many parts of the world, including Bangladesh.
+
+**You:** What causes climate change?
+
+**Fahim:** The main human causes include burning fossil fuels, deforestation and some industrial activities that increase greenhouse gases.
+
+**You:** What effects can we see in Bangladesh?
+
+**Fahim:** Rising temperatures, irregular rainfall, floods, droughts, stronger coastal risks and saltwater intrusion can affect people and agriculture.
+
+**You:** How can we reduce the problem?
+
+**Fahim:** We can save energy, use cleaner transport, protect forests and reduce waste.
+
+**You:** But individual action alone is not enough.
+
+**Fahim:** True. Governments and industries must also reduce emissions and improve climate adaptation.
+
+**You:** Communities should prepare for floods and cyclones too.
+
+**Fahim:** Yes. Awareness and preparedness can reduce harm.
+
+**You:** Let us take part in environmental activities at school.
+
+**Fahim:** Good idea. Protecting the environment is everyone's responsibility.
 
