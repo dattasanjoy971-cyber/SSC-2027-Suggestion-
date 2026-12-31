@@ -102,7 +102,7 @@ Choose one passage from the prescribed 2027 English For Today textbook. The text
 3. Gap filling (5×1=5): complete five gaps using accurate words/phrases from the seen text.  
 **Marking:** one mark per correct MCQ/gap; short answers are marked for relevant content and textual accuracy.
 
-**Part B: Unseen passage — 38 marks**  
+**Part B: Unseen passage — 28 marks**  
 Read this original practice passage.
 
 **A village water project:** A village faced a shortage of safe drinking water during the dry season. A group of young volunteers surveyed the wells, discussed the problem with health workers and arranged a community meeting. The residents decided to repair a deep tube well and collect rainwater from the roofs of public buildings. The volunteers also prepared simple posters explaining how to keep stored water covered and clean. The project did not solve every water problem, but it reduced the distance many families had to walk and improved awareness about hygiene. The villagers agreed to maintain the facilities together.
