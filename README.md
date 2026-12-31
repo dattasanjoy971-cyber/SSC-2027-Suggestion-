@@ -42,3 +42,11 @@ python scripts/build_book.py
 - `research/2016-2025-preliminary-audit.md`
 - `research/question-ledger-template.csv`
 - `data/source-register.csv`
+
+
+## বাংলা ২য় ও English 2nd: পূর্ণাঙ্গ revision ও decade audit
+- `book/02-bangla-2nd.md`: ২০২৭ কাঠামো, ব্যাকরণ MCQ, ছয় ধরনের নির্মিতি, নমুনা উত্তর ও মডেল টেস্ট।
+- `book/04-english-2nd.md`: ২০২৭ grammar/writing pattern, দুইটি grammar practice set, writing models ও model test।
+- `research/language-paper-10-year-audit.md`: ২০১৬–২০২৫ public archive coverage, board/year index, source confidence, ২০২১/২০২২ syllabus regime এবং GitHub repository review।
+
+**গুরুত্বপূর্ণ:** archive counter-কে unique original question count বলা হয়নি। পূর্ণ original-paper deduplication ledger না হওয়া পর্যন্ত ১০০% common বা exact decade unique total দাবি করা হবে না.
