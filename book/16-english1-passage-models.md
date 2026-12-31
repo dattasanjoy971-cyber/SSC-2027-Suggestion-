@@ -487,7 +487,7 @@ A pastime is an activity people enjoy in their free time. It may be indoor or ou
 1. A pastime is enjoyed during— (a) free time (b) examination (c) illness (d) sleep.
 2. Which is an outdoor pastime? (a) stamp collecting (b) walking (c) drawing (d) listening to music.
 3. Reading may improve— (a) height (b) weather (c) language ability (d) traffic.
-4. Outdoor games help maintain— (a) laziness (b) noise (c) pollution. (d) physical fitness
+4. Outdoor games help maintain— (a) laziness (b) noise (c) pollution (d) physical fitness.
 5. People choose hobbies according to their— (a) interests (b) shoe size (c) neighbours' age (d) house colour.
 6. “Neglect” means— (a) improve (b) fail to care for (c) arrange (d) protect.
 7. A responsible pastime should not interfere with— (a) imagination (b) recreation (c) duties (d) relaxation.
@@ -570,11 +570,11 @@ Community radio can help people in coastal areas prepare for cyclones. Local pre
 Reading is a useful pastime because it develops both knowledge and imagination. A regular reader becomes familiar with new words, sentence patterns and different ways of expressing ideas. This habit can improve spelling, comprehension and writing. Books also introduce readers to people, places and events beyond their personal experience. Newspapers and reliable magazines help them understand current affairs. A learner who finds reading difficult can begin with short stories or articles on familiar subjects. Gradually, the learner may move to longer and more challenging texts. A library and a fixed daily reading period can make the habit easier to maintain. Reading is most rewarding when people reflect on ideas instead of memorising words mechanically.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. Reading develops knowledge and— (a) noise (b) waste (c) anger. (d) imagination
+1. Reading develops knowledge and— (a) noise (b) waste (c) anger (d) imagination.
 2. A regular reader learns new— (a) accidents (b) diseases (c) words (d) excuses.
 3. Reading can improve— (a) rainfall (b) comprehension (c) traffic (d) eyesight instantly.
 4. Which source helps readers follow current affairs? (a) reliable newspapers (b) empty pages (c) toy catalogues only (d) random rumours.
-5. A beginner should start with— (a) the longest book (b) no reading (c) blind memorisation. (d) short familiar texts
+5. A beginner should start with— (a) the longest book (b) no reading (c) blind memorisation (d) short familiar texts.
 6. “Gradually” means— (a) suddenly (b) never (c) step by step (d) carelessly.
 7. Reading is rewarding when readers— (a) memorise mechanically (b) reflect on ideas (c) ignore meaning (d) avoid texts.
 
@@ -657,11 +657,11 @@ Nepal is a landlocked country in South Asia. The Himalayan mountain range extend
 
 #### Question 1. Choose the correct answer. (1×7=7)
 1. Nepal is in— (a) Europe (b) South Asia (c) Africa (d) South America.
-2. Nepal is a— (a) large island (b) desert state (c) coastal peninsula. (d) landlocked country
+2. Nepal is a— (a) large island (b) desert state (c) coastal peninsula (d) landlocked country.
 3. Mount Everest is on the Nepal-China— (a) border (b) coastline (c) railway (d) plain.
 4. Which activity attracts visitors? (a) deep-sea diving (b) desert sailing (c) trekking (d) whale hunting.
 5. Tourism provides work for— (a) astronauts only (b) guides (c) sailors only (d) miners only.
-6. “Fragile” means— (a) permanent (b) unlimited (c) noisy. (d) easily damaged
+6. “Fragile” means— (a) permanent (b) unlimited (c) noisy (d) easily damaged.
 7. Responsible tourists should— (a) respect local customs (b) damage forests (c) litter trails (d) ignore heritage.
 
 **Answer key:** 1(b), 2(d), 3(a), 4(c), 5(b), 6(d), 7(a).
@@ -744,11 +744,11 @@ A dream may be a personal ambition or a hope for a better world. It gives people
 #### Question 1. Choose the correct answer. (1×7=7)
 1. A dream may be a personal— (a) accident (b) punishment (c) ambition (d) rumour.
 2. A dream gives people— (a) a goal (b) an excuse (c) a disease (d) a delay.
-3. Which quality supports progress? (a) idleness (b) dishonesty (c) carelessness. (d) discipline
+3. Which quality supports progress? (a) idleness (b) dishonesty (c) carelessness (d) discipline.
 4. A better society should be free from— (a) equal rights (b) discrimination (c) respect (d) cooperation.
 5. Failure may teach— (a) only fear (b) nothing at all (c) valuable lessons (d) selfishness.
 6. “Ambition” means— (a) a strong desire to achieve something (b) a random event (c) a physical illness (d) a short rest.
-7. A dream should inspire— (a) empty wishes (b) discrimination (c) neglect. (d) responsible action
+7. A dream should inspire— (a) empty wishes (b) discrimination (c) neglect (d) responsible action.
 
 **Answer key:** 1(c), 2(a), 3(d), 4(b), 5(c), 6(a), 7(d).
 
@@ -829,11 +829,11 @@ Rosamond was walking with her mother when she noticed a beautiful purple jar in 
 #### Question 1. Choose the correct answer. (1×7=7)
 1. What attracted Rosamond in the shop window? (a) a book (b) a pair of gloves (c) a purple jar (d) a toy.
 2. Who was with Rosamond? (a) her teacher (b) her mother (c) her sister (d) her friend.
-3. What did Rosamond admire about the jar? (a) its price tag only (b) its weight (c) its lid only. (d) its colour and shape
+3. What did Rosamond admire about the jar? (a) its price tag only (b) its weight (c) its lid only (d) its colour and shape.
 4. What did her mother encourage her to consider? (a) consequences (b) rumours (c) advertisements (d) games.
 5. The episode presents a conflict between desire and— (a) weather (b) travel (c) practical need (d) friendship.
 6. “Attraction” means— (a) a warning (b) something that draws interest (c) a punishment (d) a delay.
-7. The main lesson is to— (a) judge only by appearance (b) buy everything admired (c) ignore advice. (d) think carefully before choosing
+7. The main lesson is to— (a) judge only by appearance (b) buy everything admired (c) ignore advice (d) think carefully before choosing.
 
 **Answer key:** 1(c), 2(b), 3(d), 4(a), 5(c), 6(b), 7(d).
 
@@ -913,11 +913,11 @@ A mobile library takes books to people who cannot easily visit a public library.
 Rosamond's choice of the jar brings an unexpected disappointment. She had believed that its attractive purple colour belonged to the glass itself. After the liquid inside is removed, the jar no longer looks as she had imagined. The incident makes her realise that she judged the object by its appearance without examining it carefully. Her mother uses the experience to help her understand the difference between wanting something and knowing its real value. The disappointment is not merely about a household object; it is also a lesson in observation, patience and decision-making. A person should gather enough information before making a choice, especially when that choice means giving up another useful opportunity.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. What caused Rosamond's disappointment? (a) the jar broke (b) her mother lost it (c) it was stolen. (d) its colour was not what she expected
+1. What caused Rosamond's disappointment? (a) the jar broke (b) her mother lost it (c) it was stolen (d) its colour was not what she expected.
 2. What had she assumed about the colour? (a) it came from sunlight (b) it belonged to the glass (c) it was painted outside (d) it changed at night.
 3. What happened when the liquid was removed? (a) it became larger (b) it turned into metal (c) the jar lost its purple appearance (d) it disappeared.
 4. What had Rosamond failed to do? (a) examine the jar carefully (b) visit the shop (c) ask for directions (d) carry a basket.
-5. The incident teaches the value of— (a) haste (b) boasting (c) imitation. (d) careful observation
+5. The incident teaches the value of— (a) haste (b) boasting (c) imitation (d) careful observation.
 6. “Unexpected” means— (a) carefully planned (b) not anticipated (c) ordinary (d) repeated.
 7. A wise choice requires— (a) only excitement (b) guesswork (c) enough information (d) pressure.
 
@@ -1000,11 +1000,11 @@ The story of the purple jar shows how a small decision can reveal a person's way
 
 #### Question 1. Choose the correct answer. (1×7=7)
 1. The central object in the story is— (a) a silver plate (b) a purple jar (c) a wooden box (d) a blue dress.
-2. Rosamond is first guided by— (a) a scientific test (b) a price list (c) a neighbour. (d) appearance
+2. Rosamond is first guided by— (a) a scientific test (b) a price list (c) a neighbour (d) appearance.
 3. Her mother's advice focuses on— (a) usefulness and consequences (b) fashion only (c) speed (d) competition.
 4. The jar teaches Rosamond that appearances may be— (a) permanent (b) irrelevant to all choices (c) deceptive (d) expensive.
 5. The mother's method allows Rosamond to learn through— (a) punishment only (b) experience (c) rumours (d) imitation.
-6. “Reflection” means— (a) loud argument (b) quick purchase (c) physical movement. (d) careful thought
+6. “Reflection” means— (a) loud argument (b) quick purchase (c) physical movement (d) careful thought.
 7. The story values— (a) practical wisdom (b) impulsive desire (c) careless spending (d) vanity.
 
 **Answer key:** 1(b), 2(d), 3(a), 4(c), 5(b), 6(d), 7(a).
@@ -1087,11 +1087,11 @@ In the story of “A Pound of Flesh”, a financial agreement becomes a serious 
 #### Question 1. Choose the correct answer. (1×7=7)
 1. The conflict begins with a— (a) school competition (b) journey (c) financial agreement (d) festival.
 2. Who borrows money from Shylock? (a) Antonio (b) Bassanio (c) Portia (d) the Duke.
-3. The bond contains an unusual— (a) gift (b) holiday (c) reward. (d) penalty
+3. The bond contains an unusual— (a) gift (b) holiday (c) reward (d) penalty.
 4. Where is the dispute examined? (a) a market (b) a court (c) a school (d) a harbour.
 5. The story raises the question of— (a) farming methods (b) travel plans (c) mercy and justice (d) sportsmanship.
 6. “Obligation” means— (a) a duty or commitment (b) a celebration (c) a rumour (d) a decoration.
-7. The passage warns against decisions controlled by— (a) fairness (b) reason (c) compassion. (d) personal resentment
+7. The passage warns against decisions controlled by— (a) fairness (b) reason (c) compassion (d) personal resentment.
 
 **Answer key:** 1(c), 2(a), 3(d), 4(b), 5(c), 6(a), 7(d).
 
@@ -1173,7 +1173,7 @@ Loneliness is a feeling of being emotionally disconnected from other people. A p
 1. Loneliness is mainly a feeling of— (a) emotional disconnection (b) physical strength (c) celebration (d) curiosity.
 2. A person may feel lonely even when— (a) travelling alone only (b) asleep (c) surrounded by others (d) reading.
 3. Which may cause loneliness? (a) healthy friendship (b) separation or loss (c) shared understanding (d) support.
-4. Solitude may be— (a) always harmful (b) a disease (c) a punishment. (d) peaceful and useful
+4. Solitude may be— (a) always harmful (b) a disease (c) a punishment (d) peaceful and useful.
 5. One helpful step is to— (a) talk to a trusted person (b) avoid everyone forever (c) hide every feeling (d) reject support.
 6. “Empathy” means— (a) making fun of someone (b) ignoring others (c) understanding another person's feelings (d) giving orders.
 7. The passage advises people not to— (a) build relationships (b) judge quiet people unfairly (c) include others (d) listen carefully.
@@ -1256,11 +1256,11 @@ A secondary school formed a peer support group to help new students adjust to sc
 Solitude means spending time alone by choice. It can give a person an opportunity to think, read, create or enjoy nature without interruption. Writers and artists sometimes seek solitude because quiet surroundings help them concentrate. A student may also use a short period alone to review lessons and organise ideas. However, solitude should not become complete isolation. Human beings need friendship, cooperation and emotional support. The value of being alone depends on whether it is chosen and balanced with healthy social contact. A person who enjoys solitude can still maintain close relationships and participate in community life. Thus, solitude may strengthen self-understanding without requiring a person to withdraw from society.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. Solitude means being alone— (a) by force in every case (b) during illness only (c) without awareness. (d) by choice
+1. Solitude means being alone— (a) by force in every case (b) during illness only (c) without awareness (d) by choice.
 2. Solitude may help a person— (a) avoid all duties (b) think and create (c) forget language (d) reject learning.
 3. Writers may seek solitude to— (a) create noise (b) avoid every reader (c) concentrate (d) stop writing.
 4. The passage warns that solitude should not become— (a) complete isolation (b) reflection (c) reading (d) creativity.
-5. Human beings need friendship and— (a) permanent silence (b) loneliness (c) separation. (d) emotional support
+5. Human beings need friendship and— (a) permanent silence (b) loneliness (c) separation (d) emotional support.
 6. “Interruption” means— (a) a reward (b) something that breaks concentration (c) a plan (d) a success.
 7. Balanced solitude can strengthen— (a) social rejection (b) fear (c) self-understanding (d) confusion.
 
@@ -1343,11 +1343,11 @@ Louise Mallard is told that her husband has died in a railway accident. Because 
 
 #### Question 1. Choose the correct answer. (1×7=7)
 1. Louise Mallard is informed about her husband's— (a) promotion (b) death (c) journey abroad (d) illness.
-2. Who is Louise's sister? (a) Mary (b) Laura (c) Helen. (d) Josephine
+2. Who is Louise's sister? (a) Mary (b) Laura (c) Helen (d) Josephine.
 3. Why is the news given gently? (a) Louise has a heart condition (b) she is travelling (c) she is a child (d) she cannot read.
 4. Where does Louise go after hearing the news? (a) to the station (b) to a market (c) to her room (d) to a school.
 5. What does the open window help her notice? (a) a storm at sea (b) signs of spring (c) a crowded market (d) a railway engine.
-6. The story explores the desire for— (a) wealth only (b) travel (c) fame. (d) independence
+6. The story explores the desire for— (a) wealth only (b) travel (c) fame (d) independence.
 7. The ending changes the reader's— (a) understanding of events (b) knowledge of geography (c) interest in sports (d) daily schedule.
 
 **Answer key:** 1(b), 2(d), 3(a), 4(c), 5(b), 6(d), 7(a).
@@ -1430,11 +1430,11 @@ Graffiti is writing, drawing or painting made on walls and other public surfaces
 #### Question 1. Choose the correct answer. (1×7=7)
 1. Graffiti may include writing, drawing or— (a) farming (b) cooking (c) painting (d) weaving.
 2. Graffiti can communicate— (a) ideas (b) rainfall (c) weight (d) temperature only.
-3. It may express— (a) sleep (b) hunger only (c) silence. (d) protest
+3. It may express— (a) sleep (b) hunger only (c) silence (d) protest.
 4. Graffiti is more appropriate when it is created— (a) on any private wall (b) with permission (c) on historic objects (d) secretly everywhere.
 5. Unauthorised painting may cause— (a) better roads (b) clean water (c) damage and conflict (d) new forests.
 6. “Designated” means— (a) officially selected for a purpose (b) hidden (c) accidental (d) damaged.
-7. The passage connects creativity with— (a) carelessness (b) destruction (c) secrecy. (d) responsibility
+7. The passage connects creativity with— (a) carelessness (b) destruction (c) secrecy (d) responsibility.
 
 **Answer key:** 1(c), 2(a), 3(d), 4(b), 5(c), 6(a), 7(d).
 
@@ -1516,7 +1516,7 @@ Being a friend of the Earth means treating natural resources with care and under
 1. A friend of the Earth treats natural resources with— (a) care (b) waste (c) neglect (d) greed.
 2. Which action helps reduce waste? (a) burning plastic (b) dumping rubbish (c) reusing materials (d) wasting paper.
 3. Young trees need— (a) neglect (b) protection and care (c) more plastic (d) no water.
-4. Saving electricity and water reduces pressure on— (a) traffic lights (b) school rules (c) bookshelves. (d) natural resources
+4. Saving electricity and water reduces pressure on— (a) traffic lights (b) school rules (c) bookshelves (d) natural resources.
 5. Industries should manage waste— (a) safely (b) carelessly (c) secretly (d) rarely.
 6. “Regularly” means— (a) once by chance (b) never (c) repeatedly (d) suddenly.
 7. Environmental care becomes effective through— (a) one-day slogans only (b) consistent habits and cooperation (c) wasteful behaviour (d) indifference.
@@ -1599,11 +1599,11 @@ Residents of an apartment block noticed that paper, food scraps and plastic were
 A cyclone is a powerful storm that can bring strong winds, heavy rain and storm surges to coastal areas. Preparedness reduces danger before the storm reaches land. Weather agencies monitor conditions and issue warnings, while local authorities arrange shelters and evacuation support. Families should know the nearest safe shelter, keep essential medicines and documents ready and follow official instructions. Fishermen should avoid going to sea when warnings are issued. During a cyclone, people should stay away from windows and damaged electrical lines. After the storm, they should return home only when authorities say it is safe. Timely warnings, planning and cooperation can reduce loss of life.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. A cyclone may bring strong winds and— (a) snowfall in deserts (b) drought only (c) heat without wind. (d) heavy rain
+1. A cyclone may bring strong winds and— (a) snowfall in deserts (b) drought only (c) heat without wind (d) heavy rain.
 2. Who monitors weather conditions? (a) shopkeepers (b) weather agencies (c) bus passengers (d) tourists.
 3. Local authorities arrange— (a) holidays (b) markets (c) shelters (d) sports events.
 4. Families should keep medicines and— (a) documents ready (b) toys only (c) heavy furniture outside (d) wet clothes.
-5. Fishermen should avoid going to sea when— (a) the sky is clear (b) the market opens (c) school closes. (d) warnings are issued
+5. Fishermen should avoid going to sea when— (a) the sky is clear (b) the market opens (c) school closes (d) warnings are issued.
 6. “Evacuation” means— (a) planting crops (b) moving people away from danger (c) repairing a boat (d) buying food.
 7. Loss of life can be reduced through warnings and— (a) rumours (b) delay (c) cooperation (d) carelessness.
 
@@ -1686,11 +1686,11 @@ Pastimes in Bangladesh have changed as lifestyles and technology have developed.
 
 #### Question 1. Choose the correct answer. (1×7=7)
 1. Pastimes in Bangladesh have changed with lifestyle and— (a) rainfall only (b) technology (c) mountain height (d) soil colour.
-2. Which was a common traditional pastime? (a) online gaming (b) video streaming (c) social media scrolling. (d) visiting neighbours
+2. Which was a common traditional pastime? (a) online gaming (b) video streaming (c) social media scrolling (d) visiting neighbours.
 3. Outdoor games encourage— (a) physical movement (b) screen time (c) isolation (d) inactivity.
 4. Which modern device is mentioned? (a) typewriter only (b) compass (c) smartphone (d) telescope.
 5. Excessive screen use may reduce— (a) electricity supply (b) face-to-face conversation (c) road length (d) rainfall.
-6. “Excessive” means— (a) very little (b) balanced (c) necessary. (d) too much
+6. “Excessive” means— (a) very little (b) balanced (c) necessary (d) too much.
 7. A balanced routine should combine digital tools with— (a) reading and sports (b) screen use only (c) isolation (d) inactivity.
 
 **Answer key:** 1(b), 2(d), 3(a), 4(c), 5(b), 6(d), 7(a).
@@ -1773,11 +1773,11 @@ Sri Lanka is an island country in the Indian Ocean, south of India. Its landscap
 #### Question 1. Choose the correct answer. (1×7=7)
 1. Sri Lanka is an island country in the— (a) Atlantic Ocean (b) Arctic Ocean (c) Indian Ocean (d) Pacific Ocean.
 2. Sri Lanka lies to the— (a) south of India (b) north of Nepal (c) west of Europe (d) east of Japan.
-3. Which is a feature of its landscape? (a) polar ice fields (b) endless deserts (c) active glaciers only. (d) tea gardens
+3. Which is a feature of its landscape? (a) polar ice fields (b) endless deserts (c) active glaciers only (d) tea gardens.
 4. Visitors are attracted by ancient sites and— (a) factories only (b) wildlife areas (c) traffic jams (d) mines only.
 5. One well-known product is— (a) wheat only (b) wool (c) tea (d) coal.
 6. “Diversity” means— (a) variety (b) sameness (c) silence (d) shortage.
-7. Responsible tourism should preserve— (a) litter (b) pollution (c) damage. (d) heritage
+7. Responsible tourism should preserve— (a) litter (b) pollution (c) damage (d) heritage.
 
 **Answer key:** 1(c), 2(a), 3(d), 4(b), 5(c), 6(a), 7(d).
 
