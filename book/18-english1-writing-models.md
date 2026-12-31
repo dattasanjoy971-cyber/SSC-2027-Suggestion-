@@ -278,6 +278,98 @@ They regretted their foolishness and decided to share fairly in the future.
 
 ---
 
+### Model 16 — The Farmer and His Lazy Sons
+
+**Question:** Complete the story and give it a suitable title.
+
+There lived a farmer in a village. He had three sons who were young and strong but very lazy. They never helped their father in the fields. The farmer was worried about their future.
+
+**Model answer — Hard Work Is the Key to Success**
+
+One day, the farmer became seriously ill. He called his sons and told them that a valuable treasure was hidden somewhere in their field. He advised them to search for it after his death.
+
+After the farmer died, the sons went to the field with spades and began digging. They turned over every part of the land but found no gold or money. They became disappointed.
+
+An old neighbour advised them to sow seeds in the prepared soil. The sons followed his advice. After a few months, the field produced a rich harvest. They sold the crops and earned a good amount of money.
+
+Then they understood what their father had meant. The real treasure was the fertile land and the habit of hard work. They stopped being lazy and worked together.
+
+**Moral:** Hard work brings success.
+
+### Model 17 — A Schoolboy Found Some Money
+
+**Question:** Complete the story and give it a suitable title.
+
+One morning, a schoolboy was going to school. On the way, he noticed a wallet lying beside the road. He picked it up and found some money and an identity card inside.
+
+**Model answer — Honesty Is a Great Virtue**
+
+The boy was surprised to see so much money. He knew that the owner might be worried. Although he came from a poor family, he did not think of keeping the wallet.
+
+He looked at the identity card and found the owner's name and address. After school, he went to the address with the wallet. An elderly man opened the door and looked very anxious. The boy asked him whether he had lost a wallet.
+
+The man described the wallet and its contents. The boy returned it to him. The man was delighted and thanked the boy warmly. He offered a reward, but the boy politely refused, saying that returning lost property was his duty.
+
+The man blessed him and praised his honesty. The boy returned home with a happy heart.
+
+**Moral:** Honesty brings respect and peace of mind.
+
+### Model 18 — The Golden Eggs
+
+**Question:** Complete the story and give it a suitable title.
+
+There lived a poor farmer who had a wonderful goose. Every morning, the goose laid a golden egg. The farmer sold the eggs and gradually became rich.
+
+**Model answer — Greed Destroys Happiness**
+
+At first, the farmer was satisfied with one golden egg a day. But as his wealth increased, he became impatient. He thought that the goose must have a store of gold inside its body.
+
+One day, he told his wife that they could become rich at once if they took all the gold from the goose. His wife warned him not to be greedy, but he did not listen.
+
+The farmer killed the goose and opened its body. To his great disappointment, he found no gold inside. The goose was just like any other goose. Now he had lost the source of his daily golden eggs.
+
+He realised that his greed had destroyed his good fortune. He regretted his foolish decision, but it was too late.
+
+**Moral:** Greed brings ruin.
+
+### Model 19 — The Clever Fox and the Crow
+
+**Question:** Complete the story and give it a suitable title.
+
+One day, a crow found a piece of cheese and flew to a tree. It sat on a branch with the cheese in its beak. A hungry fox was passing under the tree and noticed the food.
+
+**Model answer — Beware of Flattery**
+
+The fox wanted the cheese but could not reach the crow. It decided to use a trick. It looked up and praised the crow's beautiful feathers. It said that the crow must have a wonderful voice too.
+
+The crow felt proud after hearing the praise. The fox continued flattering it and asked it to sing a song. The foolish crow forgot that it was holding the cheese in its beak.
+
+As soon as it opened its mouth to caw, the cheese fell to the ground. The fox quickly picked it up and ran away. The crow realised that the fox had praised it only to get the food.
+
+It felt ashamed and decided not to trust sweet words blindly.
+
+**Moral:** Beware of flatterers.
+
+### Model 20 — The Kind Stranger
+
+**Question:** Complete the story and give it a suitable title.
+
+One rainy evening, a young student was returning home from school. On a quiet road, he saw an elderly man struggling to cross a flooded stretch. Many people passed by, but nobody stopped to help.
+
+**Model answer — Kindness Makes the World Better**
+
+The student went near the old man and asked whether he needed help. The man explained that he could not walk safely through the water because of his weak legs. The student held his arm carefully and helped him cross the road.
+
+The old man thanked him and asked where he lived. The student replied that he lived nearby and was happy to help. As they walked, the student noticed that the man had dropped a small bag. He picked it up and returned it.
+
+The old man was deeply moved by the boy's kindness. He asked the student's name and later visited his school to thank him publicly. The teachers praised the student and encouraged others to follow his example.
+
+The student understood that even a small act of kindness can make a great difference.
+
+**Moral:** Be kind and helpful to others.
+
+---
+
 ## Part B — Dialogue Writing
 
 ### Model 01 — Importance of Tree Plantation
@@ -790,105 +882,6 @@ They regretted their foolishness and decided to share fairly in the future.
 
 **Fahim:** Good idea. Protecting the environment is everyone's responsibility.
 
-## Progress and verification
-
-- Completing-story models drafted: 20 of 20.
-- Dialogue models drafted: 20 of 20.
-- Each model includes a complete practice answer; independent language review remains pending.
-- The prompts are practice topics, not verified predictions or a substitute for analysis of the complete board-question archive.
-
-### Model 16 — The Farmer and His Lazy Sons
-
-**Question:** Complete the story and give it a suitable title.
-
-There lived a farmer in a village. He had three sons who were young and strong but very lazy. They never helped their father in the fields. The farmer was worried about their future.
-
-**Model answer — Hard Work Is the Key to Success**
-
-One day, the farmer became seriously ill. He called his sons and told them that a valuable treasure was hidden somewhere in their field. He advised them to search for it after his death.
-
-After the farmer died, the sons went to the field with spades and began digging. They turned over every part of the land but found no gold or money. They became disappointed.
-
-An old neighbour advised them to sow seeds in the prepared soil. The sons followed his advice. After a few months, the field produced a rich harvest. They sold the crops and earned a good amount of money.
-
-Then they understood what their father had meant. The real treasure was the fertile land and the habit of hard work. They stopped being lazy and worked together.
-
-**Moral:** Hard work brings success.
-
-### Model 17 — A Schoolboy Found Some Money
-
-**Question:** Complete the story and give it a suitable title.
-
-One morning, a schoolboy was going to school. On the way, he noticed a wallet lying beside the road. He picked it up and found some money and an identity card inside.
-
-**Model answer — Honesty Is a Great Virtue**
-
-The boy was surprised to see so much money. He knew that the owner might be worried. Although he came from a poor family, he did not think of keeping the wallet.
-
-He looked at the identity card and found the owner's name and address. After school, he went to the address with the wallet. An elderly man opened the door and looked very anxious. The boy asked him whether he had lost a wallet.
-
-The man described the wallet and its contents. The boy returned it to him. The man was delighted and thanked the boy warmly. He offered a reward, but the boy politely refused, saying that returning lost property was his duty.
-
-The man blessed him and praised his honesty. The boy returned home with a happy heart.
-
-**Moral:** Honesty brings respect and peace of mind.
-
-### Model 18 — The Golden Eggs
-
-**Question:** Complete the story and give it a suitable title.
-
-There lived a poor farmer who had a wonderful goose. Every morning, the goose laid a golden egg. The farmer sold the eggs and gradually became rich.
-
-**Model answer — Greed Destroys Happiness**
-
-At first, the farmer was satisfied with one golden egg a day. But as his wealth increased, he became impatient. He thought that the goose must have a store of gold inside its body.
-
-One day, he told his wife that they could become rich at once if they took all the gold from the goose. His wife warned him not to be greedy, but he did not listen.
-
-The farmer killed the goose and opened its body. To his great disappointment, he found no gold inside. The goose was just like any other goose. Now he had lost the source of his daily golden eggs.
-
-He realised that his greed had destroyed his good fortune. He regretted his foolish decision, but it was too late.
-
-**Moral:** Greed brings ruin.
-
-### Model 19 — The Clever Fox and the Crow
-
-**Question:** Complete the story and give it a suitable title.
-
-One day, a crow found a piece of cheese and flew to a tree. It sat on a branch with the cheese in its beak. A hungry fox was passing under the tree and noticed the food.
-
-**Model answer — Beware of Flattery**
-
-The fox wanted the cheese but could not reach the crow. It decided to use a trick. It looked up and praised the crow's beautiful feathers. It said that the crow must have a wonderful voice too.
-
-The crow felt proud after hearing the praise. The fox continued flattering it and asked it to sing a song. The foolish crow forgot that it was holding the cheese in its beak.
-
-As soon as it opened its mouth to caw, the cheese fell to the ground. The fox quickly picked it up and ran away. The crow realised that the fox had praised it only to get the food.
-
-It felt ashamed and decided not to trust sweet words blindly.
-
-**Moral:** Beware of flatterers.
-
-### Model 20 — The Kind Stranger
-
-**Question:** Complete the story and give it a suitable title.
-
-One rainy evening, a young student was returning home from school. On a quiet road, he saw an elderly man struggling to cross a flooded stretch. Many people passed by, but nobody stopped to help.
-
-**Model answer — Kindness Makes the World Better**
-
-The student went near the old man and asked whether he needed help. The man explained that he could not walk safely through the water because of his weak legs. The student held his arm carefully and helped him cross the road.
-
-The old man thanked him and asked where he lived. The student replied that he lived nearby and was happy to help. As they walked, the student noticed that the man had dropped a small bag. He picked it up and returned it.
-
-The old man was deeply moved by the boy's kindness. He asked the student's name and later visited his school to thank him publicly. The teachers praised the student and encouraged others to follow his example.
-
-The student understood that even a small act of kindness can make a great difference.
-
-**Moral:** Be kind and helpful to others.
-
----
-
 ### Model 16 — Future Plan of Life
 
 **Question:** Write a dialogue between you and your friend about your future plan of life.
@@ -1059,3 +1052,9 @@ The student understood that even a small act of kindness can make a great differ
 
 **Samiha:** Agreed. Good habits begin with ourselves.
 
+## Progress and verification
+
+- Completing-story models drafted: 20 of 20.
+- Dialogue models drafted: 20 of 20.
+- Each model includes a complete practice answer; independent language review remains pending.
+- The prompts are practice topics, not verified predictions or a substitute for analysis of the complete board-question archive.
