@@ -210,15 +210,15 @@ def main():
     ]
     toc.dotsMinLevel = 0
     story = [
-        Spacer(1, 48*mm),
+        Spacer(1, 22*mm),
         Paragraph("এসএসসি ২০২৭", styles["CoverTitle"]),
         Paragraph("সাজেশন ও উত্তরবই", styles["CoverTitle"]),
         Spacer(1, 4*mm),
         Paragraph("SSC 2027  |  SUGGESTION &amp; ANSWER BOOK", styles["CoverSub"]),
-        Spacer(1, 13*mm),
+        Spacer(1, 8*mm),
         Paragraph("বাংলা ১ম ও ২য় • ইংরেজি ১ম ও ২য়<br/>সাধারণ গণিত • পদার্থবিজ্ঞান • রসায়ন • জীববিজ্ঞান",
                   styles["CoverSubjects"]),
-        Spacer(1, 27*mm),
+        Spacer(1, 15*mm),
         Paragraph("প্রস্তুতকারক: সঞ্জয় দত্ত", styles["CoverAuthor"]),
         Paragraph("Sanjoy Datta", styles["CoverSub"]),
         Spacer(1, 4*mm),
