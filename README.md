@@ -15,6 +15,7 @@
 - `book/11-syllabus-checklist.md`: ২০২৭ সিলেবাস checklist।
 - `book/12-decade-question-database.md`: PDF-তে দশ বছরের প্রশ্ন-ডেটাবেজ appendix-এর কাঠামো।
 - `book/13-database-derived-complete-suggestion.md`: ওই ডেটাবেজ থেকে পূর্ণাঙ্গ সাজেশন তৈরির নিয়ম ও আউটপুট।
+- `book/14-chapter-wise-question-bank.md`: আটটি বিষয়/পত্রের অধ্যায়/পাঠভিত্তিক মৌলিক অনুশীলনী প্রশ্ন ও উত্তর/সমাধান। এগুলো বোর্ডের হুবহু প্রশ্ন নয়; ২০২৭ সিলেবাসের সঙ্গে মিলিয়ে পড়তে হবে।
 
 ## মূল ডেটা
 - `data/question-ledger.csv`: প্রতিটি প্রশ্ন occurrence-এর source-of-truth ledger; duplicate-ও আলাদা occurrence হিসেবে থাকবে।
