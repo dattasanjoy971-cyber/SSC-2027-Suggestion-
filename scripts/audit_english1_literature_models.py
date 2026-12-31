@@ -9,9 +9,9 @@ text = file.read_text(encoding="utf-8")
 errors = []
 for kind, label in (("poem", "Question 8"), ("story", "Question 9")):
     headings = re.findall(rf"^### {label}\. Answer any five", text, re.M)
-    if len(headings) != 5:
+    if len(headings) != 10:
         errors.append(f"Expected 5 {kind} question sets; found {len(headings)}")
-    for n in range(1, 6):
+    for n in range(1, 11):
         start = text.find(f"## Model Set {n:02d}")
         if start < 0:
             errors.append(f"Missing Model Set {n:02d}")
@@ -35,11 +35,11 @@ for kind, label in (("poem", "Question 8"), ("story", "Question 9")):
         if "2×5=10" not in section:
             errors.append(f"Model {n:02d} {kind}: missing 2×5=10 mark instruction")
 
-if "first five model sets" not in text:
+if "first ten model sets" not in text:
     errors.append("Progress disclosure for the staged 20-set target is missing")
 if errors:
     print("English First Paper literature-model audit FAILED:")
     print("\n".join(f"- {e}" for e in errors))
     sys.exit(1)
-print("English First Paper literature-model audit PASSED: 5 poem sets + 5 story sets; 80 questions and 80 model answers.")
+print("English First Paper literature-model audit PASSED: 10 poem sets + 10 story sets; 160 questions and 160 model answers.")
 print("This structural audit does not certify literary interpretation or subject-specialist approval.")
