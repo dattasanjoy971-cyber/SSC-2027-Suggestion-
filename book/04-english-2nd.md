@@ -85,9 +85,9 @@ Capitalise sentence beginnings, proper nouns, “I”, days/months; use commas f
 ## 4. Grammar practice — two full sets
 
 ### Set A
-**1. Gap filling (10):** Use the words in the box: (a) a (b) in (c) for (d) the (e) of (f) wisely (g) because (h) but (i) by (j) success.  
-“Time is (a) valuable resource. We should use it (b) our daily life. We must plan (c) our work. (d) person who wastes time often suffers (e) the long run. Time once lost cannot be regained, (f) we should not delay important tasks. We can achieve (g) through discipline and effort, not (h) luck alone. Good habits are formed (i) regular practice. Thus, wise use of time leads to (j).”  
-**Answer:** (a) a (b) in (c) for (d) a (e) in (f) so (g) success (h) by (i) through (j) success. *(Note: word box is an editing exercise; use context and grammar. If a blank admits alternatives, teacher should accept a semantically correct form.)*
+**1. Gap filling (10):** Complete the passage with suitable words.  
+“Time is (a) ___ precious resource. We should use it (b) ___ a planned way. A student should prepare (c) ___ examinations. (d) ___ person who wastes time often suffers (e) ___ the long run. Time once lost cannot be regained, (f) ___ we should not delay important tasks. Success comes (g) ___ discipline and effort, not (h) ___ luck alone. Good habits are formed (i) ___ regular practice. Wise use of time leads (j) ___ achievement.”  
+**Suggested answers:** (a) a (b) in (c) for (d) A (e) in (f) so (g) through (h) by (i) through (j) to.
 
 **2. Substitution table (5):**  
 (a) Trees / provide / us with oxygen.  
