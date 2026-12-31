@@ -31,7 +31,22 @@ The earlier lesson-wise 20 MCQ + 20 written sets are supplementary material only
 
 ## SSC 2027 syllabus coverage control
 
-The Seen passages are mapped to the revised SSC 2027 English First Paper syllabus, not to the whole English For Today textbook indiscriminately. The listed units are Unit 1 (Sense of Self), Unit 2 (Climate Change), Unit 3 (Pastimes), Unit 6 (Our Neighbours), Unit 10 (Dreams), Unit 11 (Reading from English Literature), Unit 13 (Loneliness) and Unit 16 (Graffiti). Current mapping: Pair 01—Unit 1; Pairs 02–04, 17–18—Unit 2; Pairs 05–06 and 19—Unit 3; Pairs 07 and 20—Unit 6; Pair 08—Unit 10; Pairs 09–12—Unit 11; Pairs 13–15—Unit 13; Pair 16—Unit 16. Pair 16 is explicitly a unit-outcome-based practice passage because the syllabus lists no individual lesson title for Graffiti. No unrelated topics such as food adulteration, road safety or the Padma Bridge are counted as Seen-passage syllabus coverage.
+The Seen passages are mapped to the revised SSC 2027 English First Paper syllabus, not to the whole English For Today textbook indiscriminately. The listed units are Unit 1 (Sense of Self), Unit 2 (Climate Change), Unit 3 (Pastimes), Unit 6 (Our Neighbours), Unit 10 (Dreams), Unit 11 (Reading from English Literature), Unit 13 (Loneliness) and Unit 16 (Graffiti). Model-to-syllabus map (20 Seen models):
+- Pair 01 — Unit 1, Lesson 1: “Mr. Moti”.
+- Pairs 02–04 — Unit 2, Lessons 1–3: “The Greed of the Mighty Rivers”, “Environmental Pollution”, and “Man and Climate”.
+- Pair 18 — Unit 2, Lesson 4: “Wheel of Cyclone”.
+- Pair 17 — Unit 2, Lesson 5: “A Friend of the Earth”.
+- Pairs 05–06 — Unit 3, Lessons 1–2: “Have You Any Favourite Pastime?” and “Reading Really Helps!”.
+- Pair 19 — Unit 3, Lesson 4: “Change in Pastimes in Bangladesh”.
+- Pair 07 — Unit 6, Lesson 1: “Nepal: The Land of the Everest”.
+- Pair 20 — Unit 6, Lesson 2: “Sri Lanka: The Pearl of the Indian Ocean”.
+- Pair 08 — Unit 10, Lesson 1: “I Have a Dream”.
+- Pairs 09–11 — Unit 11, Lessons 6–8: “The Purple Jar” Parts 1–3.
+- Pair 12 — Unit 11, Lesson 9: “A Pound of Flesh”.
+- Pairs 13–15 — Unit 13, Lessons 1–3: “What Is Loneliness?”, “Solitude” and “The Story of an Hour”.
+- Pair 16 — Unit 16, “Graffiti”: a unit-outcome-based practice passage because the revised syllabus lists no individual lesson title.
+
+This is a selected 20-model bank mapped to 19 named lesson entries plus the Unit 16 learning outcomes. It is not a claim that every prescribed lesson in all eight units has a separate Seen model. No unrelated topics such as food adulteration, road safety or the Padma Bridge are counted as Seen-passage syllabus coverage.
 
 Syllabus reference used for the lesson mapping: https://www.babarenglish.com/post/ssc-english-1st-syllabus-2026 (SSC Examination 2027, Subject Code 107; revised syllabus and listed units/lessons). Confirm against the latest official NCTB/education-board notice before final print.
 
