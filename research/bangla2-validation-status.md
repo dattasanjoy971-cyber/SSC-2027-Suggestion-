@@ -167,6 +167,11 @@ The chapter-wise draft now contains all 49 chapter sets, but the writing answers
 - Chapter 46 contains 20 idea-expansion answers in approximately 10–12 sentences each.
 - Chapter 47 contains 20 model letters/applications/invitations.
 - Chapter 48 contains 20 sample news reports with headline, reporter, place and date fields.
-- Chapter 49's 20 essay answers have been expanded from very short drafts to structured essays of roughly 180–260 words, with introduction, body sections and conclusion. **This is still shorter than the NCTB textbook's guidance that an SSC-level essay may be around 1,000 words.** Therefore chapter 49 needs further expansion before final sign-off.
+- Chapter 49's 20 essay answers have been expanded from very short drafts to structured essays of roughly 250–330 words, with introduction, body sections and conclusion. **This is still shorter than the NCTB textbook's guidance that an SSC-level essay may be around 1,000 words.** Therefore chapter 49 needs further expansion before final sign-off.
 
 This is an explicit outstanding editorial item; 49/49 chapter counts must not be confused with 49/49 chapters being fully exam-ready.
+
+
+## Additional textbook-alignment correction
+
+The initial grouped case-practice bank in `book/14-chapter-wise-question-bank.md` was corrected to follow the current NCTB six-case framework: কর্তা, কর্ম, করণ, অপাদান, অধিকরণ and সম্বন্ধ. In this framework, গৌণকর্ম is treated under কর্মকারক; earlier answers that called the recipient in “ভিক্ষুককে ভিক্ষা দাও”, “শিশুকে দুধ দাও” and “শিক্ষক ছাত্রদের পুরস্কার দিলেন” a separate সম্প্রদান কারক were revised. The earlier statement that সম্বন্ধ পদ is not a কারক was also corrected to সম্বন্ধ কারক, consistent with the current textbook chapter.
