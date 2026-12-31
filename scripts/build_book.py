@@ -37,6 +37,10 @@ pdfmetrics.registerFontFamily(
     "Book", normal="Book", bold="Book-Bold",
     italic="Book", boldItalic="Book-Bold"
 )
+latin_candidates = list(FONT_ROOT.glob("**/DejaVuSans.ttf"))
+if not latin_candidates:
+    raise RuntimeError("DejaVu Sans Latin fallback font not found.")
+pdfmetrics.registerFont(TTFont("Latin", str(latin_candidates[0])))
 FONT, BOLD = "Book", "Book-Bold"
 
 styles = getSampleStyleSheet()
@@ -46,6 +50,10 @@ styles.add(ParagraphStyle(
 ))
 styles.add(ParagraphStyle(
     name="CoverSub", fontName=BOLD, fontSize=15, leading=23,
+    alignment=TA_CENTER, textColor=colors.HexColor("#263F56"), spaceAfter=8
+))
+styles.add(ParagraphStyle(
+    name="CoverLatin", fontName="Latin", fontSize=12, leading=18,
     alignment=TA_CENTER, textColor=colors.HexColor("#263F56"), spaceAfter=8
 ))
 styles.add(ParagraphStyle(
@@ -83,7 +91,15 @@ def inline(s):
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
     s = re.sub(r"(?<!\*)\*([^*]+?)\*(?!\*)", r"<i>\1</i>", s)
     s = re.sub(r"`(.+?)`", r"<font name='Book'>\1</font>", s)
-    return s
+    # Bengali font has no Latin alphabet glyphs. Wrap Latin runs in a fallback font.
+    parts = re.split(r"(<[^>]+>)", s)
+    for idx in range(0, len(parts), 2):
+        parts[idx] = re.sub(
+            r"[A-Za-z][A-Za-z0-9 .,:;!?&'()/+\-–—%]*",
+            lambda m: "<font name='Latin'>" + m.group(0) + "</font>",
+            parts[idx]
+        )
+    return "".join(parts)
 
 def parse_md(path):
     story, para = [], []
@@ -170,9 +186,11 @@ class BookDocTemplate(BaseDocTemplate):
         )
         self.addPageTemplates([PageTemplate(id="book", frames=[frame], onPage=self.decorate)])
         self._heading_count = 0
+        self._has_subject_heading = False
 
     def beforeDocument(self):
         self._heading_count = 0
+        self._has_subject_heading = False
 
     def decorate(self, canvas, doc):
         w, h = A4
@@ -187,18 +205,31 @@ class BookDocTemplate(BaseDocTemplate):
             canvas.setStrokeColor(colors.HexColor("#D5DDE5"))
             canvas.line(18*mm, 15*mm, w-18*mm, 15*mm)
             canvas.setFont(FONT, 7.5)
-            canvas.drawString(18*mm, 10*mm, "প্রস্তুতকারক: Sanjoy Datta")
+            canvas.drawString(18*mm, 10*mm, "প্রস্তুতকারক: সঞ্জয় দত্ত")
             canvas.drawRightString(w-18*mm, 10*mm, str(doc.page))
         canvas.restoreState()
 
     def afterFlowable(self, flowable):
-        if isinstance(flowable, Paragraph) and flowable.style.name == "H1x":
-            text = flowable.getPlainText()
+        if not isinstance(flowable, Paragraph):
+            return
+        text = flowable.getPlainText().strip()
+        if not text or re.fullmatch(r"[0-9০-৯ .—–-]+", text):
+            return
+        if flowable.style.name == "H1x":
+            if text == "এসএসসি ২০২৭: সাজেশন ও উত্তরবই":
+                return
+            self._has_subject_heading = True
             self._heading_count += 1
             key = "section-%d" % self._heading_count
             self.canv.bookmarkPage(key)
             self.canv.addOutlineEntry(text, key, 0, 0)
             self.notify("TOCEntry", (0, text, self.page, key))
+        elif flowable.style.name == "H2x" and self._has_subject_heading:
+            self._heading_count += 1
+            key = "section-%d" % self._heading_count
+            self.canv.bookmarkPage(key)
+            self.canv.addOutlineEntry(text, key, 1, 0)
+            self.notify("TOCEntry", (1, text, self.page, key))
 
 def main():
     toc = TableOfContents()
@@ -207,6 +238,11 @@ def main():
             name="TOCSubject", fontName=FONT, fontSize=10.2, leading=17,
             leftIndent=5*mm, firstLineIndent=0, spaceBefore=2,
             textColor=colors.HexColor("#243E53")
+        ),
+        ParagraphStyle(
+            name="TOCChapter", fontName=FONT, fontSize=8.6, leading=13,
+            leftIndent=13*mm, firstLineIndent=0, spaceBefore=1,
+            textColor=colors.HexColor("#526575")
         )
     ]
     toc.dotsMinLevel = 0
@@ -216,15 +252,16 @@ def main():
         Paragraph("এসএসসি ২০২৭", styles["Cover"]),
         Paragraph("সাজেশন ও উত্তরবই", styles["Cover"]),
         Spacer(1, 5*mm),
-        Paragraph("SSC 2027 | Suggestion &amp; Answer Book", styles["CoverSub"]),
+        Paragraph("SSC 2027 | Suggestion &amp; Answer Book", styles["CoverLatin"]),
         Spacer(1, 10*mm),
         Paragraph(
-            "বাংলা ১ম ও ২য় • English 1st &amp; 2nd • সাধারণ গণিত • "
+            "বাংলা ১ম ও ২য় • ইংরেজি ১ম ও ২য় • সাধারণ গণিত • "
             "পদার্থবিজ্ঞান • রসায়ন • জীববিজ্ঞান",
             styles["Sub"]
         ),
         Spacer(1, 22*mm),
-        Paragraph("প্রস্তুতকারক: Sanjoy Datta", styles["CoverSub"]),
+        Paragraph("প্রস্তুতকারক: সঞ্জয় দত্ত", styles["CoverSub"]),
+        Paragraph("Sanjoy Datta", styles["CoverLatin"]),
         Paragraph("বাংলাদেশের এসএসসি ২০২৭ পরীক্ষার্থীদের জন্য", styles["Sub"]),
         PageBreak(),
         Paragraph("বিষয়ভিত্তিক সূচিপত্র", styles["IndexTitle"]),
