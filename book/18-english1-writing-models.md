@@ -4,7 +4,7 @@
 
 This file contains original practice models for the writing section of SSC 2027 English First Paper. The prescribed pattern assigns 15 marks to completing a story and 15 marks to dialogue writing. Each story completion has a supplied opening cue, a complete continuation, a suitable title and a clear ending. Each dialogue is written as a natural exchange with relevant points and a closing.
 
-These are original model answers, not copied board questions. Topic selection is for broad practice and does not claim to predict the examination. The first fifteen models in each section are drafted here; the remaining five per section are planned. The final book will require a language, length and syllabus review.
+These are original model answers, not copied board questions. Topic selection is for broad practice and does not claim to predict the examination. All 20 models in each section are drafted here; a second language and content review remains necessary. The final book will require a language, length and syllabus review.
 
 ---
 
@@ -792,7 +792,270 @@ They regretted their foolishness and decided to share fairly in the future.
 
 ## Progress and verification
 
-- Completing-story models drafted: 15 of 20.
-- Dialogue models drafted: 15 of 20.
+- Completing-story models drafted: 20 of 20.
+- Dialogue models drafted: 20 of 20.
 - Each model includes a complete practice answer; independent language review remains pending.
 - The prompts are practice topics, not verified predictions or a substitute for analysis of the complete board-question archive.
+
+### Model 16 — The Farmer and His Lazy Sons
+
+**Question:** Complete the story and give it a suitable title.
+
+There lived a farmer in a village. He had three sons who were young and strong but very lazy. They never helped their father in the fields. The farmer was worried about their future.
+
+**Model answer — Hard Work Is the Key to Success**
+
+One day, the farmer became seriously ill. He called his sons and told them that a valuable treasure was hidden somewhere in their field. He advised them to search for it after his death.
+
+After the farmer died, the sons went to the field with spades and began digging. They turned over every part of the land but found no gold or money. They became disappointed.
+
+An old neighbour advised them to sow seeds in the prepared soil. The sons followed his advice. After a few months, the field produced a rich harvest. They sold the crops and earned a good amount of money.
+
+Then they understood what their father had meant. The real treasure was the fertile land and the habit of hard work. They stopped being lazy and worked together.
+
+**Moral:** Hard work brings success.
+
+### Model 17 — A Schoolboy Found Some Money
+
+**Question:** Complete the story and give it a suitable title.
+
+One morning, a schoolboy was going to school. On the way, he noticed a wallet lying beside the road. He picked it up and found some money and an identity card inside.
+
+**Model answer — Honesty Is a Great Virtue**
+
+The boy was surprised to see so much money. He knew that the owner might be worried. Although he came from a poor family, he did not think of keeping the wallet.
+
+He looked at the identity card and found the owner's name and address. After school, he went to the address with the wallet. An elderly man opened the door and looked very anxious. The boy asked him whether he had lost a wallet.
+
+The man described the wallet and its contents. The boy returned it to him. The man was delighted and thanked the boy warmly. He offered a reward, but the boy politely refused, saying that returning lost property was his duty.
+
+The man blessed him and praised his honesty. The boy returned home with a happy heart.
+
+**Moral:** Honesty brings respect and peace of mind.
+
+### Model 18 — The Golden Eggs
+
+**Question:** Complete the story and give it a suitable title.
+
+There lived a poor farmer who had a wonderful goose. Every morning, the goose laid a golden egg. The farmer sold the eggs and gradually became rich.
+
+**Model answer — Greed Destroys Happiness**
+
+At first, the farmer was satisfied with one golden egg a day. But as his wealth increased, he became impatient. He thought that the goose must have a store of gold inside its body.
+
+One day, he told his wife that they could become rich at once if they took all the gold from the goose. His wife warned him not to be greedy, but he did not listen.
+
+The farmer killed the goose and opened its body. To his great disappointment, he found no gold inside. The goose was just like any other goose. Now he had lost the source of his daily golden eggs.
+
+He realised that his greed had destroyed his good fortune. He regretted his foolish decision, but it was too late.
+
+**Moral:** Greed brings ruin.
+
+### Model 19 — The Clever Fox and the Crow
+
+**Question:** Complete the story and give it a suitable title.
+
+One day, a crow found a piece of cheese and flew to a tree. It sat on a branch with the cheese in its beak. A hungry fox was passing under the tree and noticed the food.
+
+**Model answer — Beware of Flattery**
+
+The fox wanted the cheese but could not reach the crow. It decided to use a trick. It looked up and praised the crow's beautiful feathers. It said that the crow must have a wonderful voice too.
+
+The crow felt proud after hearing the praise. The fox continued flattering it and asked it to sing a song. The foolish crow forgot that it was holding the cheese in its beak.
+
+As soon as it opened its mouth to caw, the cheese fell to the ground. The fox quickly picked it up and ran away. The crow realised that the fox had praised it only to get the food.
+
+It felt ashamed and decided not to trust sweet words blindly.
+
+**Moral:** Beware of flatterers.
+
+### Model 20 — The Kind Stranger
+
+**Question:** Complete the story and give it a suitable title.
+
+One rainy evening, a young student was returning home from school. On a quiet road, he saw an elderly man struggling to cross a flooded stretch. Many people passed by, but nobody stopped to help.
+
+**Model answer — Kindness Makes the World Better**
+
+The student went near the old man and asked whether he needed help. The man explained that he could not walk safely through the water because of his weak legs. The student held his arm carefully and helped him cross the road.
+
+The old man thanked him and asked where he lived. The student replied that he lived nearby and was happy to help. As they walked, the student noticed that the man had dropped a small bag. He picked it up and returned it.
+
+The old man was deeply moved by the boy's kindness. He asked the student's name and later visited his school to thank him publicly. The teachers praised the student and encouraged others to follow his example.
+
+The student understood that even a small act of kindness can make a great difference.
+
+**Moral:** Be kind and helpful to others.
+
+---
+
+### Model 16 — Future Plan of Life
+
+**Question:** Write a dialogue between you and your friend about your future plan of life.
+
+**Model answer**
+
+**You:** Hello, Mahin. Have you decided what you want to do after the SSC examination?
+
+**Mahin:** I am still thinking, but I hope to study science and become an engineer.
+
+**You:** Why have you chosen engineering?
+
+**Mahin:** I enjoy mathematics and problem-solving. I want to help develop useful technology and infrastructure.
+
+**You:** That is a good goal. What is your plan for achieving it?
+
+**Mahin:** First, I will work hard in my next examinations and build a strong foundation in mathematics and science.
+
+**You:** Have you considered any other career?
+
+**Mahin:** I am also interested in computer science, so I will explore both fields before making a final decision.
+
+**You:** I want to study medicine because I would like to serve people.
+
+**Mahin:** That is a noble ambition. Whatever career we choose, we should develop skills and remain honest.
+
+**You:** We should also consider how our work can benefit society.
+
+**Mahin:** Exactly. A career should provide a livelihood and allow us to make a positive contribution.
+
+**You:** Let us work sincerely towards our goals.
+
+**Mahin:** Certainly. Good planning and consistent effort are essential.
+
+### Model 17 — Uses and Abuses of the Internet
+
+**Question:** Write a dialogue between you and your friend about the uses and abuses of the internet.
+
+**Model answer**
+
+**You:** Hello, Joya. How often do you use the internet?
+
+**Joya:** Almost every day. I use it for study, communication and finding information.
+
+**You:** It has made learning much easier.
+
+**Joya:** Yes. We can attend online classes, read digital books and learn new skills.
+
+**You:** It also helps people communicate across long distances.
+
+**Joya:** But the internet has some risks too.
+
+**You:** What risks do you think are most serious?
+
+**Joya:** Misinformation, online fraud, cyberbullying and privacy theft are major concerns.
+
+**You:** Excessive use can also waste time and affect our sleep.
+
+**Joya:** We should use strong passwords and avoid sharing personal information with strangers.
+
+**You:** We must check the reliability of information before sharing it.
+
+**Joya:** Exactly. We should also take breaks and balance online activities with real-life responsibilities.
+
+**You:** The internet is a powerful tool when used wisely.
+
+**Joya:** I agree. Responsible use is the key.
+
+### Model 18 — Importance of Reading Books
+
+**Question:** Write a dialogue between you and your friend about the importance of reading books.
+
+**Model answer**
+
+**You:** Hello, Rafiq. I saw you reading a book during the break.
+
+**Rafiq:** Yes. I have started reading regularly because it is a useful habit.
+
+**You:** How does reading help us?
+
+**Rafiq:** It increases knowledge, improves vocabulary and develops imagination.
+
+**You:** Does it help us beyond academic study?
+
+**Rafiq:** Certainly. Stories help us understand different people, cultures and emotions.
+
+**You:** Reading can also improve our writing skills.
+
+**Rafiq:** Yes. We learn new expressions and see how ideas are organised.
+
+**You:** What kinds of books should students read?
+
+**Rafiq:** They can read literature, science books, biographies, history and age-appropriate non-fiction.
+
+**You:** We should choose reliable books and read with curiosity.
+
+**Rafiq:** Exactly. Even a little reading every day can make a difference.
+
+**You:** Let us exchange books and discuss what we read.
+
+**Rafiq:** That would make reading more enjoyable.
+
+### Model 19 — Saving Water
+
+**Question:** Write a dialogue between you and your friend about the importance of saving water.
+
+**Model answer**
+
+**You:** Hello, Tarek. Why should we be careful about using water?
+
+**Tarek:** Because clean freshwater is limited, and many people still face water shortages.
+
+**You:** What causes the waste of water?
+
+**Tarek:** Leaking taps, careless use, pollution and inefficient irrigation waste a lot of water.
+
+**You:** How can we save water at home?
+
+**Tarek:** We should close taps properly, repair leaks and avoid unnecessary use while washing.
+
+**You:** Can schools help?
+
+**Tarek:** Yes. Schools can arrange awareness programmes and check water facilities regularly.
+
+**You:** What about rivers and ponds?
+
+**Tarek:** We must stop dumping waste into them and protect natural water sources.
+
+**You:** Farmers also need efficient irrigation methods.
+
+**Tarek:** Exactly. Better management can save water and support agriculture.
+
+**You:** Saving water is everyone's responsibility.
+
+**Tarek:** I agree. Every small effort matters.
+
+### Model 20 — Keeping the Environment Clean
+
+**Question:** Write a dialogue between you and your friend about keeping the environment clean.
+
+**Model answer**
+
+**You:** Hello, Samiha. Have you noticed the rubbish around our school gate?
+
+**Samiha:** Yes. It makes the area dirty and can create health problems.
+
+**You:** What should we do about it?
+
+**Samiha:** We should use dustbins and never throw waste on roads or into drains.
+
+**You:** Plastic waste is another serious problem.
+
+**Samiha:** We should reduce single-use plastics and reuse or recycle materials whenever possible.
+
+**You:** How can students contribute?
+
+**Samiha:** We can organise cleaning campaigns and encourage everyone to keep classrooms and playgrounds tidy.
+
+**You:** The local authority should also collect waste regularly.
+
+**Samiha:** Certainly. Proper drainage and waste management are essential.
+
+**You:** We should also plant trees and protect public spaces.
+
+**Samiha:** Yes. A clean environment is important for health and quality of life.
+
+**You:** Let us start by keeping our school clean.
+
+**Samiha:** Agreed. Good habits begin with ourselves.
+
