@@ -26,6 +26,8 @@ jobs:
         run: python scripts/audit_biology_bank.py
       - name: Audit Bangla Second Paper question bank structure
         run: python scripts/audit_bangla2_bank.py
+      - name: Audit NCTB 49-chapter Bangla Second Paper progress
+        run: python scripts/audit_bangla2_49_chapters.py
       - name: Install Bengali fonts
         run: |
           sudo apt-get update
