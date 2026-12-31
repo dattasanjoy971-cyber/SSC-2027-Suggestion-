@@ -43,15 +43,20 @@ jobs:
           retention-days: 90
       - name: Commit generated PDF
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Commit the generated file before rebasing; rebase refuses a dirty worktree.
+          # Preserve the generated binary, move to the latest main, then commit it.
+          # Rebasing two different PDF binaries causes an unresolvable merge conflict.
+          generated="$RUNNER_TEMP/SSC_2027_Suggestion_Sanjoy_Datta.pdf"
+          cp dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf "$generated"
+          git fetch origin main
+          git reset --hard origin/main
+          cp "$generated" dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
           git add dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
           if git diff --cached --quiet; then
             echo "PDF is already up to date"
           else
             git commit -m "Build downloadable SSC 2027 suggestion PDF"
+            git push origin HEAD:main
           fi
-          git fetch origin main
-          git rebase origin/main
-          git push
