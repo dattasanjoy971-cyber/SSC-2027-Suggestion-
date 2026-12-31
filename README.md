@@ -50,3 +50,11 @@ python scripts/build_book.py
 - `research/language-paper-10-year-audit.md`: ২০১৬–২০২৫ public archive coverage, board/year index, source confidence, ২০২১/২০২২ syllabus regime এবং GitHub repository review।
 
 **গুরুত্বপূর্ণ:** archive counter-কে unique original question count বলা হয়নি। পূর্ণ original-paper deduplication ledger না হওয়া পর্যন্ত ১০০% common বা exact decade unique total দাবি করা হবে না.
+
+
+## Evidence-led research upgrade
+- `data/question-ledger.csv`: question-level audit schema (one row per question occurrence; duplicates linked, not erased).
+- `research/evidence-led-priority-methodology.md`: evidence grades, deduplication, exam-regime controls and transparent A/B/C study-priority index.
+- `research/archive-discovery-and-market-benchmark.md`: additional public archives and Panjeree catalogue methodology.
+
+**Target interpretation:** 70–80% is a target for verified syllabus-practice coverage, not a promised 70–80% common probability. Only Grade A/B question-level records enter recurrence calculations; archive counters and commercial suggestions do not.
