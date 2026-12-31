@@ -53,8 +53,8 @@ A chapter-index cross-check found that the NCTB Class 9–10 Bangla Grammar and 
 
 A separate student-facing file has therefore been started:
 - File: `book/15-bangla2-chapter-wise.md`
-- Chapters 1–16 now each contain 20 numbered MCQs with answers (320 questions and 320 answers total).
-- The remaining 33 textbook chapters are listed in the file's coverage table and are not yet complete.
+- Chapters 1–20 now each contain 20 numbered MCQs with answers (400 questions and 400 answers total).
+- The remaining 29 textbook chapters are listed in the file's coverage table and are not yet complete.
 - `scripts/audit_bangla2_49_chapters.py` checks every chapter already started for 20 sequential questions and 20 answer markers, and reports remaining chapters.
 - Both HTML and PDF build scripts now include the new chapter-wise file.
 
@@ -78,8 +78,12 @@ Textbook detail pages consulted for the first four chapters:
 - Chapter 14, Reduplication: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch14
 - Chapter 15, Masculine and Feminine Words: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch15
 - Chapter 16, Numerical Words: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch16
+- Chapter 17, Classification of Words: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch17
+- Chapter 18, Nouns: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch18
+- Chapter 19, Pronouns: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch19
+- Chapter 20, Adjectives: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch20
 
-**Updated completion status:** 16/49 textbook chapters have 20 questions and 20 answers. Do not call Bangla Second Paper chapter-wise complete until all 49 chapters are populated and reviewed.
+**Updated completion status:** 20/49 textbook chapters have 20 questions and 20 answers. Do not call Bangla Second Paper chapter-wise complete until all 49 chapters are populated and reviewed.
 
 ## AI-assisted editorial pass — 31 December 2026
 
