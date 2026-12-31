@@ -54,7 +54,7 @@ A chapter-index cross-check found that the NCTB Class 9–10 Bangla Grammar and 
 A separate student-facing file has therefore been started:
 - File: `book/15-bangla2-chapter-wise.md`
 - All 49 chapters each contain 20 MCQs (980 total). The six composition sections (chapters 44–49) additionally each contain 20 written questions with model answers (120 total). Combined total: 1,100 practice questions.
-- All 49 chapter sections are structurally drafted. The dedicated audit is being extended to check 980 MCQs across all 49 chapters plus 120 written tasks across chapters 44–49, with 20 per chapter/section. Editorial verification, question quality review, exact syllabus mapping and independent teacher review remain pending.
+- All 49 chapter sections are structurally drafted. The dedicated GitHub audit passed on 31 December 2026: 980 four-option MCQs across all 49 chapters plus 120 written tasks across chapters 44–49, with 20 per chapter/section. The workflow also generated the HTML and PDF successfully. Editorial verification, question quality review, exact syllabus mapping and independent teacher review remain pending.
 - `scripts/audit_bangla2_49_chapters.py` checks 20 four-option MCQs in every one of the 49 chapters and, in addition, 20 written prompts with non-empty model answers in each of the six composition chapters.
 - Both HTML and PDF build scripts now include the new chapter-wise file.
 
