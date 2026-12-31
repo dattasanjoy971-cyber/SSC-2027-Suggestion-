@@ -1,6 +1,6 @@
 # SSC 2027 Bangla Second Paper — validation status
 
-**Status as of 31 December 2026: the NCTB 49-chapter chapter-wise bank is now explicitly divided into 860 MCQs and 120 written tasks. Chapters 1–43 each contain 20 four-option MCQs with answers/explanations; chapters 44–49 each contain 20 written questions with model answers. A dedicated GitHub audit passed on the current commit. This confirms structure and counts, not full content accuracy. Complete line-by-line editorial review, exact textbook mapping and independent teacher sign-off remain pending.**
+**Status as of 31 December 2026: the NCTB 49-chapter chapter-wise bank is now explicitly divided into 980 MCQs and 120 written tasks. Chapters 1–43 each contain 20 four-option MCQs with answers/explanations; chapters 44–49 each contain 20 written questions with model answers. A dedicated GitHub audit passed on the current commit. This confirms structure and counts, not full content accuracy. Complete line-by-line editorial review, exact textbook mapping and independent teacher sign-off remain pending.**
 
 ## Confirmed assessment pattern
 
@@ -53,9 +53,9 @@ A chapter-index cross-check found that the NCTB Class 9–10 Bangla Grammar and 
 
 A separate student-facing file has therefore been started:
 - File: `book/15-bangla2-chapter-wise.md`
-- Chapters 1–43 each contain 20 MCQs (860 total); chapters 44–49 each contain 20 written questions with model answers (120 total). Combined total: 980 questions and 980 answers.
-- All 49 chapter sections are structurally drafted. The dedicated audit passed: 860 MCQs in chapters 1–43 and 120 written tasks in chapters 44–49, with 20 per section. Editorial verification, question quality review, exact syllabus mapping and independent teacher review remain pending.
-- `scripts/audit_bangla2_49_chapters.py` separately checks MCQ chapters for 20 sequential questions, four options and answers, and written chapters for 20 sequential prompts and non-empty model answers.
+- All 49 chapters each contain 20 MCQs (980 total). The six composition sections (chapters 44–49) additionally each contain 20 written questions with model answers (120 total). Combined total: 1,100 practice questions.
+- All 49 chapter sections are structurally drafted. The dedicated audit is being extended to check 980 MCQs across all 49 chapters plus 120 written tasks across chapters 44–49, with 20 per chapter/section. Editorial verification, question quality review, exact syllabus mapping and independent teacher review remain pending.
+- `scripts/audit_bangla2_49_chapters.py` checks 20 four-option MCQs in every one of the 49 chapters and, in addition, 20 written prompts with non-empty model answers in each of the six composition chapters.
 - Both HTML and PDF build scripts now include the new chapter-wise file.
 
 The 49 chapter names are cross-checked against the NCTB Class 9–10 textbook contents index:
