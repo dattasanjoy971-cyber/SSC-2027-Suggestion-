@@ -23,7 +23,8 @@
 3. Reworked chapter 7 to distinguish ventilation/gaseous exchange from cellular respiration and added plant and fish gas-exchange examples.
 4. Replaced chapter 13 questions on broad biogeochemical cycles with textbook-relevant ecological relationships.
 5. Replaced advanced PCR/diagnostic items in chapter 14 with tissue-culture stages, contamination control, crop/animal/fish applications, insulin production and recombinant-DNA steps.
-6. Recounted the bank: 14 chapters × 20 questions = 280 questions; 280 answer markers are present.
+6. Refocused chapter 1 away from biodiversity/conservation items and onto the chapter's learning outcomes: branches of biology, classification criteria, five kingdoms, taxonomic hierarchy and binomial nomenclature.
+7. Recounted the bank: 14 chapters × 20 questions = 280 questions; 280 answer markers are present.
 
 ## Sources used for the chapter crosswalk
 
