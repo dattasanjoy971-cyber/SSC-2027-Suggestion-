@@ -20,10 +20,22 @@ if len(seen) != len(unseen):
 if len(seen) != 20 or len(unseen) != 20:
     errors.append(f"Target is exactly 20 Seen + 20 Unseen; found {len(seen)} + {len(unseen)}")
 
+seen_passages = {}
 for n in seen:
     start = text.find(f"### A. Seen Passage Model {n}")
     end = text.find("### B. Unseen Passage Model", start)
     block = text[start:end if end >= 0 else len(text)]
+    passage = block.split("#### Question 1.", 1)[0]
+    passage = re.sub(r"^###.*\\n", "", passage, count=1)
+    passage = re.sub(r"^\\*.*\\n", "", passage, count=1, flags=re.M)
+    passage_words = re.findall(r"[a-z]+", passage.lower())
+    if len(passage_words) < 100:
+        errors.append(f"Seen Model {n}: practice passage should contain at least 100 words; found {len(passage_words)}")
+    normalized_passage = " ".join(passage_words)
+    if normalized_passage in seen_passages:
+        errors.append(f"Seen Model {n}: exact duplicate of Seen Model {seen_passages[normalized_passage]}")
+    else:
+        seen_passages[normalized_passage] = n
     for phrase in ("Choose the correct answer. (1×7=7)", "Answer the following questions. (2×5=10)", "Fill in the gaps with suitable words. (1×5=5)", "**Answer key:**", "**Model answers**"):
         if phrase not in block:
             errors.append(f"Seen Model {n}: missing {phrase}")
