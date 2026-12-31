@@ -85,7 +85,7 @@ Capitalise sentence beginnings, proper nouns, “I”, days/months; use commas f
 ## 4. Grammar practice — two full sets
 
 ### Set A
-**1. Gap filling (10):** Complete the passage with suitable words.  
+**1. Gap filling with clues (10):** Use the words in the box; some may be used more than once: *a, in, for, A, so, through, by, to*.  
 “Time is (a) ___ precious resource. We should use it (b) ___ a planned way. A student should prepare (c) ___ examinations. (d) ___ person who wastes time often suffers (e) ___ the long run. Time once lost cannot be regained, (f) ___ we should not delay important tasks. Success comes (g) ___ discipline and effort, not (h) ___ luck alone. Good habits are formed (i) ___ regular practice. Wise use of time leads (j) ___ achievement.”  
 **Suggested answers:** (a) a (b) in (c) for (d) A (e) in (f) so (g) through (h) by (i) through (j) to.
 
@@ -151,7 +151,7 @@ Capitalise sentence beginnings, proper nouns, “I”, days/months; use commas f
 **Answer:** Rina said, “I will visit Dhaka tomorrow.”
 
 ### Set B — additional practice
-**1. Gap filling (10):**  
+**1. Gap filling with clues (10):** Use the words in the box; some may be used more than once: *a, by, from, in, because, on, for*.  
 “Honesty is (a) ___ great virtue. An honest person is respected (b) ___ all. He never deviates (c) ___ the path of truth. Though honesty may bring difficulty (d) ___ the beginning, it brings peace (e) ___ the long run. People rely (f) ___ an honest person (g) ___ he keeps his promises. We should therefore be honest (h) ___ our words and deeds. It is essential (i) ___ building trust (j) ___ society.”  
 **Suggested answers:** (a) a (b) by (c) from (d) in (e) in (f) on (g) because (h) in (i) for (j) in.
 
