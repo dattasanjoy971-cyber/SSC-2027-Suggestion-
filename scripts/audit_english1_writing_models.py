@@ -15,7 +15,7 @@ if len(dialogues) != 15:
     errors.append(f"Expected 5 dialogue models, found {len(dialogues)}")
 part_a = text.split("## Part A — Completing Story", 1)[-1].split("## Part B — Dialogue Writing", 1)[0]
 part_b = text.split("## Part B — Dialogue Writing", 1)[-1]
-for n in range(1, 16)
+for n in range(1, 16):
     title = re.search(rf"^### Model {n:02d} — (.+)$", part_a, re.M)
     if not title:
         errors.append(f"Missing completing-story Model {n:02d}")
@@ -29,7 +29,7 @@ for n in range(1, 16)
         errors.append(f"Completing-story Model {n:02d}: answer is too short ({len(words)} words)")
     if "**Moral:**" not in block:
         errors.append(f"Completing-story Model {n:02d}: missing moral")
-for n in range(1, 16)
+for n in range(1, 16):
     title = re.search(rf"^### Model {n:02d} — (.+)$", part_b, re.M)
     if not title:
         errors.append(f"Missing dialogue Model {n:02d}")
