@@ -46,6 +46,29 @@ The first seven sections contain grammar-focused MCQs; the composition section h
 - Built answer explanations for MCQs rather than listing only answer letters.
 
 
+
+## Full NCTB 49-chapter scope — 31 December 2026
+
+A chapter-index cross-check found that the NCTB Class 9–10 Bangla Grammar and Composition textbook has **49 separate chapters**, not eight broad topic clusters. The initial 160-item bank above is useful topic-based practice but does **not** satisfy the project's requirement of 20 questions per textbook chapter.
+
+A separate student-facing file has therefore been started:
+- File: `book/15-bangla2-chapter-wise.md`
+- Chapters 1–4 now each contain 20 numbered MCQs with answers (80 questions and 80 answers total).
+- The remaining 45 textbook chapters are listed in the file's coverage table and are not yet complete.
+- `scripts/audit_bangla2_49_chapters.py` checks every chapter already started for 20 sequential questions and 20 answer markers, and reports remaining chapters.
+- Both HTML and PDF build scripts now include the new chapter-wise file.
+
+The 49 chapter names are cross-checked against the NCTB Class 9–10 textbook contents index:
+https://zntext.com/learn/nctb/c9-10/bangla-grammar
+
+Textbook detail pages consulted for the first four chapters:
+- Chapter 1, Language and Bangla Language: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch01
+- Chapter 2, Bangla Grammar: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch02
+- Chapter 3, Forms and Classification of Bangla Language: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch03
+- Chapter 4, Organs of Speech: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch04
+
+**Updated completion status:** 4/49 textbook chapters have 20 questions and 20 answers. Do not call Bangla Second Paper chapter-wise complete until all 49 chapters are populated and reviewed.
+
 ## AI-assisted editorial pass — 31 December 2026
 
 All 160 prompts and their answer keys were reread after the structural bank was assembled. This pass checked whether the question stem has one defensible answer, whether the answer follows the stem, whether the example is within secondary-school grammar scope, and whether the composition answer responds to the assigned form.
