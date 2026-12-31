@@ -32,6 +32,17 @@ The 28-page RS Academy BD compilation was opened and its board sections were loc
 
 The inventory also records visible Q3 gap-fill themes, Q4–5 biographical/information passages, Q6 matching themes, Q7 rearranging-story themes and writing prompts where inspected. Cells marked “Not inventoried” are intentionally left unresolved. This is a page/topic inventory, **not** item-level question transcription; no rows were added to `data/question-ledger.csv`, and all nine coverage rows retain `questions_transcribed=0`. The compilation follows the **2025 syllabus**, not the SSC 2027 format, and remains secondary evidence pending original board-paper cross-check.
 
+
+### Observed cross-board topic overlaps (2025 only)
+
+The opened compilation shows several repeated or closely related topics across boards:
+- May Day / workers' eight-hour workday: Dhaka and Dinajpur.
+- Shat Gambuj Mosque / Khalifatabad heritage: Rajshahi and Jessore.
+- Dr. Muhammad Shahidullah biography: Dhaka and Jessore.
+- Greenhouse gases / climate change: Cumilla and Barishal.
+
+These are **topic-level overlaps**, not yet confirmed canonical duplicate groups. Exact wording, item order and question variants must be compared before assigning duplicate-group IDs or counting one shared question occurrence.
+
 ## What changed in the dataset
 
 - Added six source entries to `data/source-register.csv`.
