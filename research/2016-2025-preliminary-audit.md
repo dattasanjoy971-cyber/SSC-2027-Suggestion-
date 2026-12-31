@@ -411,3 +411,12 @@ Satt Academy-র ঢাকা বোর্ড ২০২৫ সাধারণ �
 উভয় ক্ষেত্রেই এগুলো archive-visible metadata; মূল বোর্ড প্রশ্নপত্রের scan corroboration, উত্তর যাচাই ও পূর্ণ syllabus mapping বাকি। কোনো প্রশ্নের পূর্ণ copyrighted stem/option এখানে পুনর্মুদ্রণ করা হয়নি।
 
 উৎস: https://sattacademy.com/board-exams/বাংলা-১ম-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq ; https://sattacademy.com/board-exams/english-first-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+
+## ১৪. ২০২৫ ঢাকা রসায়ন, জীববিজ্ঞান ও English 2nd-এর প্রশ্ন-স্তরের নমুনা
+- **রসায়ন:** প্রথম ১০টি MCQ-এর tag: পর্যায় সারণি (২), রসায়ন ও শক্তি (২), রাসায়নিক বন্ধন (১), এসিড-ক্ষারক সমতা (২), মোলের ধারণা ও রাসায়নিক গণনা (১), রাসায়নিক বিক্রিয়া (১), খনিজ সম্পদ: জীবাশ্ম (১)। পৃষ্ঠায় ২৫ MCQ ও ৪০ CQ item দেখানো হয়েছে।
+- **জীববিজ্ঞান:** প্রথম ১০টি MCQ-এর tag: জীবনীশক্তি, জীবের পরিবেশ, রেচন প্রক্রিয়া (২), দৃঢ়তা প্রদান ও চলন, সমন্বয়, জীবের প্রজনন, খাদ্য-পুষ্টি-পরিপাক (২), গ্যাসীয় বিনিময়। পৃষ্ঠায় ২৫ MCQ ও ৪০ CQ item দেখানো হয়েছে।
+- **English 2nd:** ঢাকা বোর্ড ২০২৫ written/CQ পৃষ্ঠায় ৩৫টি item দেখানো হয়েছে। প্রথম পাঁচটির task format হলো gap filling with clues, suitable words, sentence making, right form of verbs এবং narration। এগুলো question-type metadata; grammar chapter frequency নয়।
+
+প্রতিটি রেকর্ডের উত্তর যাচাই এবং ২০২৭ syllabus mapping pending। এগুলো archive-visible subset; primary board scan cross-check করা হয়নি।
+
+উৎস: https://sattacademy.com/board-exams/রসায়ন-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq ; https://sattacademy.com/board-exams/জীববিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq ; https://sattacademy.com/board-exams/english-2nd-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/written
