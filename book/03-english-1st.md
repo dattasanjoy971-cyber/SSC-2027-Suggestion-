@@ -49,6 +49,149 @@ The current Class 9–10 *English for Today* contents index lists 17 units and 7
 
 **Sources consulted:** textbook lesson index: https://www.smartnctbenglishbook.com/class-9-10/ ; 2027 cohort school syllabus copy (Class Nine, 2025): https://www.mmodel.edu.bd/public/upload/syllabusDoc/9XXaU.pdf . The latter supports the stated reading/writing mark pattern, but is a school-issued annual plan rather than a board-issued subject-specific syllabus. The textbook index is a secondary index; lesson titles and scope must be checked against the NCTB book itself.
 
+## Unit 1 — Sense of Self: lesson-wise question bank
+
+**Coverage:** 20 original practice questions with model answers for each of the three Unit 1 lessons. Questions are paraphrased and designed around comprehension, vocabulary, inference and theme. They are not reproduced board questions.
+
+### Lesson 1.1 — “Mr. Moti” (Rahad Abir)
+
+1. **Who is Sonabhan?**  
+   **Answer:** She is Ameen’s mother, who has raised him and cares deeply for him.
+2. **How old is Ameen when the war begins?**  
+   **Answer:** He is seventeen.
+3. **Why does Ameen say he wants to leave home?**  
+   **Answer:** He announces that he wants to join the war and return after training.
+4. **Why does Sonabhan have difficulty sleeping after Ameen’s announcement?**  
+   **Answer:** She is worried about being left alone and fears for her son’s safety.
+5. **What does Ameen take to the market?**  
+   **Answer:** He takes eggs, areca nuts and a bottle gourd to sell.
+6. **What does Sonabhan realise while watching Ameen leave?**  
+   **Answer:** She realises that her son has grown into a young man and resembles his late father.
+7. **What kind of activities fascinate Ameen?**  
+   **Answer:** He is fascinated by competitive fighting and contests such as bullfighting, cockfighting and boat racing.
+8. **Why do neighbours sometimes complain about Ameen?**  
+   **Answer:** As a boy, he gets into mischief, including taking date juice from neighbours.
+9. **How does Sonabhan respond to complaints about her son?**  
+   **Answer:** She apologises and, when she can, offers eggs to the complainants’ families.
+10. **Why does Sonabhan visit Ameen’s room at night?**  
+    **Answer:** She wants to look at her sleeping son and express the affection she feels for him.
+11. **Why does Sonabhan refuse to lend Moti to the boys?**  
+    **Answer:** She regards Moti as her own son and does not want him used for cockfighting.
+12. **Why does she briefly keep Moti confined?**  
+    **Answer:** She wants to prevent him from causing trouble at a neighbour’s house.
+13. **What happens to Moti?**  
+    **Answer:** Moti dies, leaving Sonabhan devastated.
+14. **Where does Sonabhan bury Moti?**  
+    **Answer:** She lays him to rest beside her husband’s grave.
+15. **What does the empty house at the end symbolise?**  
+    **Answer:** It reflects Sonabhan’s grief and the emotional emptiness caused by Moti’s death and Ameen’s absence.
+16. **Choose the best meaning of “stubbornness”.**  
+    (A) Flexibility (B) Obstinacy (C) Generosity (D) Patience  
+    **Answer: (B) Obstinacy.**
+17. **Choose the closest meaning of “forlorn”.**  
+    (A) Cheerful (B) Lonely and sad (C) Energetic (D) Proud  
+    **Answer: (B) Lonely and sad.**
+18. **What does the story suggest about Sonabhan’s relationship with Moti?**  
+    **Answer:** Her attachment to Moti is maternal; she treats him as a member of her family.
+19. **How does the story connect human and animal life?**  
+    **Answer:** It shows that animals can become emotionally significant companions and that people may love and mourn them like family members.
+20. **State one central theme of “Mr. Moti”.**  
+    **Answer:** The story explores maternal love, attachment, loneliness and the emotional bond between humans and animals.
+
+### Lesson 1.2 — “Girl” (Jamaica Kincaid)
+
+1. **Who is the speaker addressing in the text?**  
+   **Answer:** A mother or maternal figure is addressing a young girl.
+2. **What is the dominant form of the speaker’s language?**  
+   **Answer:** The text is mainly a rapid sequence of instructions and warnings.
+3. **What kinds of everyday tasks are mentioned?**  
+   **Answer:** The instructions include washing clothes, cooking, sewing, cleaning, gardening and preparing meals.
+4. **Why does the speaker repeatedly tell the girl how to behave?**  
+   **Answer:** The speaker wants to teach her the social rules and expectations placed on girls and women.
+5. **What does the repeated instructional pattern create?**  
+   **Answer:** It creates a commanding rhythm and conveys the pressure of constant advice.
+6. **How does the girl’s brief response affect the text?**  
+   **Answer:** Her short interruption shows that she has her own voice, although it is often overshadowed by the speaker’s instructions.
+7. **What does the advice about walking and speaking reveal?**  
+   **Answer:** It reveals strict social expectations about female behaviour and reputation.
+8. **Why are household skills emphasised?**  
+   **Answer:** The speaker treats domestic work as an important part of the girl’s preparation for adult life.
+9. **What does the text suggest about gender roles?**  
+   **Answer:** It suggests that society assigns girls many rules and responsibilities based on traditional gender expectations.
+10. **Is the speaker’s advice entirely negative? Explain.**  
+    **Answer:** No. Some advice is practical and protective, but much of it is controlling and shaped by social prejudice.
+11. **Choose the closest meaning of “harbor” in the context of a plant.**  
+    (A) Shelter (B) Destroy (C) Sell (D) Remove  
+    **Answer: (A) Shelter.**
+12. **Choose the closest meaning of “squeeze” in the context of checking bread.**  
+    (A) Throw (B) Press gently (C) Cut (D) Bake  
+    **Answer: (B) Press gently.**
+13. **Which literary technique is created by the repeated instructions?**  
+    (A) Repetition (B) Rhyme scheme (C) Personification only (D) Flashback  
+    **Answer: (A) Repetition.**
+14. **What is the likely effect of the long chain of instructions?**  
+    **Answer:** It makes the reader feel the intensity and pressure of the speaker’s expectations.
+15. **Why does the girl question the speaker about the baker?**  
+    **Answer:** Her question challenges the assumptions behind the warning and reveals that she is not merely a passive listener.
+16. **What conflict is suggested in the text?**  
+    **Answer:** The text suggests a conflict between the mother’s expectations and the girl’s emerging independence.
+17. **What is one major theme of “Girl”?**  
+    **Answer:** A major theme is the way gender expectations and social rules shape a girl’s identity.
+18. **How does the speaker’s tone change or remain consistent?**  
+    **Answer:** The tone remains mostly commanding and instructive, with moments of warning and concern.
+19. **Why is the text relevant to discussions of identity?**  
+    **Answer:** It shows how family and society influence a young person’s behaviour, choices and sense of self.
+20. **Give a suitable alternative title for the text.**  
+    **Answer:** “A Mother’s Instructions” is suitable because the text is built around advice given to a daughter.
+
+### Lesson 1.3 — “O Me! O Life!” (Walt Whitman)
+
+1. **What central question does the speaker raise?**  
+   **Answer:** The speaker asks what value life has amid repeated problems, foolishness and struggle.
+2. **What kind of world does the speaker describe?**  
+   **Answer:** He describes a world containing disappointment, unfaithfulness, aimlessness and recurring difficulties.
+3. **What is the answer to the speaker’s question?**  
+   **Answer:** Life has value because we exist and can contribute something to the ongoing human experience.
+4. **What does the phrase “contribute a verse” symbolise?**  
+   **Answer:** It symbolises each person’s ability to make a meaningful contribution to life.
+5. **Does the poem end in complete despair? Explain.**  
+   **Answer:** No. It moves from doubt and sadness towards hope and the possibility of meaningful action.
+6. **What is the tone at the beginning of the poem?**  
+   **Answer:** The tone is questioning, troubled and reflective.
+7. **How does the tone change near the end?**  
+   **Answer:** It becomes more hopeful and affirmative.
+8. **What does the continuing “powerful play” represent?**  
+   **Answer:** It represents the ongoing drama of life and human existence.
+9. **Why does the speaker mention his own foolishness?**  
+   **Answer:** He includes himself in the human weaknesses he observes and reflects honestly on his own shortcomings.
+10. **What message does the poem give to individuals?**  
+    **Answer:** Every person has the opportunity and responsibility to add something valuable to life.
+11. **Choose the closest meaning of “recurring”.**  
+    (A) Happening repeatedly (B) Disappearing forever (C) Newly invented (D) Unimportant  
+    **Answer: (A) Happening repeatedly.**
+12. **Choose the closest meaning of “vainly”.**  
+    (A) Successfully (B) In vain (C) Carefully (D) Joyfully  
+    **Answer: (B) In vain.**
+13. **Choose the closest meaning of “intertwined”.**  
+    (A) Separated (B) Connected closely (C) Forgotten (D) Destroyed  
+    **Answer: (B) Connected closely.**
+14. **What does “identity” suggest in the poem?**  
+    **Answer:** It suggests the reality and distinct existence of each individual.
+15. **Identify the main contrast in the poem.**  
+    **Answer:** The poem contrasts the disappointments and struggles of life with the hope that human beings can still contribute meaningfully.
+16. **Why is the final answer important?**  
+    **Answer:** It changes the poem from a question about the worth of life into an affirmation of human purpose.
+17. **What is the poem’s view of human participation in life?**  
+    **Answer:** Human participation matters because every person can add a unique contribution.
+18. **How does the poet use questions in the poem?**  
+    **Answer:** The questions express doubt and invite readers to think about the meaning of existence.
+19. **What is one suitable theme statement for the poem?**  
+    **Answer:** Life remains meaningful because every individual can contribute to the shared human story.
+20. **Suggest a suitable title-based interpretation of “O Me! O Life!”**  
+    **Answer:** The title expresses a personal reflection on existence, human struggle and the search for life’s purpose.
+
+**Unit 1 review note:** The “Mr. Moti” questions are based on the story’s characters, events and ending; “Girl” questions focus on voice, repetition and gender expectations; the poem questions focus on its movement from doubt to purposeful hope. Check all answers against the prescribed textbook before final printing.
+
 ## Reading strategy
 Read the prescribed textbook units first. For each text, record the central idea, people/places, sequence of events, contextual vocabulary and evidence for answers. Do not memorise answer keys without understanding the passage.
 
