@@ -220,7 +220,7 @@ One day, a strange piper came to the town and promised to drive away the rats in
 
 But when the piper returned for his payment, the mayor refused to give him the promised money. The piper became angry and played his pipe again. This time, the children of the town followed him out of the town.
 
-The people were frightened and regretted the mayor's dishonesty. They searched for the children and finally understood the seriousness of breaking a promise. The mayor arranged to pay the piper, and the town learned a lasting lesson.
+The parents were terrified. They searched everywhere, but the children could not be found. The mayor understood that his dishonesty had brought a terrible consequence to the town. From then on, the people remembered that a promise must be kept, especially when others depend on it.
 
 **Moral:** Always keep your promises.
 
