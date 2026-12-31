@@ -49,10 +49,22 @@ for n in seen:
     if len(re.findall(r"\([a-e]\)", gap_answers)) != 5:
         errors.append(f"Seen Model {n}: gap-fill answer key must contain five answers")
 
+unseen_passages = {}
 for n in unseen:
     start = text.find(f"### B. Unseen Passage Model {n}")
     end = text.find("## Model Pair", start + 10)
     block = text[start:end if end >= 0 else len(text)]
+    passage = block.split("#### Question 4.", 1)[0]
+    passage = re.sub(r"^###.*\\n", "", passage, count=1)
+    passage = re.sub(r"^\\*Original[^\\n]*\\n", "", passage, count=1, flags=re.M)
+    passage_words = re.findall(r"[a-z]+", passage.lower())
+    if len(passage_words) < 100:
+        errors.append(f"Unseen Model {n}: passage should contain at least 100 words; found {len(passage_words)}")
+    normalized_passage = " ".join(passage_words)
+    if normalized_passage in unseen_passages:
+        errors.append(f"Unseen Model {n}: exact duplicate of Unseen Model {unseen_passages[normalized_passage]}")
+    else:
+        unseen_passages[normalized_passage] = n
     checks = [
         (r"Complete (?:the table with information from the passage|the information table|the information transfer table)\. \(1×5=5\)", "information-transfer table"),
         (r"Write a summary(?: of the passage)?\. \(10\)", "summary task"),
@@ -109,5 +121,5 @@ if errors:
     print("\n".join(f"- {e}" for e in errors))
     sys.exit(1)
 print(f"English First Paper passage-model audit PASSED: {len(seen)} Seen + {len(unseen)} Unseen models.")
-print("Verified item counts, answer-key structure, matching permutations and rearranging permutations.")
+print("Verified item counts, answer-key structure, 100+ word unique Unseen passages, matching permutations and rearranging permutations.")
 print("This automated audit does not certify source fidelity, factual accuracy or subject-specialist approval.")
