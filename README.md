@@ -28,6 +28,8 @@ python scripts/build_book.py
 ```
 
 ## Sources
+- NCTB-titled SSC 2027 assessment notice (government e-Gov Cloud): https://drive.egovcloud.gov.bd/index.php/s/gFsEkHX33WKLut2/download
+- 2027 subject chapter crosswalk index: https://www.shikkhaweb.com/ssc/2027/syllabus
 - NCTB-titled SSC 2027 marks instruction copy: https://bkhsl.edu.bd/uploads/file_uploads/ssc_exam_2027.pdf
 - Dhaka Education Board question-setter/moderator materials: https://dhakaeducationboard.gov.bd/index.php/site/cms/24590
 - Satt Academy board archive: https://sattacademy.com/board-exams/নবম-দশম-শ্রেণি-মাধ্যমিক
@@ -36,6 +38,7 @@ python scripts/build_book.py
 - NCTB official website: https://nctb.gov.bd/
 
 ## Research files
+- `research/2027-chapter-crosswalk.md`
 - `research/2016-2025-preliminary-audit.md`
 - `research/question-ledger-template.csv`
 - `data/source-register.csv`
