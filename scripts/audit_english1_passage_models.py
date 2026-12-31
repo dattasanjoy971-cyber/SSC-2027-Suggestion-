@@ -64,12 +64,22 @@ for n in unseen:
     rows = [line for line in matching.splitlines() if re.match(r"^\|\s*\([a-e]\)", line)]
     if len(rows) != 5:
         errors.append(f"Unseen Model {n}: matching table must have 5 rows")
+    row_a, row_b, row_c = [], [], []
     for line in rows:
-        if not re.search(r"\((?:i{1,3}|iv|v)\)", line) or not re.search(r"\([p-t]\)", line):
+        a = re.search(r"\(([a-e])\)", line)
+        b = re.search(r"\(((?:i{1,3}|iv|v))\)", line)
+        c = re.search(r"\(([p-t])\)", line)
+        if not (a and b and c):
             errors.append(f"Unseen Model {n}: malformed matching row: {line}")
-    match_answers = re.findall(r"\(([a-e])\)-\((i{1,3}|iv|v)\)-\(([p-t])\)", matching)
+        else:
+            row_a.append(a.group(1)); row_b.append(b.group(1)); row_c.append(c.group(1))
+    if any(len(set(col)) != 5 for col in (row_a, row_b, row_c)):
+        errors.append(f"Unseen Model {n}: matching table columns must each contain five unique labels")
+    match_answers = re.findall(r"\(([a-e])\)-\(((?:i{1,3}|iv|v))\)-\(([p-t])\)", matching)
     if len(match_answers) != 5 or len({a for a, _, _ in match_answers}) != 5 or len({b for _, b, _ in match_answers}) != 5 or len({c for _, _, c in match_answers}) != 5:
         errors.append(f"Unseen Model {n}: matching answer key must map five unique A/B/C parts")
+    elif set(a for a, _, _ in match_answers) != set(row_a) or set(b for _, b, _ in match_answers) != set(row_b) or set(c for _, _, c in match_answers) != set(row_c):
+        errors.append(f"Unseen Model {n}: matching answer key labels do not match table labels")
     labels = re.findall(r"^\(([a-h])\)", rearranging, re.M)
     order_line = re.search(r"\*\*Correct order:\*\*\s*([^\n]+)", block)
     order = re.findall(r"\(?([a-h])\)?(?=,|\.|$)", order_line.group(1)) if order_line else []
@@ -77,6 +87,8 @@ for n in unseen:
         errors.append(f"Unseen Model {n}: rearranging must contain labels a-h exactly once")
     if len(order) != 8 or set(order) != set("abcdefgh"):
         errors.append(f"Unseen Model {n}: correct order must be a permutation of a-h")
+    elif "".join(order) == "abcdefgh":
+        errors.append(f"Unseen Model {n}: rearranging statements are not shuffled")
 
 if errors:
     print("English First Paper passage-model audit FAILED:")
