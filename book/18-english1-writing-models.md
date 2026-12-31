@@ -4,7 +4,7 @@
 
 This file contains original practice models for the writing section of SSC 2027 English First Paper. The prescribed pattern assigns 15 marks to completing a story and 15 marks to dialogue writing. Each story completion has a supplied opening cue, a complete continuation, a suitable title and a clear ending. Each dialogue is written as a natural exchange with relevant points and a closing.
 
-These are original model answers, not copied board questions. Topic selection is for broad practice and does not claim to predict the examination. The first five models in each section are drafted here; the remaining fifteen per section are planned. The final book will require a language, length and syllabus review.
+These are original model answers, not copied board questions. Topic selection is for broad practice and does not claim to predict the examination. The first ten models in each section are drafted here; the remaining ten per section are planned. The final book will require a language, length and syllabus review.
 
 ---
 
@@ -284,7 +284,264 @@ The spider became a symbol of perseverance for him.
 
 ## Progress and verification
 
-- Completing-story models drafted: 5 of 20.
-- Dialogue models drafted: 5 of 20.
+- Completing-story models drafted: 10 of 20.
+- Dialogue models drafted: 10 of 20.
 - Each model includes a complete practice answer; independent language review remains pending.
 - The prompts are practice topics, not verified predictions or a substitute for analysis of the complete board-question archive.
+
+### Model 06 — The Lion and the Mouse
+
+**Question:** Complete the story and give it a suitable title.
+
+Once a lion was sleeping in a forest. A little mouse was playing nearby. By chance, it ran over the lion's body and woke him up.
+
+**Model answer — A Little Friend Can Be a Great Help**
+
+The lion caught the mouse with his huge paw. The frightened mouse begged for mercy and promised to help the lion one day if he was allowed to go free. The lion laughed at the idea that such a tiny creature could help him. However, he felt generous and released the mouse.
+
+A few days later, the lion was caught in a hunter's net. He roared loudly and struggled to escape, but the ropes held him tightly. The little mouse heard the roar and hurried to the spot. It recognised the lion and began to gnaw the ropes with its sharp teeth.
+
+After some time, the net broke and the lion became free. He thanked the mouse and realised that even a small creature could be useful in a difficult moment.
+
+**Moral:** Kindness is never wasted; even the weak can help the strong.
+
+### Model 07 — Unity Is Strength
+
+**Question:** Complete the story and give it a suitable title.
+
+There lived an old farmer in a village. He had several sons who often quarrelled with one another. The farmer was worried about their behaviour.
+
+**Model answer — Unity Is Strength**
+
+The farmer tried many times to make his sons understand the value of unity, but they did not listen. One day, he called them and asked them to bring a bundle of sticks. He gave the bundle to his eldest son and told him to break it.
+
+The son tried hard but could not break the bundle. The other sons also tried, but none of them succeeded. Then the farmer untied the bundle and gave each son a single stick. They broke the sticks easily.
+
+The farmer explained that the sticks were strong when they remained together but weak when separated. In the same way, the brothers would be strong if they supported one another. They understood the lesson and promised to stop quarrelling.
+
+From that day, they lived and worked together peacefully.
+
+**Moral:** Unity is strength.
+
+### Model 08 — An Honest Woodcutter
+
+**Question:** Complete the story and give it a suitable title.
+
+Once there lived a poor woodcutter near a forest. Every day he went to the forest, cut wood and sold it in the market. One day, while cutting a tree beside a river, his axe slipped from his hand and fell into the water.
+
+**Model answer — Honesty Brings Its Own Reward**
+
+The woodcutter became very sad because the axe was his only tool for earning a living. He sat beside the river and began to cry. Suddenly, a mysterious figure appeared and asked why he was weeping.
+
+After hearing the story, the figure dived into the river and returned with a golden axe. The woodcutter said that it was not his. The figure tried again and brought a silver axe, but the woodcutter refused that one too.
+
+At last, the figure brought an iron axe. The woodcutter happily recognised it as his own. Pleased with his honesty, the figure gave him all three axes as a reward.
+
+The woodcutter returned home joyfully, grateful that he had not told a lie.
+
+**Moral:** Honesty is always rewarded.
+
+### Model 09 — King Midas and the Golden Touch
+
+**Question:** Complete the story and give it a suitable title.
+
+King Midas loved gold more than anything else. One day, he received a special gift: whatever he touched would turn into gold. At first, he was delighted.
+
+**Model answer — The Danger of Greed**
+
+Midas touched a chair, a table and several objects in his palace. They immediately turned into shining gold. He thought he had become the happiest king in the world.
+
+Soon, however, he became hungry. When food was brought to him, it turned into gold as soon as he touched it. He tried to drink water, but that too became useless metal. His happiness quickly changed into fear and regret.
+
+The greatest shock came when his beloved daughter ran to him. As he embraced her, she turned into a golden statue. Midas cried bitterly and understood that his greed had destroyed the things he valued most.
+
+He begged for the gift to be taken away. After learning his lesson, he valued love and ordinary human needs more than riches.
+
+**Moral:** Greed brings misery.
+
+### Model 10 — Look Before You Leap
+
+**Question:** Complete the story and give it a suitable title.
+
+One day, a fox was walking through a forest. It saw a well and looked inside. The water seemed cool and inviting, and the fox became curious.
+
+**Model answer — Look Before You Leap**
+
+The fox leaned too far over the edge and suddenly fell into the well. It tried to jump out, but the walls were too high and slippery. After struggling for some time, it realised that it was trapped.
+
+A goat came there to drink water. Seeing the fox inside, it asked whether the water was good. The fox, wanting to escape, praised the water and told the goat that it was delicious. Without thinking carefully, the goat jumped into the well.
+
+The clever fox immediately climbed onto the goat's back and leapt out of the well. The goat then understood that it had been tricked. It regretted jumping without considering how to get out.
+
+The incident taught the goat to think before taking a risk.
+
+**Moral:** Look before you leap.
+
+---
+
+### Model 06 — Preparation for the Coming Examination
+
+**Question:** Write a dialogue between you and your friend about preparation for the coming examination.
+
+**Model answer**
+
+**You:** Hello, Arif. How is your preparation for the coming examination?
+
+**Arif:** It is going well, but I still have a few difficult topics to revise.
+
+**You:** Have you made a study routine?
+
+**Arif:** Yes. I study the important subjects every day and keep time for revision.
+
+**You:** That is a good idea. Do you practise writing answers?
+
+**Arif:** I do. I solve previous board questions and write answers within a fixed time.
+
+**You:** We should also practise MCQs and check our mistakes.
+
+**Arif:** Certainly. I keep a notebook of difficult questions and revise it regularly.
+
+**You:** Do you take breaks?
+
+**Arif:** Yes. Short breaks help me stay focused. I also get enough sleep.
+
+**You:** We should avoid studying all night just before the exam.
+
+**Arif:** I agree. A balanced routine is better than last-minute panic.
+
+**You:** Let us revise together twice a week.
+
+**Arif:** Great. We can help each other understand difficult topics.
+
+### Model 07 — Road Safety
+
+**Question:** Write a dialogue between you and your friend about road safety.
+
+**Model answer**
+
+**You:** Hello, Rashed. Did you notice how carelessly some people cross the road?
+
+**Rashed:** Yes. Road accidents are a serious problem, and many can be prevented.
+
+**You:** What should pedestrians do?
+
+**Rashed:** They should use footbridges or zebra crossings and obey traffic signals.
+
+**You:** They should never use mobile phones while crossing.
+
+**Rashed:** Right. Drivers must also follow speed limits and traffic rules.
+
+**You:** They should avoid reckless overtaking and never drive when tired.
+
+**Rashed:** Motorcyclists must wear helmets, and passengers should use seat belts in cars.
+
+**You:** Schools should teach children basic road-safety rules.
+
+**Rashed:** Traffic authorities should improve signs, crossings and enforcement too.
+
+**You:** Public awareness is important.
+
+**Rashed:** Yes. Everyone has a responsibility to make roads safer.
+
+**You:** Let us follow the rules ourselves and encourage others to do the same.
+
+### Model 08 — Prevention of Dengue
+
+**Question:** Write a dialogue between you and your friend about dengue prevention.
+
+**Model answer**
+
+**You:** Hello, Mitu. Have you heard about the recent dengue cases in our area?
+
+**Mitu:** Yes. We should take preventive steps before the situation becomes worse.
+
+**You:** How does dengue spread?
+
+**Mitu:** It spreads through the bite of an infected Aedes mosquito.
+
+**You:** Where do these mosquitoes breed?
+
+**Mitu:** They can breed in clean, stagnant water in containers, flower tubs, discarded tyres and other places.
+
+**You:** So we should remove standing water regularly.
+
+**Mitu:** Exactly. We should keep water containers covered and clean our surroundings.
+
+**You:** What personal protection can we use?
+
+**Mitu:** We can wear clothes that cover our arms and legs and use mosquito nets or approved repellents.
+
+**You:** What should someone do if they develop fever?
+
+**Mitu:** They should seek medical advice promptly and avoid self-medication.
+
+**You:** Let us organise a cleaning campaign in our neighbourhood.
+
+**Mitu:** Good idea. Prevention requires everyone's cooperation.
+
+### Model 09 — Importance of Reading Newspapers
+
+**Question:** Write a dialogue between you and your friend about the importance of reading newspapers.
+
+**Model answer**
+
+**You:** Good morning, Nayeem. Do you read a newspaper regularly?
+
+**Nayeem:** Yes. I read it every morning to know what is happening around the world.
+
+**You:** What benefits do you get from it?
+
+**Nayeem:** It keeps me informed about national and international events, education, science, sports and culture.
+
+**You:** Does it help students academically?
+
+**Nayeem:** Certainly. It improves vocabulary, general knowledge and awareness of current issues.
+
+**You:** It can also help us understand different opinions.
+
+**Nayeem:** True, but we should check information carefully because not every report or online post is reliable.
+
+**You:** We should compare important news with trustworthy sources.
+
+**Nayeem:** Yes. Reading editorials can also improve our ability to think critically.
+
+**You:** Do you prefer printed or online newspapers?
+
+**Nayeem:** Either is useful if the source is reliable and we read responsibly.
+
+**You:** I will start reading one regularly.
+
+**Nayeem:** That is a good habit.
+
+### Model 10 — Importance of Games and Sports
+
+**Question:** Write a dialogue between you and your friend about the importance of games and sports.
+
+**Model answer**
+
+**You:** Hello, Shuvo. Why do you look so happy?
+
+**Shuvo:** I have joined our school football team.
+
+**You:** That is wonderful. Games and sports are important for students.
+
+**Shuvo:** How do they help us?
+
+**You:** They keep our bodies fit, improve coordination and teach us discipline.
+
+**Shuvo:** They also teach teamwork and leadership.
+
+**You:** Exactly. We learn to follow rules, respect opponents and accept both victory and defeat.
+
+**Shuvo:** Sports can also reduce stress after long hours of study.
+
+**You:** Yes. But students should balance sports with their academic work.
+
+**Shuvo:** We should also ensure that everyone gets a chance to participate.
+
+**You:** I agree. Schools need safe playgrounds and proper equipment.
+
+**Shuvo:** Let us encourage our classmates to take part in regular physical activities.
+
+**You:** Certainly. A healthy mind and a healthy body support each other.
+
