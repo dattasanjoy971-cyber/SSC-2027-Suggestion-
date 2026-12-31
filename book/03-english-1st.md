@@ -363,3 +363,8 @@ Practise only the writing task types included in the official 2027 syllabus. Dra
 **Source note:** This passage is original practice material, not a past board passage.
 ## ২০২৫ ঢাকা বোর্ড প্রশ্নব্যাংক পর্যবেক্ষণ
 English for Today/English 1st-এর MCQ ও CQ পৃষ্ঠা পাওয়া গেছে; MCQ পৃষ্ঠায় ৭টি আইটেম উল্লেখ আছে। এই পর্যায়ে passage বা textbook unit অনুযায়ী পূর্ণ বিশ্লেষণ করা হয়নি। তাই নির্দিষ্ট ইউনিটকে “কমন” বা উচ্চ পুনরাবৃত্তির দাবি করা হচ্ছে না। উৎস: https://sattacademy.com/board-exams/english-first-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+
+
+## Separate textual-literature question bank progress
+
+The exam's poem and story questions are a separate 20-mark component (any 5 out of 8 from poems and any 5 out of 8 from stories; 2×5 each). A dedicated practice bank is being built in `17-english1-poem-story-models.md`. Its first 10 sets in each section are drafted: 10 poem sets + 10 story sets, containing 160 questions and 160 model answers. This is an intermediate milestone; the target is 20 sets in each section, and independent subject-specialist review is still pending.
