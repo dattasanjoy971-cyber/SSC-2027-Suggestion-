@@ -348,6 +348,116 @@ Safe drinking water protects health, but clear-looking water may still contain g
 **Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
 
 
+
+
+## Model Pair 04
+
+### A. Seen Passage Model 04 — “Human Being and Climate”
+
+*Textbook-topic practice adaptation:* Newly authored for examination practice; not a verbatim textbook extract.
+
+**Read the passage and answer questions 1 and 2.**
+
+Climate is influenced by natural processes, but human activities can change the balance of the atmosphere. The burning of coal, oil and gas releases greenhouse gases. Deforestation also reduces the number of trees that absorb carbon dioxide. As these gases increase, more heat is trapped in the atmosphere and the average temperature of the Earth rises. The effects include changing rainfall patterns, melting glaciers, rising sea levels and more frequent or intense heat events in many regions. Poor communities are often less able to protect themselves from these changes. People can reduce the risks by saving energy, using cleaner sources of power, protecting forests and preparing for climate-related hazards. Governments, industries and individuals all have responsibilities.
+
+#### Question 1. Choose the correct answer. (1×7=7)
+
+1. Which activities release greenhouse gases?
+   - (a) Burning fossil fuels  (b) Reading books  (c) Recycling paper only  (d) Walking
+2. Deforestation reduces the number of trees that absorb—
+   - (a) oxygen  (b) carbon dioxide  (c) nitrogen  (d) water vapour
+3. Greenhouse gases trap more—
+   - (a) heat  (b) soil  (c) sound  (d) dust
+4. Which is mentioned as an effect of climate change?
+   - (a) Fixed rainfall everywhere  (b) Rising sea levels  (c) Fewer seasons  (d) No heat events
+5. Who may find it harder to protect themselves?
+   - (a) Poor communities  (b) Only tourists  (c) Only scientists  (d) No one
+6. The word “hazards” means—
+   - (a) dangers  (b) celebrations  (c) rewards  (d) inventions
+7. What is the main idea?
+   - (a) Climate change is unrelated to people.
+   - (b) Human action can contribute to climate change and help reduce its risks.
+   - (c) Forests have no climate role.
+   - (d) Only individuals are responsible.
+
+**Answer key:** 1(a), 2(b), 3(a), 4(b), 5(a), 6(a), 7(b).
+
+#### Question 2. Answer the following questions. (2×5=10)
+
+1. How do fossil fuels contribute to climate change?
+2. Why does deforestation affect the amount of carbon dioxide in the atmosphere?
+3. Mention two effects of climate change from the passage.
+4. Why are poor communities more vulnerable?
+5. State two actions that can reduce climate-related risks.
+
+**Model answers**
+
+1. Burning coal, oil and gas releases greenhouse gases into the atmosphere. These gases trap heat and contribute to the rise in the Earth's average temperature.
+2. Trees absorb carbon dioxide. When forests are removed, fewer trees remain to absorb it, so more carbon dioxide can stay in the atmosphere.
+3. Changing rainfall patterns and rising sea levels are two effects. Melting glaciers and intense heat events are also mentioned.
+4. Poor communities often have fewer resources and less capacity to prepare for or recover from climate-related hazards.
+5. People can save energy and use cleaner power sources. Protecting forests and preparing for hazards are also important actions.
+
+#### Question 3. Fill in the gaps with suitable words. (1×5=5)
+
+Burning fossil fuels releases (a) ______ gases. Trees absorb (b) ______ dioxide. Greenhouse gases trap more (c) ______. Climate change can cause rising sea (d) ______. Protecting forests can help reduce climate (e) ______.
+
+**Answers:** (a) greenhouse, (b) carbon, (c) heat, (d) levels, (e) risks.
+
+### B. Unseen Passage Model 04 — Preparing for a Cyclone
+
+*Original unseen passage written for this practice model.*
+
+A cyclone can bring strong winds, heavy rain and storm surges to coastal areas. Preparation before a warning is issued can save lives. Families should know the location of the nearest cyclone shelter and agree on a safe route to reach it. They should keep drinking water, dry food, essential medicines, a torch, batteries and important documents in a waterproof bag. When authorities advise evacuation, people should follow the instructions without delay. They should not try to cross flooded roads or rivers. Fishermen should listen to official weather bulletins and avoid going to sea during dangerous conditions. After the storm, people should drink safe water and stay away from fallen electric wires. Community volunteers can help older people, children and persons with disabilities. Preparedness depends on timely information and cooperation.
+
+#### Question 4. Complete the table with information from the passage. (1×5=5)
+
+| Topic | Information |
+|---|---|
+| One danger caused by a cyclone | (a) ______ |
+| Place families should know | (b) ______ |
+| Where important supplies should be kept | (c) ______ |
+| What fishermen should follow | (d) ______ |
+| One group volunteers should help | (e) ______ |
+
+**Answers:**  
+(a) Strong winds / heavy rain / storm surges.  
+(b) The nearest cyclone shelter.  
+(c) In a waterproof bag.  
+(d) Official weather bulletins.  
+(e) Older people / children / persons with disabilities.
+
+#### Question 5. Write a summary of the passage. (10)
+
+**Model summary:**  
+Cyclone preparedness can save lives. Families should know their shelter and evacuation route and keep essential supplies and documents ready. People must follow official warnings, while fishermen should avoid the sea during dangerous weather. After a cyclone, safe water and electrical safety are important. Community cooperation helps protect vulnerable people.
+
+#### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
+
+| Column A | Column B | Column C |
+|---|---|---|
+| (a) Families | (i) should know | (p) official weather bulletins. |
+| (b) Essential supplies | (ii) should be kept | (q) the nearest cyclone shelter. |
+| (c) Fishermen | (iii) should listen to | (r) in a waterproof bag. |
+| (d) Volunteers | (iv) can help | (s) vulnerable community members. |
+| (e) People | (v) should avoid | (t) flooded roads and rivers. |
+
+**Answers:** (a)-(i)-(q), (b)-(ii)-(r), (c)-(iii)-(p), (d)-(iv)-(s), (e)-(v)-(t).
+
+#### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
+
+(a) The weather office issued a cyclone warning.  
+(b) A local volunteer informed the families in the village.  
+(c) Families packed drinking water, food and medicine.  
+(d) They moved towards the nearby cyclone shelter.  
+(e) Volunteers helped older residents reach the shelter.  
+(f) The storm passed over the coastal area.  
+(g) The families waited until the authorities declared it safe.  
+(h) They returned home carefully and checked for damage.
+
+**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+
+
 ## Remaining model plan
 
 - Seen 02–20: choose prescribed prose passages from the current *English for Today* syllabus, ensuring balanced coverage across units and avoiding repetition of the same lesson in adjacent models.
