@@ -538,7 +538,7 @@ Community radio can help people in coastal areas prepare for cyclones. Local pre
 
 **Model summary:** Community radio supports cyclone preparedness by broadcasting weather alerts, evacuation advice and shelter information in familiar languages. Volunteers can help people who need assistance, while battery-powered radios remain useful during power failures. Residents should trust official warnings and avoid rumours. Cooperation among broadcasters, authorities and communities makes the warning system more effective and helps families make safer decisions.
 
-#### Question 6. Match the parts. (1×5=5)
+#### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
 
 | A | B | C |
 |---|---|---|
@@ -624,7 +624,7 @@ A school in a crowded town converted an unused rooftop into a garden. Before sta
 
 **Model summary:** A school transformed an unused rooftop into a garden after checking its safety. Students planted suitable species in labelled pots, cared for them in groups and recorded their growth. The garden became an outdoor classroom that connected science with practical observation. It also taught responsibility, while regular watering, safe access and inspection remain essential.
 
-#### Question 6. Match the parts. (1×5=5)
+#### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
 
 | A | B | C |
 |---|---|---|
@@ -710,7 +710,7 @@ A student noticed that rainwater flowing through a roadside drain often looked m
 
 **Model summary:** A student designed a demonstration filter after noticing muddy rainwater. With a teacher's help, she used gravel, sand and cloth to make the water look clearer. The experiment showed physical filtration but did not establish that the water was safe, as germs and dissolved chemicals might remain. The project taught the importance of testing or treating drinking water properly and explaining scientific limits.
 
-#### Question 6. Match the parts. (1×5=5)
+#### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
 
 | A | B | C |
 |---|---|---|
@@ -796,7 +796,7 @@ Farmers in a village began saving seeds from healthy local crops. They dried the
 
 **Model summary:** Farmers established a community seed bank by saving, drying and labelling seeds from healthy local crops. A committee manages the collection and lends seeds before planting in return for an agreed quantity after harvest. The bank preserves local varieties and helps farmers when outside supplies are costly or unavailable. Shared knowledge, careful records, trust and fair rules support its success.
 
-#### Question 6. Match the parts. (1×5=5)
+#### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
 
 | A | B | C |
 |---|---|---|
@@ -881,7 +881,7 @@ A mobile library takes books to people who cannot easily visit a public library.
 
 **Model summary:** A mobile library carries books to schools, villages and community centres on a planned route. Readers borrow and return books with membership cards, making reading resources accessible to remote-area children and people who cannot travel easily. Librarians manage loans and select books according to readers' interests. Proper vehicle maintenance and route planning help the service operate efficiently.
 
-#### Question 6. Match the parts. (1×5=5)
+#### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
 
 | A | B | C |
 |---|---|---|
@@ -967,7 +967,7 @@ A repair café is a community event where people bring damaged household items a
 
 **Model summary:** Repair cafés help people fix damaged household items with guidance from volunteers. Repairing can extend the life of useful objects, reduce waste and develop practical skills. Volunteers also help identify reusable parts and recyclable materials, while unsafe or unmanageable repairs are avoided. Safety rules, suitable tools and honest advice are necessary for a successful event.
 
-#### Question 6. Match the parts. (1×5=5)
+#### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
 
 | A | B | C |
 |---|---|---|
@@ -1053,7 +1053,7 @@ A town installed public drinking-water points near a bus station and a market. T
 
 **Model summary:** A town installed public drinking-water points near busy places to serve commuters, vendors and visitors. Covered tanks, hygienic taps, scheduled cleaning and regular water testing help protect the supply. Signs guide users to keep the taps clean. The facilities can remain useful only when the public uses them responsibly and the authority maintains them properly.
 
-#### Question 6. Match the parts. (1×5=5)
+#### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
 
 | A | B | C |
 |---|---|---|
@@ -1139,7 +1139,7 @@ A group of neighbours started a weekly reading circle in a community room. Each 
 
 **Model summary:** Neighbours formed a weekly reading circle in a community room where members introduced books or articles and discussed them respectfully. Participants shared resources, read aloud and helped one another understand unfamiliar words. The meetings improved confidence and encouraged interest in new subjects. Short sessions and shared topic selection helped everyone participate.
 
-#### Question 6. Match the parts. (1×5=5)
+#### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
 
 | A | B | C |
 |---|---|---|
