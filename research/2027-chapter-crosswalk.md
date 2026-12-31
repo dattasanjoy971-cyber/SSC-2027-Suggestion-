@@ -87,6 +87,7 @@ The topic groupings below are a working crosswalk to the NCTB Class 9–10 textb
 - Chemistry guide: https://www.shikkhaweb.com/ssc/2027/syllabus/chemistry
 - Biology guide: https://www.shikkhaweb.com/ssc/2027/syllabus/biology
 - Bangla guide: https://www.shikkhaweb.com/ssc/2027/syllabus/bangla
+- 2027 Bangla 1st text list (15 prose, 15 poems, 1971 and Bohipir): https://aski.study/bn/ssc/bangla
 - English guide: https://www.shikkhaweb.com/ssc/2027/syllabus/english
 
 ## Important caveats
