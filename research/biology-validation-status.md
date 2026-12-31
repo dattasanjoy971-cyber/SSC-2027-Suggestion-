@@ -77,3 +77,21 @@ The 14 chapter headings in the bank are the detailed textbook sequence; secondar
 - Keep all 280 newly authored model questions clearly distinguished from historical board questions and recurrence-derived material.
 
 **Decision:** Biology is not signed off, and work on the next subject must not begin until these gates are completed.
+
+
+## Board-paper source discovery update — 31 December 2026
+
+Additional Biology archive leads have been added to `data/source-discovery-log.csv`:
+- 2025: Satt Academy page lists board-specific MCQ sets for Mymensingh, Barishal, Dinajpur, Cumilla, Jashore, Sylhet, Chattogram, Rajshahi and Dhaka; CQ sets are visible for selected boards. This is not yet a complete verified set.
+- 2023 and 2019: Satt Academy all-board archive pages discovered; each board's exact paper and completeness still need enumeration.
+- 2017 and 2019: TeachingBD24 board-labelled archive pages discovered as secondary cross-checks.
+- BiologyBD 2017/2019 theory pages remain additional archive leads; none of these pages has yet been fully transcribed into canonical question records.
+
+Useful discovery URLs:
+- 2025: https://sattacademy.com/board-exams/নবম-দশম-শ্রেণি-মাধ্যমিক?subject=জীববিজ্ঞান-নতুন-সংস্করণ&year=2025
+- 2023: https://sattacademy.com/board-exams/নবম-দশম-শ্রেণি-মাধ্যমিক?subject=জীববিজ্ঞান-নতুন-সংস্করণ&year=2023
+- 2019: https://sattacademy.com/board-exams/নবম-দশম-শ্রেণি-মাধ্যমিক?subject=জীববিজ্ঞান-নতুন-সংস্করণ&year=2019
+- 2017: https://teachingbd24.com/ssc-biology-board-question-2017/
+- 2019: https://teachingbd24.com/ssc-biology-board-question-2019-all-board/
+
+All new entries remain status B or D and `not_transcribed`. No frequency count or recurrence claim is permitted until original/credible paper capture, complete transcription, duplicate resolution and independent verification are done.
