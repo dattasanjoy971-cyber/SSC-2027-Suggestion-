@@ -157,3 +157,16 @@ This is a structural check only. It cannot establish that every grammatical clas
 - SSC 2027 Bangla subject/topic cross-check: https://www.shikkhaweb.com/ssc/2027/syllabus/bangla
 
 **Decision:** 49/49 chapters are drafted with 20 items each, but Bangla Second Paper is **not signed off**. The 980-item chapter-wise bank still requires full editorial and answer-quality review. The structural CI audit is not a substitute for that review.
+
+
+## Composition-length review note — 31 December 2026
+
+The chapter-wise draft now contains all 49 chapter sets, but the writing answers are not all at final examination depth:
+- Chapter 44 paragraph samples are written as single-topic paragraphs, generally around the textbook's recommended 10–15 sentences.
+- Chapter 45 contains 15 original prose-summary tasks and 5 original poetry-gist tasks with concise model answers.
+- Chapter 46 contains 20 idea-expansion answers in approximately 10–12 sentences each.
+- Chapter 47 contains 20 model letters/applications/invitations.
+- Chapter 48 contains 20 sample news reports with headline, reporter, place and date fields.
+- Chapter 49's 20 essay answers have been expanded from very short drafts to structured essays of roughly 180–260 words, with introduction, body sections and conclusion. **This is still shorter than the NCTB textbook's guidance that an SSC-level essay may be around 1,000 words.** Therefore chapter 49 needs further expansion before final sign-off.
+
+This is an explicit outstanding editorial item; 49/49 chapter counts must not be confused with 49/49 chapters being fully exam-ready.
