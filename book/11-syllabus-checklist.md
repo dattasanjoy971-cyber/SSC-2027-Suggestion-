@@ -181,6 +181,8 @@
 - General Mathematics topic index: https://www.shikkhaweb.com/ssc/2027/syllabus/math
 - Physics: https://www.shikkhaweb.com/ssc/2027/syllabus/physics
 - Chemistry: https://www.shikkhaweb.com/ssc/2027/syllabus/chemistry
+- Biology topic cross-check (14 chapter titles/order): https://nctbboi.talukdaracademy.com.bd/class-9/biology
+- NCTB official 2025 Class 9–10 textbook catalogue: https://nctb.portal.gov.bd/pages/static-pages/6922e0c0933eb65569e28767
 - Biology: https://www.shikkhaweb.com/ssc/2027/syllabus/biology
 
 **গুরুত্বপূর্ণ:** NCTB-এর notice নম্বরবণ্টন নির্ধারণ করে; অধ্যায়ভিত্তিক নম্বর বা প্রশ্ন আসার নিশ্চয়তা দেয় না। এই checklist coverage নিশ্চিত করার জন্য, prediction percentage নয়।
