@@ -119,3 +119,9 @@ Ledger-এ এখন মোট ৫০টি প্রশ্ন occurrence metada
 | বীজগাণিতিক অনুপাত ও সমানুপাত | ১ |
 
 **সতর্কতা:** এই count-গুলো দৃশ্যমান page subset-এর descriptive statistics। প্রশ্নের ধরন, বোর্ড, বছর, archive completeness এবং syllabus verification অসম্পূর্ণ হওয়ায় এগুলো থেকে A/B/C label, future common probability বা দশ বছরের chapter recurrence বের করা যাবে না।
+
+## ৯. বাংলা ১ম ও English 1st-এর প্রথম দৃশ্যমান নমুনা
+- বাংলা ১ম ঢাকা ২০২৫: ৮ MCQ + ২ CQ sub-question-এর metadata; দৃশ্যমান পাঠ/অধ্যায় ট্যাগে কাকতাড়ুয়া, ঝর্ণার গান, অভাগীর স্বর্গ, বহিপীর, একাত্তরের দিনগুলি, উপেক্ষিত শক্তির উদ্বোধন, প্রবাস বন্ধু ও আমার পরিচয়।
+- English 1st ঢাকা ২০২৫: May Day/Events and Festivals passage-এর ৭ MCQ metadata।
+
+এগুলো কেবল ২০২৫ সালের এক বোর্ডের দৃশ্যমান নমুনা। সাহিত্য পাঠের recurrence, English unit frequency বা A/B/C priority হিসাব করার মতো দশ বছরের denominator নেই। পূর্ণ সাজেশন প্রকাশের আগে বাকি MCQ/CQ, অন্যান্য বোর্ড এবং ২০১৬–২০২৫ সব eligible বছর সংগ্রহ করতে হবে।
