@@ -6,7 +6,7 @@ This file develops the separate textual-literature section of SSC 2027 English F
 
 The questions and answers below are original practice material written in our own words. They are not copied from board papers or reproduced textbook passages. The prescribed literature scope is based on the revised SSC 2027 English First Paper unit list: Unit 1 poem “O Me! O Life!”; Unit 11 poems “Books”, “Two Mothers Remembered”, “The Sands of Dee”, “Time, You Old Gipsy Man”, “Stopping by Woods on a Snowy Evening”; Unit 13 poem “Solitude”; and the prescribed stories “Mr. Moti”, “The Purple Jar”, “A Pound of Flesh”, “The Three Caskets”, “The Trial” and “The Story of an Hour”. Verify the final scope against the latest NCTB/board notice before print.
 
-**Progress:** the first fifteen model sets are now drafted (15 poem sets + 15 story sets = 240 questions with 240 model answers). The full target remains 20 sets per section. Five further sets are planned, followed by a second editorial pass for answer accuracy and syllabus alignment.
+**Progress:** all 20 model sets in each section are drafted (20 poem sets + 20 story sets = 320 questions with 320 model answers). A structural audit is being added; a second editorial pass for answer accuracy and syllabus alignment remains necessary, as does independent subject-specialist review.
 
 ---
 
@@ -634,4 +634,213 @@ The questions and answers below are original practice material written in our ow
    **Model answer:** Sonabhan's love for Ameen and Moti makes their absence or death deeply painful. The story shows how affection also makes people vulnerable to grief.
 8. What common message about human judgement appears in “The Purple Jar” and “The Three Caskets”?
    **Model answer:** Both stories warn that appearance can mislead. Rosamond and the suitors must learn that true value requires careful judgement beyond outward display.
+
+
+## Model Set 16
+
+### Question 8. Answer any five of the following questions from the poems in your textbook. (2×5=10)
+
+1. How does “O Me! O Life!” respond to the question of whether an ordinary person matters?
+   **Model answer:** It affirms that every person matters because each has a part in the continuing story of life. A person's contribution gives meaning to their existence.
+2. What does “Books” suggest about the relationship between reading and freedom?
+   **Model answer:** Reading frees the mind to explore ideas, places and experiences beyond immediate surroundings. It gives intellectual freedom even when physical movement is limited.
+3. What does the speaker learn from the changing condition of her mother?
+   **Model answer:** She learns that love includes patience and care when a loved one becomes dependent. The relationship changes in form but not in affection.
+4. How does the poet create suspense in “The Sands of Dee”?
+   **Model answer:** The rough weather, rising tide and thick mist create uncertainty about Mary's safety. The repeated descriptions delay the outcome and increase tension.
+5. What does Time's wandering character suggest about human life?
+   **Model answer:** It suggests that life is temporary and that time does not stop for anyone. People must value their experiences while they last.
+6. Why is the speaker's journey important in “Stopping by Woods on a Snowy Evening”?
+   **Model answer:** The journey represents continuing through life while carrying responsibilities. The speaker's decision to move on shows that commitments must be honoured.
+7. What kind of support does “Solitude” suggest people may fail to provide?
+   **Model answer:** It suggests that people may fail to offer companionship to someone in sorrow. The poem highlights the need to notice and support those who suffer quietly.
+8. Which poem presents the strongest contrast between desire and duty? Explain.
+   **Model answer:** “Stopping by Woods on a Snowy Evening” presents this contrast. The speaker desires to remain in the woods but chooses duty and promises instead.
+
+### Question 9. Answer any five of the following questions from the stories in your textbook. (2×5=10)
+
+1. Why is Sonabhan's affection for Moti important to the story's ending?
+   **Model answer:** Her grief at Moti's death shows that he has become an essential companion. The loss intensifies the loneliness that follows Ameen's absence.
+2. How does Rosamond's choice affect her ability to enjoy the rest of the month?
+   **Model answer:** She has to keep wearing shoes that cause discomfort. The jar gives her no practical benefit, while the neglected need continues to trouble her.
+3. What does Antonio's willingness to sign the bond reveal about his friendship with Bassanio?
+   **Model answer:** It reveals that he trusts Bassanio and wants to help him. His generosity exposes him to a risk he would not otherwise have faced.
+4. What does the casket challenge teach about judging character?
+   **Model answer:** It teaches that character cannot be judged by wealth or appearance. A person must look beyond outward attraction and choose with wisdom.
+5. Why is Shylock's demand considered extreme?
+   **Model answer:** He demands a pound of Antonio's flesh as the penalty for non-payment. The demand is cruel because it turns a debt into a threat to life.
+6. What does Mrs. Mallard's imagined future reveal about her expectations?
+   **Model answer:** She imagines living for herself and making independent choices. This reveals that she has long felt restricted in her marriage.
+7. How does “Mr. Moti” show the emotional effect of war on families?
+   **Model answer:** Ameen's wish to join the Liberation War makes Sonabhan fear for her only son. The story shows how national events create private anxiety and possible loss.
+8. What lesson about compassion can readers take from “The Trial”?
+   **Model answer:** Readers can learn that strict claims should be balanced with humanity and mercy. Justice should not become an excuse for cruelty.
+
+---
+
+## Model Set 17
+
+### Question 8. Answer any five of the following questions from the poems in your textbook. (2×5=10)
+
+1. Why does the speaker in “O Me! O Life!” mention the repeated failures of people?
+   **Model answer:** The failures help explain why people may question the value of life. The poem then offers hope by reminding readers that everyone can contribute.
+2. How does “Books” show that knowledge can cross boundaries?
+   **Model answer:** Books bring readers into contact with different cultures, periods and viewpoints. They allow knowledge to cross geographical and social boundaries.
+3. How does the poem “Two Mothers Remembered” portray reciprocal love?
+   **Model answer:** The mother first gives care and guidance to her daughter. Later, the daughter returns that love by caring for her mother when she becomes vulnerable.
+4. What is the significance of the boatmen's memory in “The Sands of Dee”?
+   **Model answer:** Their memory keeps Mary's story alive after her death. It turns a personal tragedy into a haunting part of the community's experience.
+5. What does the speaker's invitation to Time reveal about the speaker's mood?
+   **Model answer:** It reveals a warm and hopeful wish to enjoy companionship and delay separation. The speaker wants the present moment to last longer.
+6. How does the horse's reaction contrast with the speaker's feelings in “Stopping by Woods on a Snowy Evening”?
+   **Model answer:** The horse reacts as if the stop is unusual and perhaps unnecessary, while the speaker is absorbed by the beauty of the woods. This contrast highlights the speaker's reflective mood.
+7. Why is sorrow described as solitary in “Solitude”?
+   **Model answer:** The poem suggests that people may not share another person's pain as openly as they share happiness. Sorrow can therefore become a private burden.
+8. Which poem most strongly encourages intellectual curiosity? Explain.
+   **Model answer:** “Books” encourages intellectual curiosity by showing how reading introduces people to new ideas and experiences. It presents learning as an open-ended journey.
+
+### Question 9. Answer any five of the following questions from the stories in your textbook. (2×5=10)
+
+1. How does Ameen's departure affect the emotional balance of Sonabhan's household?
+   **Model answer:** His departure removes the person who is central to her life and leaves her anxious. Moti becomes a source of companionship during his absence.
+2. What does Rosamond's failure to inspect the jar teach?
+   **Model answer:** It teaches that people should examine things carefully before making decisions. Excitement and appearance should not replace practical judgement.
+3. What is the importance of the loan in “A Pound of Flesh”?
+   **Model answer:** The loan allows Bassanio to pursue his hopes, but the bond places Antonio in danger. It is the event that drives the central conflict.
+4. Why is the lead casket a better test than choosing the richest-looking one?
+   **Model answer:** It tests whether a suitor can resist outward splendour and judge inner value. The challenge rewards wisdom rather than display.
+5. How does Portia use the law to protect Antonio?
+   **Model answer:** She focuses on the exact wording of the agreement and shows that Shylock cannot take flesh while shedding blood. Her legal reasoning prevents the penalty.
+6. What is the central irony in the doctors' explanation at the end of “The Story of an Hour”?
+   **Model answer:** They believe Mrs. Mallard dies from joy, but the reader knows she had just imagined a life of freedom. The explanation misunderstands her inner experience.
+7. How does “The Purple Jar” show the consequences of impatience?
+   **Model answer:** Rosamond is too eager to buy the jar and does not examine it carefully. Her impatience leads to disappointment and continued discomfort.
+8. What common theme connects “Mr. Moti” and “The Story of an Hour”?
+   **Model answer:** Both stories explore private emotions that shape a person's life. They show how love, separation and personal circumstances can produce complex feelings.
+
+---
+
+## Model Set 18
+
+### Question 8. Answer any five of the following questions from the poems in your textbook. (2×5=10)
+
+1. What does the final message of “O Me! O Life!” say about human responsibility?
+   **Model answer:** It says that every person has a contribution to make to the world. Recognising this responsibility gives life purpose.
+2. Why does “Books” connect reading with meeting new people?
+   **Model answer:** Reading introduces readers to characters, writers and viewpoints from different backgrounds. It creates a form of contact with people beyond one's immediate community.
+3. What does the poem “Two Mothers Remembered” say about the cycle of care?
+   **Model answer:** It shows that care can pass from one generation to another. The child who receives protection may later become the protector.
+4. Why is the sea described through repeated images of movement?
+   **Model answer:** The repeated images make the tide seem persistent and unstoppable. They reinforce the danger Mary faces and the poem's tragic mood.
+5. How does the poem portray the conflict between human wishes and time?
+   **Model answer:** The speaker wishes Time would stay, but Time is a traveller that keeps moving. The poem shows that human wishes cannot control time's passage.
+6. What does the speaker's decision to continue walking suggest about priorities?
+   **Model answer:** It suggests that responsibilities and promises must take priority over temporary comfort. The speaker chooses to fulfil obligations rather than remain in the woods.
+7. How can “Solitude” change the way readers treat a grieving person?
+   **Model answer:** It reminds readers that sorrow may be hidden and lonely. They should offer support and not assume that a grieving person can manage without companionship.
+8. Compare the role of nature in “The Sands of Dee” and “Stopping by Woods on a Snowy Evening”.
+   **Model answer:** In “The Sands of Dee”, nature is dangerous and contributes to Mary's death. In “Stopping by Woods”, nature is beautiful and peaceful but tempts the speaker away from responsibilities.
+
+### Question 9. Answer any five of the following questions from the stories in your textbook. (2×5=10)
+
+1. What does Sonabhan's treatment of Moti tell us about her character?
+   **Model answer:** It shows that she is affectionate and capable of forming deep bonds. She values companionship and treats Moti as part of her family.
+2. Why is the jar a poor choice for Rosamond?
+   **Model answer:** It is not as useful or beautiful as she expects, while her shoes are genuinely worn out. Choosing it means sacrificing a necessary purchase.
+3. How does Antonio's friendship become a source of danger?
+   **Model answer:** His desire to help Bassanio leads him to accept a risky bond with Shylock. When repayment fails, that act of friendship puts him in danger.
+4. What is the moral behind the casket test?
+   **Model answer:** The test teaches that true worth is not measured by wealth or outward beauty. Good judgement and inner character are more important.
+5. Why does Portia ask Shylock to follow the bond exactly?
+   **Model answer:** She uses the exact terms to show that his demand cannot lawfully be carried out as he intends. This protects Antonio from the threatened injury.
+6. What does Mrs. Mallard's response reveal about social expectations?
+   **Model answer:** It suggests that her outward role as a wife did not fully reflect her private desire for independence. The story questions assumptions about what a woman should feel.
+7. How does the story “Mr. Moti” show the importance of companionship?
+   **Model answer:** Sonabhan's bond with Moti gives her comfort while Ameen is away. His death makes her loneliness more severe.
+8. What is the role of unexpected consequences in “The Purple Jar” and “The Story of an Hour”?
+   **Model answer:** Rosamond's purchase leads to disappointment, while Mrs. Mallard's imagined freedom ends with a sudden reversal. Both stories show how quickly expectations can be overturned.
+
+---
+
+## Model Set 19
+
+### Question 8. Answer any five of the following questions from the poems in your textbook. (2×5=10)
+
+1. How does “O Me! O Life!” encourage participation in society?
+   **Model answer:** It reminds readers that each person has a role in the larger human experience. Participation and contribution give individual life significance.
+2. What does “Books” suggest about the relationship between imagination and knowledge?
+   **Model answer:** Books combine information with imagination, allowing readers to understand ideas and experiences beyond their own. They make learning more vivid and meaningful.
+3. Why does the daughter continue to love her mother despite the change in her behaviour?
+   **Model answer:** She remembers the lifelong care her mother gave her and understands that illness has changed her mother. Her affection is based on their enduring bond, not only on her mother's present behaviour.
+4. How does the poet use the sound of the sea to create sadness in “The Sands of Dee”?
+   **Model answer:** Repeated descriptions of the tide and foam create a slow, mournful rhythm. The sound imagery makes Mary's fate feel haunting and permanent.
+5. What does Time's refusal to remain symbolise?
+   **Model answer:** It symbolises the fact that time cannot be controlled or stopped by human beings. People must accept change and value the moments they have.
+6. What does the speaker's horse contribute to the poem's meaning?
+   **Model answer:** The horse's reaction reminds the speaker of the practical world beyond the woods. It helps create the contrast between a moment of rest and the duties waiting ahead.
+7. What message about friendship is suggested by “Solitude”?
+   **Model answer:** The poem suggests that companionship is often strongest in happy moments but may be absent in sorrow. It encourages deeper and more dependable care between people.
+8. Which two poems explore the limits of human control? Explain.
+   **Model answer:** “Time, You Old Gipsy Man” shows that people cannot stop time, while “The Sands of Dee” shows the power of natural forces. Both remind readers that human control has limits.
+
+### Question 9. Answer any five of the following questions from the stories in your textbook. (2×5=10)
+
+1. Why is Sonabhan's attachment to her son central to “Mr. Moti”?
+   **Model answer:** Ameen is her only son and the centre of her emotional life. Her fear for him explains much of her anxiety and loneliness.
+2. How does Rosamond's decision show the influence of appearance?
+   **Model answer:** She chooses the jar because its colour attracts her, without checking its real condition. The story shows how appearance can mislead judgement.
+3. Why does Bassanio depend on Antonio?
+   **Model answer:** Bassanio needs financial help to pursue his marriage hopes. Antonio's support makes the journey possible but creates a risk for Antonio.
+4. What does the choice of the lead casket suggest about the right way to make decisions?
+   **Model answer:** It suggests that decisions should be based on wisdom and inner value rather than outward attraction. A careful person looks beyond surface appearances.
+5. How does the trial resolve the conflict between Antonio and Shylock?
+   **Model answer:** Portia's interpretation of the bond prevents Shylock from taking the penalty in the way he demands. The court turns the case away from the threatened harm.
+6. Why does Mrs. Mallard's freedom seem both hopeful and tragic?
+   **Model answer:** It seems hopeful because she imagines a life of independence. It becomes tragic because that future disappears suddenly when her husband returns.
+7. What does “The Purple Jar” teach about responsibility for one's choices?
+   **Model answer:** It teaches that a person must consider the consequences before choosing. Rosamond's own decision leaves her to face the discomfort of her old shoes.
+8. Which story most clearly shows that friendship can involve sacrifice? Explain.
+   **Model answer:** “A Pound of Flesh” shows this through Antonio's willingness to help Bassanio. His friendship leads him to accept a serious personal risk.
+
+---
+
+## Model Set 20
+
+### Question 8. Answer any five of the following questions from the poems in your textbook. (2×5=10)
+
+1. What is the central answer to the speaker's doubts in “O Me! O Life!”?
+   **Model answer:** The answer is that each person has a meaningful role in the world. Human life gains value through the contribution each individual makes.
+2. How does “Books” encourage lifelong learning?
+   **Model answer:** It presents books as sources of new ideas, people and experiences. Readers can continue learning and broadening their understanding throughout life.
+3. What is the most important lesson of “Two Mothers Remembered”?
+   **Model answer:** The poem teaches that love and care should continue when family roles change. Children should support their ageing parents just as their parents once supported them.
+4. Why does “The Sands of Dee” end with the memory of Mary's call?
+   **Model answer:** The ending keeps Mary's presence alive in the memory of the boatmen. It gives the poem a haunting conclusion and shows how deeply the tragedy is remembered.
+5. What does the speaker's invitation to Time reveal about the fear of change?
+   **Model answer:** It reveals a wish to delay change and keep pleasant experiences from ending. The speaker knows that time moves forward but hopes to hold on to the present.
+6. What is the central conflict in “Stopping by Woods on a Snowy Evening”?
+   **Model answer:** The speaker is drawn to the beauty and quiet of the woods but must continue because of promises and responsibilities. The conflict is between personal desire and duty.
+7. What does “Solitude” teach about supporting people in difficult times?
+   **Model answer:** It teaches that people may be left alone when they suffer, even if others share their happiness. We should make an effort to support people in sorrow.
+8. Which poem from the prescribed list has influenced you most, and what lesson do you take from it?
+   **Model answer:** “O Me! O Life!” has influenced me because it teaches that every person can contribute something meaningful. It encourages me to keep trying even when circumstances are difficult.
+
+### Question 9. Answer any five of the following questions from the stories in your textbook. (2×5=10)
+
+1. What does Sonabhan's grief reveal about the bond between humans and animals?
+   **Model answer:** It shows that animals can become beloved companions and members of a person's emotional family. Sonabhan's grief proves that her bond with Moti is genuine.
+2. What is the main lesson Rosamond learns from the purple jar?
+   **Model answer:** She learns to examine things carefully and distinguish practical needs from attractive desires. Her choice teaches her the cost of poor judgement.
+3. Why does Antonio accept the risk of the bond?
+   **Model answer:** He wants to help Bassanio, whom he values as a friend. His loyalty makes him willing to take a risk for another person's happiness.
+4. What does the three-casket test teach about true worth?
+   **Model answer:** It teaches that true worth lies beneath outward appearance and wealth. Wisdom and humility are more important than choosing what looks most impressive.
+5. How does Portia's decision-making save Antonio?
+   **Model answer:** She examines the bond closely and uses its exact terms to prevent the penalty from being carried out. Her intelligence and legal reasoning save Antonio from harm.
+6. What does “The Story of an Hour” reveal about the complexity of human emotion?
+   **Model answer:** It shows that grief can exist alongside relief and hope. Mrs. Mallard's private feelings are more complicated than the simple reaction expected by others.
+7. How does “Mr. Moti” connect the private world of a family with the history of Bangladesh?
+   **Model answer:** Ameen's decision to join the Liberation War brings national history into Sonabhan's household. Her fear shows the emotional cost of the struggle for independence.
+8. What common message about wise judgement connects “The Purple Jar”, “The Three Caskets” and “The Trial”?
+   **Model answer:** All three stories show that careful judgement is more reliable than appearance, pride or rigid desire. Thoughtful examination can prevent harm and reveal true value.
 
