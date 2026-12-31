@@ -76,7 +76,7 @@ The questions and answers below are original practice material written in our ow
 ### Question 9. Answer any five of the following questions from the stories in your textbook. (2×5=10)
 
 1. What does Moti mean to Sonabhan?
-   **Model answer:** Moti is not merely an animal to Sonabhan; he is a beloved companion and a source of comfort. Her attachment to him reveals her need for affection and companionship.
+   **Model answer:** Moti is not merely a rooster to Sonabhan; he is a beloved companion and a source of comfort. Her attachment to him reveals her need for affection and companionship.
 2. Why does Rosamond have to choose between the jar and the shoes?
    **Model answer:** Her mother has enough money to buy only one of them. Rosamond must decide between an attractive but unnecessary object and the practical need for sound shoes.
 3. What is the main conflict between Antonio and Shylock in “A Pound of Flesh”?
@@ -451,7 +451,7 @@ The questions and answers below are original practice material written in our ow
 ### Question 9. Answer any five of the following questions from the stories in your textbook. (2×5=10)
 
 1. How does the story show that Sonabhan's love is not limited to human beings?
-   **Model answer:** She treats Moti as a beloved member of her household and grieves deeply when he dies. Her affection extends to an animal companion.
+   **Model answer:** She treats Moti as a beloved member of her household and grieves deeply when he dies. Her affection extends to an pet rooster.
 2. Why is Rosamond's decision an example of poor judgement?
    **Model answer:** She chooses an attractive jar despite needing shoes and despite her mother's warning. She judges by appearance instead of examining usefulness.
 3. What makes Antonio's agreement with Shylock dangerous?
