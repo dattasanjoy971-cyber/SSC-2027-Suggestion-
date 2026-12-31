@@ -6,7 +6,7 @@ from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, Table, TableStyle
 from xml.sax.saxutils import escape
 import re
 
@@ -43,12 +43,51 @@ def inline(s):
 
 def parse_md(path):
     story, para = [], []
+    lines = path.read_text(encoding="utf-8").splitlines()
+    available_width = A4[0] - 36*mm
+
     def flush():
         if para:
             story.append(Paragraph(inline(" ".join(para)), styles["Bodyx"]))
             para.clear()
-    for raw in path.read_text(encoding="utf-8").splitlines():
-        line = raw.strip()
+
+    i = 0
+    while i < len(lines):
+        line = lines[i].strip()
+        if line.startswith("|") and line.endswith("|"):
+            flush()
+            rows = []
+            while i < len(lines):
+                current = lines[i].strip()
+                if not (current.startswith("|") and current.endswith("|")):
+                    break
+                cells = [x.strip() for x in current.strip("|").split("|")]
+                if all(re.fullmatch(r":?-{2,}:?", x.replace(" ", "")) for x in cells):
+                    i += 1
+                    continue
+                rows.append(cells)
+                i += 1
+            if rows:
+                ncols = max(len(row) for row in rows)
+                data = []
+                for ridx, row in enumerate(rows):
+                    padded = row + [""] * (ncols-len(row))
+                    style = styles["Smallx"] if ridx == 0 else styles["Bodyx"]
+                    data.append([Paragraph(inline(cell), style) for cell in padded])
+                widths = [available_width/ncols] * ncols
+                table = Table(data, colWidths=widths, repeatRows=1, hAlign="LEFT", splitByRow=1)
+                table.setStyle(TableStyle([
+                    ("BACKGROUND", (0,0), (-1,0), colors.HexColor("#E9EEF3")),
+                    ("GRID", (0,0), (-1,-1), 0.35, colors.HexColor("#B8C0C8")),
+                    ("VALIGN", (0,0), (-1,-1), "TOP"),
+                    ("LEFTPADDING", (0,0), (-1,-1), 4),
+                    ("RIGHTPADDING", (0,0), (-1,-1), 4),
+                    ("TOPPADDING", (0,0), (-1,-1), 4),
+                    ("BOTTOMPADDING", (0,0), (-1,-1), 4),
+                ]))
+                story.append(table)
+                story.append(Spacer(1, 3*mm))
+            continue
         if not line:
             flush()
         elif line == "---":
@@ -59,7 +98,7 @@ def parse_md(path):
             flush(); story.append(Paragraph(inline(line[3:]), styles["H2x"]))
         elif line.startswith("### "):
             flush(); story.append(Paragraph(inline(line[4:]), styles["H3x"]))
-        elif line.startswith("- ") or re.match(r"^\d+\. ", line):
+        elif line.startswith("- ") or re.match(r"^\\d+\\. ", line):
             flush()
             item = line[2:] if line.startswith("- ") else line.split(". ", 1)[1]
             story.append(Paragraph("• " + inline(item), styles["Bodyx"]))
@@ -67,6 +106,7 @@ def parse_md(path):
             flush(); story.append(Paragraph(inline(line[2:]), styles["Smallx"]))
         else:
             para.append(line)
+        i += 1
     flush()
     return story
 
