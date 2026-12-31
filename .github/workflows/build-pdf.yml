@@ -28,6 +28,8 @@ jobs:
         run: python scripts/audit_bangla2_bank.py
       - name: Audit NCTB 49-chapter Bangla Second Paper progress
         run: python scripts/audit_bangla2_49_chapters.py
+      - name: Audit English First Paper passage models
+        run: python scripts/audit_english1_passage_models.py
       - name: Install Bengali fonts
         run: |
           sudo apt-get update
