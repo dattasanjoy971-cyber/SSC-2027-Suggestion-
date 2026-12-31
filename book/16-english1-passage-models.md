@@ -488,14 +488,14 @@ A pastime is an activity people enjoy in their free time. It may be indoor or ou
 
 #### Question 1. Choose the correct answer. (1×7=7)
 1. A pastime is enjoyed during— (a) free time (b) examination (c) illness (d) sleep.
-2. Which is an outdoor pastime? (a) stamp collecting (b) drawing (c) walking (d) listening to music.
-3. Reading may improve— (a) height (b) weather (c) traffic. (d) language ability
-4. Outdoor games help maintain— (a) laziness (b) physical fitness (c) noise (d) pollution.
+2. Which is an outdoor pastime? (a) stamp collecting (b) walking (c) drawing (d) listening to music.
+3. Reading may improve— (a) height (b) weather (c) language ability (d) traffic.
+4. Outdoor games help maintain— (a) laziness (b) noise (c) pollution. (d) physical fitness
 5. People choose hobbies according to their— (a) interests (b) shoe size (c) neighbours' age (d) house colour.
-6. “Neglect” means— (a) improve (b) arrange (c) fail to care for (d) protect.
-7. A responsible pastime should not interfere with— (a) imagination (b) recreation (c) relaxation. (d) duties
+6. “Neglect” means— (a) improve (b) fail to care for (c) arrange (d) protect.
+7. A responsible pastime should not interfere with— (a) imagination (b) recreation (c) duties (d) relaxation.
 
-**Answer key:** 1(a), 2(c), 3(d), 4(b), 5(a), 6(c), 7(d).
+**Answer key:** 1(a), 2(b), 3(c), 4(d), 5(a), 6(b), 7(c).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What is a pastime?
@@ -551,16 +551,16 @@ Community radio can help people in coastal areas prepare for cyclones. Local pre
 **Answers:** (a)-(i)-(q), (b)-(ii)-(p), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the sentences. (1×8=8)
-(a) A cyclone warning reached the radio station.  
-(b) The presenter checked the official message.  
-(c) The warning was broadcast in the local language.  
-(d) Residents learned where the shelters were.  
-(e) Volunteers helped people needing assistance.  
-(f) Families prepared essential belongings.  
-(g) People followed evacuation advice when required.  
-(h) The community understood the value of timely warnings.
+(a) Residents learned where the shelters were.  
+(b) A cyclone warning reached the radio station.  
+(c) Families prepared essential belongings.  
+(d) The warning was broadcast in the local language.  
+(e) The community understood the value of timely warnings.  
+(f) The presenter checked the official message.  
+(g) Volunteers helped people needing assistance.  
+(h) People followed evacuation advice when required.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** b,f,d,a,g,h,c,e.
 
 ---
 
@@ -573,15 +573,15 @@ Community radio can help people in coastal areas prepare for cyclones. Local pre
 Reading is a useful pastime because it develops both knowledge and imagination. A regular reader becomes familiar with new words, sentence patterns and different ways of expressing ideas. This habit can improve spelling, comprehension and writing. Books also introduce readers to people, places and events beyond their personal experience. Newspapers and reliable magazines help them understand current affairs. A learner who finds reading difficult can begin with short stories or articles on familiar subjects. Gradually, the learner may move to longer and more challenging texts. A library and a fixed daily reading period can make the habit easier to maintain. Reading is most rewarding when people reflect on ideas instead of memorising words mechanically.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. Reading develops knowledge and— (a) imagination (b) noise (c) waste (d) anger.
+1. Reading develops knowledge and— (a) noise (b) waste (c) anger. (d) imagination
 2. A regular reader learns new— (a) accidents (b) diseases (c) words (d) excuses.
-3. Reading can improve— (a) rainfall (b) traffic (c) eyesight instantly. (d) comprehension
-4. Which source helps readers follow current affairs? (a) empty pages (b) reliable newspapers (c) toy catalogues only (d) random rumours.
-5. A beginner should start with— (a) short familiar texts (b) the longest book (c) no reading (d) blind memorisation.
+3. Reading can improve— (a) rainfall (b) comprehension (c) traffic (d) eyesight instantly.
+4. Which source helps readers follow current affairs? (a) reliable newspapers (b) empty pages (c) toy catalogues only (d) random rumours.
+5. A beginner should start with— (a) the longest book (b) no reading (c) blind memorisation. (d) short familiar texts
 6. “Gradually” means— (a) suddenly (b) never (c) step by step (d) carelessly.
-7. Reading is rewarding when readers— (a) memorise mechanically (b) ignore meaning (c) avoid texts. (d) reflect on ideas
+7. Reading is rewarding when readers— (a) memorise mechanically (b) reflect on ideas (c) ignore meaning (d) avoid texts.
 
-**Answer key:** 1(a), 2(c), 3(d), 4(b), 5(a), 6(c), 7(d).
+**Answer key:** 1(d), 2(c), 3(b), 4(a), 5(d), 6(c), 7(b).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. Why is reading considered a useful pastime?
@@ -637,16 +637,16 @@ A school in a crowded town converted an unused rooftop into a garden. Before sta
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the sentences. (1×8=8)
-(a) Students noticed an unused rooftop.  
-(b) Teachers checked whether it was safe.  
-(c) The school selected suitable plants.  
-(d) Students placed them in labelled pots.  
-(e) Groups began watering the plants.  
-(f) They recorded changes in growth.  
-(g) The rooftop became an outdoor classroom.  
-(h) The school arranged regular inspection.
+(a) The school selected suitable plants.  
+(b) Students noticed an unused rooftop.  
+(c) They recorded changes in growth.  
+(d) Teachers checked whether it was safe.  
+(e) The school arranged regular inspection.  
+(f) Students placed them in labelled pots.  
+(g) Groups began watering the plants.  
+(h) The rooftop became an outdoor classroom.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** b,d,a,f,c,h,e,g.
 
 ---
 
@@ -659,15 +659,15 @@ A school in a crowded town converted an unused rooftop into a garden. Before sta
 Nepal is a landlocked country in South Asia. The Himalayan mountain range extends along its northern region, and Mount Everest stands on the border between Nepal and China. The country has a varied landscape of high mountains, valleys, rivers, forests and plains. Its natural beauty attracts visitors who enjoy trekking, mountaineering and cultural tourism. Tourism provides work for guides, hotel staff and transport operators. Nepal is also known for its temples, festivals and traditional arts. Visitors should respect local customs and avoid damaging the fragile mountain environment. Responsible tourism can support local livelihoods while protecting the natural and cultural heritage that makes Nepal special.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. Nepal is in— (a) South Asia (b) Europe (c) Africa (d) South America.
-2. Nepal is a— (a) large island (b) desert state (c) landlocked country (d) coastal peninsula.
-3. Mount Everest is on the Nepal-China— (a) coastline (b) railway (c) plain. (d) border
-4. Which activity attracts visitors? (a) deep-sea diving (b) trekking (c) desert sailing (d) whale hunting.
-5. Tourism provides work for— (a) guides (b) astronauts only (c) sailors only (d) miners only.
-6. “Fragile” means— (a) permanent (b) unlimited (c) easily damaged (d) noisy.
-7. Responsible tourists should— (a) damage forests (b) litter trails (c) ignore heritage. (d) respect local customs
+1. Nepal is in— (a) Europe (b) South Asia (c) Africa (d) South America.
+2. Nepal is a— (a) large island (b) desert state (c) coastal peninsula. (d) landlocked country
+3. Mount Everest is on the Nepal-China— (a) border (b) coastline (c) railway (d) plain.
+4. Which activity attracts visitors? (a) deep-sea diving (b) desert sailing (c) trekking (d) whale hunting.
+5. Tourism provides work for— (a) astronauts only (b) guides (c) sailors only (d) miners only.
+6. “Fragile” means— (a) permanent (b) unlimited (c) noisy. (d) easily damaged
+7. Responsible tourists should— (a) respect local customs (b) damage forests (c) litter trails (d) ignore heritage.
 
-**Answer key:** 1(a), 2(c), 3(d), 4(b), 5(a), 6(c), 7(d).
+**Answer key:** 1(b), 2(d), 3(a), 4(c), 5(b), 6(d), 7(a).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What makes Nepal geographically distinctive?
@@ -723,16 +723,16 @@ A student noticed that rainwater flowing through a roadside drain often looked m
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the sentences. (1×8=8)
-(a) A student observed muddy water in a drain.  
-(b) She discussed the problem with her science teacher.  
-(c) They planned a filtration demonstration.  
-(d) She collected gravel, sand and cloth.  
-(e) She arranged the materials in layers.  
+(a) She discussed the problem with her science teacher.  
+(b) She arranged the materials in layers.  
+(c) A student observed muddy water in a drain.  
+(d) The class learned that drinking water needs proper treatment.  
+(e) They planned a filtration demonstration.  
 (f) The water looked clearer after filtration.  
-(g) The teacher explained the limits of the experiment.  
-(h) The class learned that drinking water needs proper treatment.
+(g) She collected gravel, sand and cloth.  
+(h) The teacher explained the limits of the experiment.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** c,a,e,g,b,f,h,d.
 
 ---
 
@@ -745,15 +745,15 @@ A student noticed that rainwater flowing through a roadside drain often looked m
 A dream may be a personal ambition or a hope for a better world. It gives people a goal and encourages them to make plans. A student may dream of becoming a doctor, teacher, scientist or artist. Another person may dream of a society where people enjoy equal rights and live without discrimination. Dreams become meaningful when they are connected with effort. Knowledge, discipline and patience help people move towards their goals. Difficulties and failure may slow progress, but they can also teach valuable lessons. A dream should not remain an empty wish; it should inspire responsible action. When individuals work for their own progress while respecting others, their dreams can contribute to society.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. A dream may be a personal— (a) ambition (b) accident (c) punishment (d) rumour.
-2. A dream gives people— (a) an excuse (b) a disease (c) a goal (d) a delay.
+1. A dream may be a personal— (a) accident (b) punishment (c) ambition (d) rumour.
+2. A dream gives people— (a) a goal (b) an excuse (c) a disease (d) a delay.
 3. Which quality supports progress? (a) idleness (b) dishonesty (c) carelessness. (d) discipline
 4. A better society should be free from— (a) equal rights (b) discrimination (c) respect (d) cooperation.
-5. Failure may teach— (a) valuable lessons (b) only fear (c) nothing at all (d) selfishness.
-6. “Ambition” means— (a) a random event (b) a physical illness (c) a strong desire to achieve something (d) a short rest.
+5. Failure may teach— (a) only fear (b) nothing at all (c) valuable lessons (d) selfishness.
+6. “Ambition” means— (a) a strong desire to achieve something (b) a random event (c) a physical illness (d) a short rest.
 7. A dream should inspire— (a) empty wishes (b) discrimination (c) neglect. (d) responsible action
 
-**Answer key:** 1(a), 2(c), 3(d), 4(b), 5(a), 6(c), 7(d).
+**Answer key:** 1(c), 2(a), 3(d), 4(b), 5(c), 6(a), 7(d).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What are the two kinds of dreams mentioned in the passage?
@@ -809,16 +809,16 @@ Farmers in a village began saving seeds from healthy local crops. They dried the
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the sentences. (1×8=8)
-(a) Farmers selected healthy seeds from their crops.  
-(b) They dried and labelled the seeds.  
-(c) The seeds were placed in containers.  
-(d) A committee organised the community bank.  
-(e) Farmers borrowed seeds before planting.  
-(f) They grew and harvested their crops.  
-(g) They returned an agreed quantity of seeds.  
-(h) The committee stored the new collection for the next season.
+(a) The seeds were placed in containers.  
+(b) Farmers selected healthy seeds from their crops.  
+(c) Farmers borrowed seeds before planting.  
+(d) They returned an agreed quantity of seeds.  
+(e) They dried and labelled the seeds.  
+(f) A committee organised the community bank.  
+(g) The committee stored the new collection for the next season.  
+(h) They grew and harvested their crops.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** b,e,a,f,c,h,d,g.
 
 ---
 ## Model Pair 09
