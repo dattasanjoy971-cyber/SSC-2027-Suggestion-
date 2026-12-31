@@ -133,5 +133,5 @@ if errors:
     print("\n".join(f"- {e}" for e in errors))
     sys.exit(1)
 print(f"English First Paper passage-model audit PASSED: {len(seen)} Seen + {len(unseen)} Unseen models.")
-print("Verified item counts, answer-key structure, 100+ word unique Unseen passages, matching permutations and rearranging permutations.")
+print("Verified item counts, answer-key structure, 100+ word unique Seen and Unseen passages, matching permutations and rearranging permutations.")
 print("This automated audit does not certify source fidelity, factual accuracy or subject-specialist approval.")
