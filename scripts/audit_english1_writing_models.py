@@ -9,13 +9,13 @@ text = file.read_text(encoding="utf-8")
 errors = []
 stories = re.findall(r"^### Model \d{2} — ", text.split("## Part A — Completing Story", 1)[-1].split("## Part B — Dialogue Writing", 1)[0], re.M)
 dialogues = re.findall(r"^### Model \d{2} — ", text[text.find("## Part B — Dialogue Writing"):], re.M)
-if len(stories) != 5:
+if len(stories) != 10:
     errors.append(f"Expected 5 completing-story models, found {len(stories)}")
-if len(dialogues) != 5:
+if len(dialogues) != 10:
     errors.append(f"Expected 5 dialogue models, found {len(dialogues)}")
 part_a = text.split("## Part A — Completing Story", 1)[-1].split("## Part B — Dialogue Writing", 1)[0]
 part_b = text.split("## Part B — Dialogue Writing", 1)[-1]
-for n in range(1, 6):
+for n in range(1, 11):
     title = re.search(rf"^### Model {n:02d} — (.+)$", part_a, re.M)
     if not title:
         errors.append(f"Missing completing-story Model {n:02d}")
@@ -40,11 +40,11 @@ for n in range(1, 6):
     turns = re.findall(r"^\*\*[A-Z][A-Za-z ]+:\*\*", block, re.M)
     if len(turns) < 10:
         errors.append(f"Dialogue Model {n:02d}: expected at least 10 speaking turns, found {len(turns)}")
-if "first five models in each section" not in text:
+if "first ten models in each section" not in text:
     errors.append("Staged 5-of-20 progress disclosure missing")
 if errors:
     print("English First Paper writing-model audit FAILED:")
     print("\n".join(f"- {e}" for e in errors))
     sys.exit(1)
-print("English First Paper writing-model audit PASSED: 5 completing stories + 5 dialogues.")
+print("English First Paper writing-model audit PASSED: 10 completing stories + 10 dialogues.")
 print("This structural audit does not certify language quality or subject-specialist approval.")
