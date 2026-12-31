@@ -80,7 +80,8 @@ def is_internal_heading(text):
         "archive", "database", "data ledger", "github", "source log",
         "public suggestion", "প্রশ্ন-উৎস", "প্রশ্নব্যাংক", "প্রশ্ন-আর্কাইভ",
         "বিগত প্রশ্ন থেকে", "দশ বছরের প্রশ্ন", "১০ বছরের প্রশ্ন",
-        "source register", "coverage audit", "aggregate",
+        "source register", "coverage audit", "aggregate", "ঢাকা বোর্ড cq",
+        "সীমাবদ্ধতা ও গবেষণা", "পূর্ণতা যাচাই", "প্রাথমিক অগ্রাধিকার",
     )
     value = text.casefold()
     return any(term.casefold() in value for term in terms)
