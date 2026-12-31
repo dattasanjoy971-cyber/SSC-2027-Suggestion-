@@ -53,8 +53,8 @@ A chapter-index cross-check found that the NCTB Class 9–10 Bangla Grammar and 
 
 A separate student-facing file has therefore been started:
 - File: `book/15-bangla2-chapter-wise.md`
-- Chapters 1–8 now each contain 20 numbered MCQs with answers (160 questions and 160 answers total).
-- The remaining 41 textbook chapters are listed in the file's coverage table and are not yet complete.
+- Chapters 1–12 now each contain 20 numbered MCQs with answers (240 questions and 240 answers total).
+- The remaining 37 textbook chapters are listed in the file's coverage table and are not yet complete.
 - `scripts/audit_bangla2_49_chapters.py` checks every chapter already started for 20 sequential questions and 20 answer markers, and reports remaining chapters.
 - Both HTML and PDF build scripts now include the new chapter-wise file.
 
@@ -70,8 +70,12 @@ Textbook detail pages consulted for the first four chapters:
 - Chapter 6, Vowel Sounds: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch06
 - Chapter 7, Consonant Sounds: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch07
 - Chapter 8, Pronunciation of Letters: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch08
+- Chapter 9, Formation of Words and Parts of Speech: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch09
+- Chapter 10, Word Formation with Prefixes: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch10
+- Chapter 11, Word Formation with Suffixes: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch11
+- Chapter 12, Word Formation through Compounds: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch12
 
-**Updated completion status:** 8/49 textbook chapters have 20 questions and 20 answers. Do not call Bangla Second Paper chapter-wise complete until all 49 chapters are populated and reviewed.
+**Updated completion status:** 12/49 textbook chapters have 20 questions and 20 answers. Do not call Bangla Second Paper chapter-wise complete until all 49 chapters are populated and reviewed.
 
 ## AI-assisted editorial pass — 31 December 2026
 
