@@ -329,3 +329,57 @@ A clear aim gives direction to life. My aim is to become a teacher. A teacher he
 - Email/application: format 2; task completion 4; organisation 2; language accuracy 2.
 - Composition: content 8; organisation/coherence 4; grammar 4; vocabulary 2; spelling/punctuation 2.
 
+
+
+## 9. Public suggestion sources থেকে high-priority writing topic pool
+নিচের বিষয়গুলো Babar English-এর historical board-appearance list এবং Suggestion BD/Haque Academy-এর ২০২৭-লক্ষ্যিত suggestion pages-এ দেখা যায়। Babar-এর page কয়েকটি paragraph-এর পাশে board/year appearance এবং cumulative count দেয়—যেমন Tree Plantation 16, Load Shedding 15, Visit to a Book Fair 15, School Library 12। এগুলো publisher-reported counts; এই প্রকল্পে প্রতিটি cited original paper খুলে স্বাধীনভাবে পুনর্গণনা করা হয়নি। তাই count-গুলো **সোর্স-দাবি**, verified decade census নয়।
+
+### Paragraph — priority tiers
+**Tier 1 (একাধিক archive/suggestion-এ পুনরাবৃত্ত):**
+- Tree Plantation / Importance of Trees
+- The Life of a Farmer
+- Our National Flag
+- A School Magazine
+- Environmental Pollution
+- A Visit to a Book Fair / A Book Fair
+- A School Library
+- Load-shedding
+**Tier 2 (ভালোভাবে প্রস্তুত রাখবে):**
+- A Tea Stall; A Winter Morning; A Road Accident; Traffic Jam
+- The Life of a Rickshaw Puller; A Street Hawker; A Day Labourer
+- Uses and Abuses of Mobile Phone; Smart Phone; Importance of Learning Computer
+- A Rainy Day; Early Rising; Physical Exercise; Dengue Awareness
+**Tier 3 (সমসাময়িক/নতুন suggestion topics):**
+- Anti-discrimination Student Movement / July 2024
+- Role of Graffiti in the July Movement
+- Online Education / Digital Class
+- Rohingya Exodus; Climate Change; Road Safety
+
+### Email / letter / application — priority pool
+- Email about preparation/progress for SSC; advice on how to do well in the exam
+- Importance of physical exercise; causes/effects and prevention of road accidents
+- Informal letter about post-SSC plans; school co-curricular activities; a book fair or historical visit
+- Application for school canteen; study tour; library facilities; computer/science/debating club
+- Application for repairing damaged roads; relief goods for flood-affected people; multimedia facilities
+- Application for common room facilities or financial help from students' welfare fund
+
+### Short composition — priority pool
+- Importance of Reading Newspapers
+- My Favourite Hobby
+- The Season I Like Most
+- A Journey I Have Recently Made (train/boat)
+- My Favourite Game
+- Physical Exercise
+- Duties of a Student
+- My Aim in Life
+- Science in Everyday Life / Wonders of Modern Science
+- Uses of Computers in Everyday Life
+- Tree Plantation / Climate Change / Environmental Pollution
+
+### Format trap: do not prepare the old paper blindly
+Older 100-mark English 2nd papers and some suggestion pages contain CV with cover letter, report, formal email, completing sentences and narration as separate tasks. The 2027 NCTB pattern has **paragraph 10, email/letter/application 10, short composition 20** in writing, and nine specified grammar tasks. CV/report may be useful general writing practice but are not separate listed 2027 writing items; do not sacrifice the official format to an old guide.
+
+**Sources:**  
+- Babar English 2027 suggestion and claimed board appearances: https://www.babarenglish.com/post/ssc-english-2nd-paper-suggestion-2026  
+- Suggestion BD English 2nd 2027: https://suggestion.bd/ssc-english-2nd-paper-suggestion/  
+- Haque Academy English suggestion 2027: https://www.haqueacademy.net/ssc-examination-2027-english-suggestion/
