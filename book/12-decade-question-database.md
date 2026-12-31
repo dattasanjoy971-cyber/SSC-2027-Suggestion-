@@ -532,3 +532,77 @@
 - নোট: Question stem visible in archive; original board scan and full page-set not yet cross-checked; answer verification pending.
 
 **সীমাবদ্ধতা:** উৎস-পৃষ্ঠায় ২৫ MCQ ও ৪০ CQ item বলা হলেও এই batch-এ ৮টি MCQ এবং CQ stimulus-এর অধীনে দৃশ্যমান ২টি subquestion metadata-ই নথিভুক্ত হয়েছে। পূর্ণ প্রশ্নপত্র নয়।
+
+## ৯. ২০২৫ ঢাকা সাধারণ গণিত: প্রথম ১০টি দৃশ্যমান MCQ
+
+### SSC25-DHK-MATH-MCQ-01
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Mathematics General
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 1
+- অধ্যায়: সেট ও ফাংশন
+- উৎস: Satt Academy, page 1, item 1 — https://sattacademy.com/board-exams/গণিত-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-MATH-MCQ-02
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Mathematics General
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 2
+- অধ্যায়: ত্রিকোণমিতিক অনুপাত
+- উৎস: Satt Academy, page 1, item 2 — https://sattacademy.com/board-exams/গণিত-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-MATH-MCQ-03
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Mathematics General
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 3
+- অধ্যায়: বীজগাণিতিক রাশি
+- উৎস: Satt Academy, page 1, item 3 — https://sattacademy.com/board-exams/গণিত-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-MATH-MCQ-04
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Mathematics General
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 4
+- অধ্যায়: বাস্তব সংখ্যা
+- উৎস: Satt Academy, page 1, item 4 — https://sattacademy.com/board-exams/গণিত-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-MATH-MCQ-05
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Mathematics General
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 5
+- অধ্যায়: সেট ও ফাংশন
+- উৎস: Satt Academy, page 1, item 5 — https://sattacademy.com/board-exams/গণিত-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-MATH-MCQ-06
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Mathematics General
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 6
+- অধ্যায়: সূচক ও লগারিদম
+- উৎস: Satt Academy, page 1, item 6 — https://sattacademy.com/board-exams/গণিত-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-MATH-MCQ-07
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Mathematics General
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 7
+- অধ্যায়: পরিসংখ্যান
+- উৎস: Satt Academy, page 1, item 7 — https://sattacademy.com/board-exams/গণিত-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-MATH-MCQ-08
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Mathematics General
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 8
+- অধ্যায়: সূচক ও লগারিদম
+- উৎস: Satt Academy, page 1, item 8 — https://sattacademy.com/board-exams/গণিত-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-MATH-MCQ-09
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Mathematics General
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 9
+- অধ্যায়: বীজগাণিতিক অনুপাত ও সমানুপাত
+- উৎস: Satt Academy, page 1, item 9 — https://sattacademy.com/board-exams/গণিত-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-MATH-MCQ-10
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Mathematics General
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 10
+- অধ্যায়: বীজগাণিতিক রাশি
+- উৎস: Satt Academy, page 1, item 10 — https://sattacademy.com/board-exams/গণিত-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+**সীমাবদ্ধতা:** উৎস-পৃষ্ঠায় ৩০টি MCQ ও ৪৪টি CQ item দেখানো হয়েছে; এখানে প্রথম ১০টি MCQ metadata মাত্র।
