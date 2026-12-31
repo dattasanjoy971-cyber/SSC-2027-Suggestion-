@@ -532,7 +532,7 @@ A pastime is enjoyed in (a) ______ time. Gardening and drawing are examples of (
 
 *Original unseen passage.*
 
-Community radio can help people in coastal areas prepare for cyclones. Local presenters broadcast weather alerts, explain evacuation advice and announce the locations of shelters. Since they speak familiar languages, residents can understand the messages easily. Volunteers may visit older people and families who need extra help. A battery-powered radio is useful when electricity fails. People should follow official warnings and avoid spreading unverified messages. Radio cannot prevent a storm, but timely information can help families make safer decisions. The system works best when broadcasters, local authorities and residents cooperate.
+Community radio can help people in coastal areas prepare for cyclones. Local presenters broadcast weather alerts, explain evacuation advice and announce the locations of shelters. Since they speak familiar languages, residents can understand the messages easily. Volunteers may visit older people and families who need extra help. A battery-powered radio is useful when electricity fails. People should follow official warnings and avoid spreading unverified messages. Radio cannot prevent a storm, but timely information can help families make safer decisions. During emergencies, radio stations can repeat important messages and answer questions from callers. The system works best when broadcasters, local authorities and residents cooperate.
 
 #### Question 4. Complete the information table. (1×5=5)
 
@@ -1304,7 +1304,7 @@ Solitude means being alone by (a) ______. It may help people think and (b) _____
 
 *Original unseen passage.*
 
-A community centre created a quiet study corner for students who lived in crowded homes. The room opened in the afternoon and offered desks, lights and a small collection of reference books. Students were asked to keep their phones silent and respect one another's concentration. A volunteer supervisor helped visitors find books but did not complete their assignments for them. The centre also arranged a weekly session where students could discuss difficult topics. The project was inexpensive because residents donated furniture and books. Its organisers plan to extend opening hours if more volunteers become available.
+A community centre created a quiet study corner for students who lived in crowded homes. The room opened in the afternoon and offered desks, lights and a small collection of reference books. Students were asked to keep their phones silent and respect one another's concentration. A volunteer supervisor helped visitors find books but did not complete their assignments for them. The centre also arranged a weekly session where students could discuss difficult topics. The project was inexpensive because residents donated furniture and books. Parents and teachers can guide students in using the space quietly and responsibly. Its organisers plan to extend opening hours if more volunteers become available.
 
 #### Question 4. Complete the information table. (1×5=5)
 
@@ -1390,7 +1390,7 @@ Louise Mallard has a (a) ______ condition. Her sister is named (b) ______. Louis
 
 *Original unseen passage.*
 
-A group of young people started a local history archive to preserve photographs, letters and oral memories of their neighbourhood. They asked older residents to describe changes in roads, markets, schools and festivals. With permission, volunteers scanned family photographs and recorded short interviews. Each item was labelled with its date, owner and description so that future users could understand its background. The organisers avoided publishing private information without consent. They also kept digital copies in more than one secure location. The archive helped younger residents learn about local history and encouraged respect for the experiences of older generations.
+A group of young people started a local history archive to preserve photographs, letters and oral memories of their neighbourhood. They asked older residents to describe changes in roads, markets, schools and festivals. With permission, volunteers scanned family photographs and recorded short interviews. Each item was labelled with its date, owner and description so that future users could understand its background. The organisers avoided publishing private information without consent. They also kept digital copies in more than one secure location. The project also taught young volunteers to respect privacy and preserve records carefully. The archive helped younger residents learn about local history and encouraged respect for the experiences of older generations.
 
 #### Question 4. Complete the information table. (1×5=5)
 
@@ -1733,7 +1733,7 @@ Traditional pastimes included visiting (a) ______ and playing outdoor games. Mod
 
 *Original unseen passage.*
 
-A group of teenagers formed a weekend sports club in their neighbourhood. They used an open field with permission from the landowner and agreed on simple rules for sharing the space. The club offered football and badminton sessions for younger children as well as older players. Volunteers arranged equipment and reminded members to warm up before playing. The organisers also set aside time for girls and beginners so that everyone could participate comfortably. The club did not charge a membership fee; local shops donated a few balls and nets. Regular activity improved fitness and helped neighbours build friendships.
+A group of teenagers formed a weekend sports club in their neighbourhood. They used an open field with permission from the landowner and agreed on simple rules for sharing the space. The club offered football and badminton sessions for younger children as well as older players. Volunteers arranged equipment and reminded members to warm up before playing. The organisers also set aside time for girls and beginners so that everyone could participate comfortably. The club did not charge a membership fee; local shops donated a few balls and nets. The club also provided a safe place for young people to spend their free time productively. Regular activity improved fitness and helped neighbours build friendships.
 
 #### Question 4. Complete the information table. (1×5=5)
 
@@ -1819,7 +1819,7 @@ Sri Lanka is an (a) ______ country. It lies south of (b) ______. Its landscape i
 
 *Original unseen passage.*
 
-A small community museum opened in a renovated building near a town market. Local families donated farming tools, photographs, household objects and documents that showed how the area had changed. Volunteers recorded the names and stories connected with each item. School groups visited the museum to learn about local occupations, transport and festivals. The museum also organised talks where older residents shared memories with younger visitors. To protect the collection, staff kept objects away from direct sunlight and monitored humidity. The museum demonstrated that local history can be preserved through cooperation and careful documentation.
+A small community museum opened in a renovated building near a town market. Local families donated farming tools, photographs, household objects and documents that showed how the area had changed. Volunteers recorded the names and stories connected with each item. School groups visited the museum to learn about local occupations, transport and festivals. The museum also organised talks where older residents shared memories with younger visitors. To protect the collection, staff kept objects away from direct sunlight and monitored humidity. The collection included photographs, tools, documents and objects donated by local families. The museum demonstrated that local history can be preserved through cooperation and careful documentation.
 
 #### Question 4. Complete the information table. (1×5=5)
 
