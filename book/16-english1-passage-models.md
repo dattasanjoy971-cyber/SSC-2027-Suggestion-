@@ -16,17 +16,17 @@ English First Paper is 100 marks: Reading 70 + Writing 30. The passage practice 
 | Matching | 5 × 1 | 5 |
 | Rearranging | 8 × 1 | 8 |
 
-**Important pattern note:** the 2027 structure places the 5-mark gap filling under the seen-comprehension section (a separate prescribed text/passage), while information transfer and summary are based on an unseen passage. Matching and rearranging are separate test items; they must not be falsely presented as questions extracted from the information-transfer passage. The passage-model book will preserve these relationships.
+**Important pattern note:** the 2027 structure places MCQ, short-answer questions and gap filling under Seen Comprehension. Information transfer and summary are under Unseen Passage; matching and rearranging are also listed as unseen items. In a full model set, all four unseen item types must be clearly grouped under the unseen section. The exact source passage used for matching/rearranging should be stated in each model.
 
 ## Model bank progress
 
 | Bank | Target | Completed in this file |
 |---|---:|---:|
-| Seen Passage Models | 20 | 20 |
-| Unseen Passage Models | 20 | 20 |
-| **Total** | **40** | **40** |
+| Seen Passage Models | 20 | 4 reviewed; 16 draft |
+| Unseen Passage Models | 20 | 4 reviewed; 16 draft |
+| **Total** | **40** | **8 reviewed; 32 draft** |
 
-The earlier lesson-wise 20 MCQ + 20 written sets are supplementary material only. They do not count as any of the 40 passage models.
+The earlier lesson-wise 20 MCQ + 20 written sets are supplementary material only. They do not count as any of the 40 passage models. Pairs 05–20 are retained as working drafts pending syllabus-source alignment and item-by-item editorial verification; their presence does not mean they are complete.
 
 ## Model Pair 01
 
