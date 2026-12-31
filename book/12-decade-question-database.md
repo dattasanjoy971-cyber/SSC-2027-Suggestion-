@@ -606,3 +606,126 @@
 - যাচাই: B; উত্তর: pending; সিলেবাস: review
 
 **সীমাবদ্ধতা:** উৎস-পৃষ্ঠায় ৩০টি MCQ ও ৪৪টি CQ item দেখানো হয়েছে; এখানে প্রথম ১০টি MCQ metadata মাত্র।
+
+## ১০. ২০২৫ ঢাকা বাংলা ১ম ও English 1st: দৃশ্যমান রেকর্ড
+
+### SSC25-DHK-BN1-MCQ-01
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Bangla 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 1
+- অধ্যায়/পাঠ: উপন্যাস : কাকতাড়ুয়া
+- উৎস: Satt Academy, visible page 1, MCQ item 1 — https://sattacademy.com/board-exams/বাংলা-১ম-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BN1-MCQ-02
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Bangla 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 2
+- অধ্যায়/পাঠ: ঝর্ণার গান
+- উৎস: Satt Academy, visible page 1, MCQ item 2 — https://sattacademy.com/board-exams/বাংলা-১ম-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BN1-MCQ-03
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Bangla 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 3
+- অধ্যায়/পাঠ: অভাগীর স্বর্গ
+- উৎস: Satt Academy, visible page 1, MCQ item 3 — https://sattacademy.com/board-exams/বাংলা-১ম-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BN1-MCQ-04
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Bangla 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 4
+- অধ্যায়/পাঠ: নাটক : বহিপীর
+- উৎস: Satt Academy, visible page 1, MCQ item 4 — https://sattacademy.com/board-exams/বাংলা-১ম-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BN1-MCQ-05
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Bangla 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 5
+- অধ্যায়/পাঠ: নাটক : বহিপীর
+- উৎস: Satt Academy, visible page 1, MCQ item 5 — https://sattacademy.com/board-exams/বাংলা-১ম-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BN1-MCQ-06
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Bangla 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 6
+- অধ্যায়/পাঠ: তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা
+- উৎস: Satt Academy, visible page 1, MCQ item 6 — https://sattacademy.com/board-exams/বাংলা-১ম-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BN1-MCQ-07
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Bangla 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 7
+- অধ্যায়/পাঠ: একাত্তরের দিনগুলি
+- উৎস: Satt Academy, visible page 1, MCQ item 7 — https://sattacademy.com/board-exams/বাংলা-১ম-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BN1-MCQ-08
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Bangla 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 8
+- অধ্যায়/পাঠ: উপেক্ষিত শক্তির উদ্বোধন
+- উৎস: Satt Academy, visible page 1, MCQ item 8 — https://sattacademy.com/board-exams/বাংলা-১ম-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BN1-CQ-01
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Bangla 1st
+- বিভাগ/প্রশ্ন নম্বর: CQ / 1
+- অধ্যায়/পাঠ: প্রবাস বন্ধু
+- উৎস: Satt Academy, visible page 1, CQ item 1 — https://sattacademy.com/board-exams/বাংলা-১ম-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BN1-CQ-02
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Bangla 1st
+- বিভাগ/প্রশ্ন নম্বর: CQ / 2
+- অধ্যায়/পাঠ: আমার পরিচয়
+- উৎস: Satt Academy, visible page 1, CQ item 2 — https://sattacademy.com/board-exams/বাংলা-১ম-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-ENG1-MCQ-01
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / English 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 1
+- অধ্যায়/পাঠ: Events and Festivals
+- উৎস: Satt Academy, visible page 1, MCQ item 1 — https://sattacademy.com/board-exams/english-first-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-ENG1-MCQ-02
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / English 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 2
+- অধ্যায়/পাঠ: Events and Festivals
+- উৎস: Satt Academy, visible page 1, MCQ item 2 — https://sattacademy.com/board-exams/english-first-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-ENG1-MCQ-03
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / English 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 3
+- অধ্যায়/পাঠ: Events and Festivals
+- উৎস: Satt Academy, visible page 1, MCQ item 3 — https://sattacademy.com/board-exams/english-first-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-ENG1-MCQ-04
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / English 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 4
+- অধ্যায়/পাঠ: Events and Festivals
+- উৎস: Satt Academy, visible page 1, MCQ item 4 — https://sattacademy.com/board-exams/english-first-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-ENG1-MCQ-05
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / English 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 5
+- অধ্যায়/পাঠ: Events and Festivals
+- উৎস: Satt Academy, visible page 1, MCQ item 5 — https://sattacademy.com/board-exams/english-first-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-ENG1-MCQ-06
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / English 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 6
+- অধ্যায়/পাঠ: Events and Festivals
+- উৎস: Satt Academy, visible page 1, MCQ item 6 — https://sattacademy.com/board-exams/english-first-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-ENG1-MCQ-07
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / English 1st
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 7
+- অধ্যায়/পাঠ: Events and Festivals
+- উৎস: Satt Academy, visible page 1, MCQ item 7 — https://sattacademy.com/board-exams/english-first-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+**সীমাবদ্ধতা:** বাংলা ১মে ৮টি MCQ ও ২টি CQ উপ-প্রশ্ন; English 1st-এ ৭টি MCQ দৃশ্যমান। বাংলা ১ম পৃষ্ঠায় ৩০ MCQ/৫৯ CQ এবং English 1st পৃষ্ঠায় ৭ MCQ/২৬ CQ দেখানো হলেও বাকি CQ/MCQ পূর্ণাঙ্গভাবে অডিট হয়নি।
