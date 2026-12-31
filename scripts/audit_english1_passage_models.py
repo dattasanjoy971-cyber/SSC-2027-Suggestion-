@@ -26,7 +26,7 @@ for n in seen:
     end = text.find("### B. Unseen Passage Model", start)
     block = text[start:end if end >= 0 else len(text)]
     passage = block.split("#### Question 1.", 1)[0]
-    passage = re.sub(r"^###.*\\n", "", passage, count=1)
+    passage = re.sub(r"^###.*\n", "", passage, count=1)
     passage = re.sub(r"^\*.*\n", "", passage, count=1, flags=re.M)
     passage_words = re.findall(r"[a-z]+", passage.lower())
     if len(passage_words) < 100:
