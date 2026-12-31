@@ -103,3 +103,6 @@ Every subject report must include:
 - public commercial-preview comparison and limitations.
 
 Never publish a percentage without its numerator, denominator, scope, source grades and date of audit.
+
+## Canonical-ID assignment safeguard
+A unique `record_id` identifies an occurrence only. Do not populate `canonical_question_id` or `duplicate_group_id` with an occurrence-specific placeholder. Keep both blank until the complete question stem/independently markable sub-question has been compared for exact and near duplicates across board-years. Only then assign one canonical ID per verified question form and shared duplicate-group IDs to equivalent occurrences. Until that review, report occurrence rows only and do not publish distinct-question totals.
