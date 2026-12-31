@@ -383,3 +383,6 @@ Older 100-mark English 2nd papers and some suggestion pages contain CV with cove
 - Babar English 2027 suggestion and claimed board appearances: https://www.babarenglish.com/post/ssc-english-2nd-paper-suggestion-2026  
 - Suggestion BD English 2nd 2027: https://suggestion.bd/ssc-english-2nd-paper-suggestion/  
 - Haque Academy English suggestion 2027: https://www.haqueacademy.net/ssc-examination-2027-english-suggestion/
+
+### Short Composition 6: Climate Change and Bangladesh
+Climate change is one of the greatest challenges of the present century. The rise in global temperature changes rainfall patterns and increases the risk of extreme weather. Bangladesh is particularly vulnerable because many people live in low-lying coastal and riverine areas. Floods, cyclones, river erosion and salinity can damage homes, crops and livelihoods. People should plant trees, save energy, reduce waste and use public transport where possible. Industries must control pollution, while communities need early-warning systems and disaster preparedness. The government should strengthen embankments, protect wetlands and support climate-resilient agriculture. International cooperation is also important because climate change crosses national borders. By combining local action with responsible policies, Bangladesh can reduce risks and protect future generations.
