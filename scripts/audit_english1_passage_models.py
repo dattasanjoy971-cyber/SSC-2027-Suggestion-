@@ -27,7 +27,7 @@ for n in seen:
     block = text[start:end if end >= 0 else len(text)]
     passage = block.split("#### Question 1.", 1)[0]
     passage = re.sub(r"^###.*\\n", "", passage, count=1)
-    passage = re.sub(r"^\\*.*\\n", "", passage, count=1, flags=re.M)
+    passage = re.sub(r"^\*.*\n", "", passage, count=1, flags=re.M)
     passage_words = re.findall(r"[a-z]+", passage.lower())
     if len(passage_words) < 100:
         errors.append(f"Seen Model {n}: practice passage should contain at least 100 words; found {len(passage_words)}")
