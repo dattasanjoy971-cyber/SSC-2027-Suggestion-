@@ -2,19 +2,24 @@
 
 **Prepared by: Sanjoy datta** | Bangladesh SSC 2027
 
-বাংলা ১ম/২য়, English 1st/2nd, সাধারণ গণিত, পদার্থবিজ্ঞান, রসায়ন ও জীববিজ্ঞানের জন্য অধ্যয়ন-নোট, মডেল অনুশীলন এবং ব্যাখ্যাসহ উত্তর এখানে সংরক্ষিত হচ্ছে।
+বাংলা ১ম/২য়, English 1st/2nd, সাধারণ গণিত, পদার্থবিজ্ঞান, রসায়ন ও জীববিজ্ঞানের প্রস্তুতির জন্য নোট, মৌলিক মডেল প্রশ্ন, ব্যাখ্যাসহ উত্তর, MCQ, ব্যবহারিক প্রস্তুতি ও পুনরাবৃত্তি পরিকল্পনা।
 
-## Current status
-- Eight subject/paper Markdown files now contain original practice questions, model answers and solution methods.
-- The official 2027 marks distribution and research caveats are documented in `book/00-front-matter.md`.
-- Source URLs and verification status are tracked in `data/source-register.csv`.
-- **Not yet a completed ten-year board-question audit.** Many exact past questions still need year/board/page-level verification; no model practice question is represented as a verbatim past board question.
-- PDF build workflow is configured, but GitHub has not yet returned a workflow run. The downloadable PDF is therefore not verified as generated yet.
+## Book contents
+- `book/00-front-matter.md`: ব্যবহারবিধি, মানবণ্টন, গবেষণার সীমা।
+- `book/01`–`book/08`: আটটি বিষয়/পত্রের প্রাথমিক বিষয়ভিত্তিক অধ্যয়ন ও অনুশীলন।
+- `book/09-complete-practice-volume.md`: আট বিষয়ের অতিরিক্ত অধ্যায়ভিত্তিক মডেল অনুশীলন, উত্তর, সূত্র ও মডেল টেস্ট।
 
-## PDF
-After a successful Actions run, the workflow commits:
+## Research status — read before relying on predictions
+এটি পূর্ণাঙ্গ প্রস্তুতি-সহায়ক মডেল বই, কিন্তু ২০১৬–২০২৫ সালের প্রতিটি বোর্ডের প্রতিটি প্রশ্নের সম্পূর্ণ, duplicate-মুক্ত census নয়। কয়েকটি আর্কাইভে year/board/topic coverage ও aggregate counts পাওয়া গেছে; সব মূল প্রশ্নপত্র প্রশ্ন-নম্বর/পৃষ্ঠা ধরে যাচাই করা হয়নি। বাংলা ২য় ও English 2nd-এর পূর্ণ ১০ বছরের গণনা অসম্পূর্ণ। ২০২০/২০২২-এর বিশেষ সিলেবাস ও ২০২১ সালের নিয়মিত পরীক্ষা-বিরতি আলাদা বিবেচনা করতে হবে। Archive item count-কে unique প্রশ্নসংখ্যা বা ২০২৭-এ আসার সম্ভাবনা বলা হয়নি। কোনো guaranteed common দাবি করা হয় না।
+
+## PDF download
+Successful GitHub Actions run commits:
 `dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf`
-It also uploads an artifact named `SSC-2027-Suggestion-PDF`.
+
+Direct download (available after the workflow succeeds):
+https://raw.githubusercontent.com/dattasanjoy971-cyber/SSC-2027-Suggestion-/main/dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
+
+Workflow: https://github.com/dattasanjoy971-cyber/SSC-2027-Suggestion-/actions
 
 ## Build locally
 ```bash
@@ -22,17 +27,15 @@ python -m pip install -r requirements.txt
 python scripts/build_book.py
 ```
 
-## Research standards
-Use the 2027 NCTB syllabus as the controlling source. Compare 2016–2025 papers, tagging 2020 and 2022 exceptional syllabus conditions and the 2021 exam interruption separately. Give priority based on verified recurrence and syllabus relevance, not odd/even-year assumptions. Never promise guaranteed common questions.
-
 ## Sources
-- NCTB SSC 2027 syllabus/marks: https://bkhsl.edu.bd/uploads/file_uploads/ssc_exam_2027.pdf
-- Dhaka Education Board setter/moderator guidance: https://dhakaeducationboard.gov.bd/index.php/site/cms/24590
+- NCTB-titled SSC 2027 marks instruction copy: https://bkhsl.edu.bd/uploads/file_uploads/ssc_exam_2027.pdf
+- Dhaka Education Board question-setter/moderator materials: https://dhakaeducationboard.gov.bd/index.php/site/cms/24590
 - Satt Academy board archive: https://sattacademy.com/board-exams/নবম-দশম-শ্রেণি-মাধ্যমিক
 - Proyash archive: https://proyash.study/past-questions/ssc/all-board
-- Somadhan archive: https://somadhan.app/board-questions
-- Nobodoot test-paper downloads: https://www.nobodoot.com/index.php/downloads
-- Udvash question-bank index: https://udvash.com/
+- ExaminerPro: https://examinerpro.com/
+- NCTB official website: https://nctb.gov.bd/
 
-## Preliminary research audit
-The first evidence-based 2016–2025 source audit is in `research/2016-2025-preliminary-audit.md`. It distinguishes visible question-level evidence from archive-only coverage and does not claim recurrence until cross-year extraction is complete.
+## Research files
+- `research/2016-2025-preliminary-audit.md`
+- `research/question-ledger-template.csv`
+- `data/source-register.csv`
