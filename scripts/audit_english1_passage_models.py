@@ -39,6 +39,12 @@ for n in seen:
     answers = re.findall(r"\d+\(([a-d])\)", key.group(1)) if key else []
     if len(answers) != 7:
         errors.append(f"Seen Model {n}: answer key must contain 7 MCQ answers")
+    model_answers = block.split("**Model answers**", 1)[-1].split("#### Question 3.", 1)[0]
+    gap_answers = block.split("**Answers:**", 1)[-1]
+    if len(re.findall(r"^\d+\.", model_answers, re.M)) != 5:
+        errors.append(f"Seen Model {n}: must provide five short-answer model answers")
+    if len(re.findall(r"\([a-e]\)", gap_answers)) != 5:
+        errors.append(f"Seen Model {n}: gap-fill answer key must contain five answers")
 
 for n in unseen:
     start = text.find(f"### B. Unseen Passage Model {n}")
@@ -61,6 +67,11 @@ for n in unseen:
     rearranging = block.split("#### Question 7.", 1)[-1].split("**Correct order:**", 1)[0]
     if len(re.findall(r"\([a-e]\)\s*_+", info)) != 5:
         errors.append(f"Unseen Model {n}: information-transfer blank count is not 5")
+    info_answers = info.split("**Answers:**", 1)[-1]
+    if len(re.findall(r"\([a-e]\)", info_answers)) != 5:
+        errors.append(f"Unseen Model {n}: information-transfer answer key must contain five answers")
+    if "**Model summary:**" not in block:
+        errors.append(f"Unseen Model {n}: missing model summary answer")
     rows = [line for line in matching.splitlines() if re.match(r"^\|\s*\([a-e]\)", line)]
     if len(rows) != 5:
         errors.append(f"Unseen Model {n}: matching table must have 5 rows")
