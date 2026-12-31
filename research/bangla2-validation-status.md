@@ -1,0 +1,75 @@
+# SSC 2027 Bangla Second Paper — validation status
+
+**Status: first structured model bank drafted; 160 questions and model answers are present across eight topic areas. Full editorial sign-off is still pending.**
+
+## Confirmed assessment pattern
+
+Primary assessment source: NCTB's revised question structure and marks distribution dated 22 September 2025, effective from SSC 2026 onward. A board-hosted copy of the NCTB attachment is available at:
+https://www.barisalboard.gov.bd/webroot/newscorner/dcontroller-3697221928592.pdf
+
+The revised Bangla Second Paper pattern is:
+- Paragraph: 10 marks (one of two)
+- Letter/application: 10 marks (one of two)
+- Summary or gist: 10 marks (one of two)
+- Expansion of ideas: 10 marks (one of two)
+- News report: 10 marks (one of two)
+- Essay/composition: 20 marks (one of three)
+- MCQ: 30 questions, 1 mark each. The revised table identifies grammar plus explanation-based items from the composition portion, sentence condensation and proverbs.
+
+The 4 February 2025 general NCTB assessment notice still displays translation in the earlier structure. The 22 September 2025 amendment supersedes that item: translation is removed and its 10 marks are assigned to news reporting. The current bank therefore does not treat translation as a 2027 exam item.
+
+## Current question-bank coverage
+
+File: `book/14-chapter-wise-question-bank.md`
+
+| Topic area | Questions | Answers |
+|---|---:|---:|
+| ধ্বনি ও বর্ণ | 20 | 20 |
+| শব্দ, পদ ও শব্দগঠন | 20 | 20 |
+| সন্ধি | 20 | 20 |
+| সমাস | 20 | 20 |
+| কারক ও বিভক্তি | 20 | 20 |
+| বাক্য, বাচ্য ও উক্তি | 20 | 20 |
+| বানান, শুদ্ধ প্রয়োগ, বাগধারা ও শব্দার্থ | 20 | 20 |
+| নির্মিতি | 20 | 20 |
+| **Total** | **160** | **160** |
+
+The first seven sections contain grammar-focused MCQs; the composition section has 20 writing tasks with sample responses across the six assessed written forms. The bank is newly authored model practice, not historical board questions and not recurrence-derived.
+
+## Editorial corrections made during drafting
+
+- Corrected the assessment understanding using the 22 September 2025 NCTB amendment rather than relying on the earlier February 2025 structure alone.
+- Removed the obsolete translation task from the 2027 exam-oriented composition set and added news-report practice.
+- Replaced incomplete summary prompts with complete source passages and model summaries.
+- Clarified direct-to-indirect speech with an explicit speaker/listener context.
+- Replaced a non-sandhi example with the genuine sandhi form `মহা + ঋষি = মহর্ষি`.
+- Built answer explanations for MCQs rather than listing only answer letters.
+
+## Automated GitHub safeguard
+
+Added `scripts/audit_bangla2_bank.py` and added it to `.github/workflows/build-pdf.yml`. It checks:
+- the exact eight section names and their order;
+- exactly 20 questions in each section;
+- numbering 1–20;
+- exactly 20 answer markers;
+- unique question titles within each section.
+
+This is a structural check only. It cannot establish that every grammatical classification, example, punctuation form or model response is linguistically perfect.
+
+## Remaining review gates
+
+1. Compare all 140 grammar MCQs with the exact current NCTB Class 9–10 Bangla Grammar and Composition textbook; verify textbook terminology and any exceptions.
+2. Recheck each sandhi split, compound classification, case relation, voice conversion and narration conversion against textbook examples.
+3. Review spelling, word usage, idiom, sentence condensation and proverb items for standard forms.
+4. Independently edit all 20 composition answers for formal structure, register, length, relevance and factual accuracy.
+5. Verify that the MCQ set adequately represents the revised scope, including explanation-based composition items, sentence condensation and proverbs.
+6. Compare the final set with any official corrigendum issued after the 22 September 2025 amendment.
+7. Obtain an independent Bangla teacher's review before claiming specialist certification.
+
+## Source references
+
+- NCTB 2027 subject-wise assessment and mark distribution, 4 February 2025: https://bkhsl.edu.bd/uploads/file_uploads/ssc_exam_2027.pdf
+- NCTB revised Bangla Second Paper structure, 22 September 2025 (board-hosted copy): https://www.barisalboard.gov.bd/webroot/newscorner/dcontroller-3697221928592.pdf
+- SSC 2027 Bangla subject/topic cross-check: https://www.shikkhaweb.com/ssc/2027/syllabus/bangla
+
+**Decision:** Do not mark Bangla Second Paper complete yet. The 160-item bank and structural CI check are in place; linguistic and answer-quality review remains in progress.
