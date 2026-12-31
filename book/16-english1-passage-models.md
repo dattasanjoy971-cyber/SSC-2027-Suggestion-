@@ -572,7 +572,7 @@ Community radio can help people in coastal areas prepare for cyclones. Local pre
 (g) Volunteers helped people needing assistance.  
 (h) People followed evacuation advice when required.
 
-**Correct order:** b,f,d,a,g,c,h,e.
+**Correct order:** b,f,d,a,c,g,h,e.
 
 ---
 
