@@ -7,7 +7,7 @@ import sys
 file = Path(__file__).resolve().parents[1] / "book" / "18-english1-writing-models.md"
 text = file.read_text(encoding="utf-8")
 errors = []
-stories = re.findall(r"^### Model \d{2} — ", text, re.M)
+stories = re.findall(r"^### Model \d{2} — ", text.split("## Part A — Completing Story", 1)[-1].split("## Part B — Dialogue Writing", 1)[0], re.M)
 dialogues = re.findall(r"^### Model \d{2} — ", text[text.find("## Part B — Dialogue Writing"):], re.M)
 if len(stories) != 5:
     errors.append(f"Expected 5 completing-story models, found {len(stories)}")
