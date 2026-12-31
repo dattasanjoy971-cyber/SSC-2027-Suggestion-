@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BANK = ROOT / "book" / "14-chapter-wise-question-bank.md"
 LEDGER = ROOT / "data" / "question-ledger.csv"
 
-QUESTION_RE = re.compile(r"^\*\*প্রশ্ন\s+[০-৯0-9]+[.)]")
+QUESTION_RE = re.compile(r"^(?:\*\*(?:প্রশ্ন|Question)\s+[০-৯0-9]+[.)]|[0-9০-৯]+[.)]\s+)")
 
 def audit_bank():
     text = BANK.read_text(encoding="utf-8")
