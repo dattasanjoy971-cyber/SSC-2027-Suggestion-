@@ -830,15 +830,15 @@ Farmers in a village began saving seeds from healthy local crops. They dried the
 Rosamond was walking with her mother when she noticed a beautiful purple jar in a shop window. She admired its colour and shape and wanted to own it. Her mother reminded her that they had planned to buy something useful for her. Rosamond, however, continued to think about the jar. The incident reveals a child's attraction to an attractive object and the difficulty of choosing between immediate desire and practical need. Her mother does not simply make the decision for her; instead, she encourages Rosamond to consider the consequences of her choice. The episode introduces the story's central lesson: appearances may influence judgement, so a person should think carefully before choosing.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. What attracted Rosamond in the shop window? (a) a book (b) a purple jar (c) a pair of gloves (d) a toy.
-2. Who was with Rosamond? (a) her mother (b) her teacher (c) her sister (d) her friend.
-3. What did Rosamond admire about the jar? (a) its colour and shape (b) its price tag only (c) its weight (d) its lid only.
+1. What attracted Rosamond in the shop window? (a) a book (b) a pair of gloves (c) a purple jar (d) a toy.
+2. Who was with Rosamond? (a) her teacher (b) her mother (c) her sister (d) her friend.
+3. What did Rosamond admire about the jar? (a) its price tag only (b) its weight (c) its lid only. (d) its colour and shape
 4. What did her mother encourage her to consider? (a) consequences (b) rumours (c) advertisements (d) games.
-5. The episode presents a conflict between desire and— (a) practical need (b) weather (c) travel (d) friendship.
-6. “Attraction” means— (a) something that draws interest (b) a warning (c) a punishment (d) a delay.
-7. The main lesson is to— (a) judge only by appearance (b) think carefully before choosing (c) buy everything admired (d) ignore advice.
+5. The episode presents a conflict between desire and— (a) weather (b) travel (c) practical need (d) friendship.
+6. “Attraction” means— (a) a warning (b) something that draws interest (c) a punishment (d) a delay.
+7. The main lesson is to— (a) judge only by appearance (b) buy everything admired (c) ignore advice. (d) think carefully before choosing
 
-**Answer key:** 1(b), 2(a), 3(a), 4(a), 5(a), 6(a), 7(b).
+**Answer key:** 1(c), 2(b), 3(d), 4(a), 5(c), 6(b), 7(d).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What caught Rosamond's attention in the shop?
@@ -916,15 +916,15 @@ A mobile library takes books to people who cannot easily visit a public library.
 Rosamond's choice of the jar brings an unexpected disappointment. She had believed that its attractive purple colour belonged to the glass itself. After the liquid inside is removed, the jar no longer looks as she had imagined. The incident makes her realise that she judged the object by its appearance without examining it carefully. Her mother uses the experience to help her understand the difference between wanting something and knowing its real value. The disappointment is not merely about a household object; it is also a lesson in observation, patience and decision-making. A person should gather enough information before making a choice, especially when that choice means giving up another useful opportunity.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. What caused Rosamond's disappointment? (a) the jar broke (b) its colour was not what she expected (c) her mother lost it (d) it was stolen.
-2. What had she assumed about the colour? (a) it belonged to the glass (b) it came from sunlight (c) it was painted outside (d) it changed at night.
-3. What happened when the liquid was removed? (a) the jar lost its purple appearance (b) it became larger (c) it turned into metal (d) it disappeared.
+1. What caused Rosamond's disappointment? (a) the jar broke (b) her mother lost it (c) it was stolen. (d) its colour was not what she expected
+2. What had she assumed about the colour? (a) it came from sunlight (b) it belonged to the glass (c) it was painted outside (d) it changed at night.
+3. What happened when the liquid was removed? (a) it became larger (b) it turned into metal (c) the jar lost its purple appearance (d) it disappeared.
 4. What had Rosamond failed to do? (a) examine the jar carefully (b) visit the shop (c) ask for directions (d) carry a basket.
-5. The incident teaches the value of— (a) careful observation (b) haste (c) boasting (d) imitation.
-6. “Unexpected” means— (a) not anticipated (b) carefully planned (c) ordinary (d) repeated.
-7. A wise choice requires— (a) enough information (b) only excitement (c) guesswork (d) pressure.
+5. The incident teaches the value of— (a) haste (b) boasting (c) imitation. (d) careful observation
+6. “Unexpected” means— (a) carefully planned (b) not anticipated (c) ordinary (d) repeated.
+7. A wise choice requires— (a) only excitement (b) guesswork (c) enough information (d) pressure.
 
-**Answer key:** 1(b), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(d), 2(b), 3(c), 4(a), 5(d), 6(b), 7(c).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. Why was Rosamond disappointed with the jar?
@@ -980,16 +980,16 @@ A repair café is a community event where people bring damaged household items a
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-(a) A visitor brings a damaged lamp to a repair café.  
-(b) A volunteer checks whether the repair is safe.  
-(c) The volunteer explains the possible fault.  
-(d) The visitor learns how the part can be repaired.  
-(e) The lamp is tested after the repair.  
-(f) Unusable parts are separated for recycling.  
-(g) The visitor takes the working lamp home.  
-(h) The event encourages the community to reduce waste.
+(a) The visitor learns how the part can be repaired.  
+(b) A visitor brings a damaged lamp to a repair café.  
+(c) Unusable parts are separated for recycling.  
+(d) The volunteer explains the possible fault.  
+(e) The event encourages the community to reduce waste.  
+(f) A volunteer checks whether the repair is safe.  
+(g) The lamp is tested after the repair.  
+(h) The visitor takes the working lamp home.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** b,f,d,a,g,c,h,e.
 
 ---
 
@@ -1002,15 +1002,15 @@ A repair café is a community event where people bring damaged household items a
 The story of the purple jar shows how a small decision can reveal a person's way of thinking. Rosamond is attracted by an object that looks beautiful, while her mother encourages her to consider usefulness and consequences. When the jar fails to match Rosamond's expectation, she understands that appearances can be deceptive. The experience helps her become more thoughtful about future choices. The mother's guidance is important because it allows the child to learn from experience rather than simply receive a lecture. The story therefore explores judgement, self-control and the value of practical wisdom. It reminds readers that careful observation and reflection can prevent regret.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. The central object in the story is— (a) a purple jar (b) a silver plate (c) a wooden box (d) a blue dress.
-2. Rosamond is first guided by— (a) appearance (b) a scientific test (c) a price list (d) a neighbour.
+1. The central object in the story is— (a) a silver plate (b) a purple jar (c) a wooden box (d) a blue dress.
+2. Rosamond is first guided by— (a) a scientific test (b) a price list (c) a neighbour. (d) appearance
 3. Her mother's advice focuses on— (a) usefulness and consequences (b) fashion only (c) speed (d) competition.
-4. The jar teaches Rosamond that appearances may be— (a) deceptive (b) permanent (c) irrelevant to all choices (d) expensive.
-5. The mother's method allows Rosamond to learn through— (a) experience (b) punishment only (c) rumours (d) imitation.
-6. “Reflection” means— (a) careful thought (b) loud argument (c) quick purchase (d) physical movement.
+4. The jar teaches Rosamond that appearances may be— (a) permanent (b) irrelevant to all choices (c) deceptive (d) expensive.
+5. The mother's method allows Rosamond to learn through— (a) punishment only (b) experience (c) rumours (d) imitation.
+6. “Reflection” means— (a) loud argument (b) quick purchase (c) physical movement. (d) careful thought
 7. The story values— (a) practical wisdom (b) impulsive desire (c) careless spending (d) vanity.
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(b), 2(d), 3(a), 4(c), 5(b), 6(d), 7(a).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What does the purple jar symbolise in the story?
@@ -1066,16 +1066,16 @@ A town installed public drinking-water points near a bus station and a market. T
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-(a) The authority selected busy public locations.  
-(b) Workers installed covered water tanks and taps.  
-(c) Signs were placed beside the drinking points.  
-(d) A cleaning schedule was prepared.  
-(e) Water samples were collected for testing.  
-(f) Users began taking drinking water from the points.  
-(g) Workers recorded maintenance checks.  
-(h) The facilities continued serving the public through regular care.
+(a) Water samples were collected for testing.  
+(b) Signs were placed beside the drinking points.  
+(c) The authority selected busy public locations.  
+(d) Workers recorded maintenance checks.  
+(e) Workers installed covered water tanks and taps.  
+(f) The facilities continued serving the public through regular care.  
+(g) A cleaning schedule was prepared.  
+(h) Users began taking drinking water from the points.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** c,e,b,g,a,h,d,f.
 
 ---
 
@@ -1088,15 +1088,15 @@ A town installed public drinking-water points near a bus station and a market. T
 In the story of “A Pound of Flesh”, a financial agreement becomes a serious moral and legal conflict. Antonio borrows money from Shylock, and the bond includes an unusual penalty if the debt is not repaid. When Antonio cannot meet the obligation, Shylock insists on the exact condition of the bond. The case reaches a court, where the meaning of justice becomes central. The situation raises questions about mercy, revenge and the limits of strict legal wording. The story shows that an agreement should be considered carefully before it is accepted and that justice should not be separated from humanity. It also warns against allowing personal resentment to control decisions.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. The conflict begins with a— (a) financial agreement (b) school competition (c) journey (d) festival.
+1. The conflict begins with a— (a) school competition (b) journey (c) financial agreement (d) festival.
 2. Who borrows money from Shylock? (a) Antonio (b) Bassanio (c) Portia (d) the Duke.
-3. The bond contains an unusual— (a) penalty (b) gift (c) holiday (d) reward.
-4. Where is the dispute examined? (a) a court (b) a market (c) a school (d) a harbour.
-5. The story raises the question of— (a) mercy and justice (b) farming methods (c) travel plans (d) sportsmanship.
+3. The bond contains an unusual— (a) gift (b) holiday (c) reward. (d) penalty
+4. Where is the dispute examined? (a) a market (b) a court (c) a school (d) a harbour.
+5. The story raises the question of— (a) farming methods (b) travel plans (c) mercy and justice (d) sportsmanship.
 6. “Obligation” means— (a) a duty or commitment (b) a celebration (c) a rumour (d) a decoration.
-7. The passage warns against decisions controlled by— (a) personal resentment (b) fairness (c) reason (d) compassion.
+7. The passage warns against decisions controlled by— (a) fairness (b) reason (c) compassion. (d) personal resentment
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(c), 2(a), 3(d), 4(b), 5(c), 6(a), 7(d).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What leads to the conflict between Antonio and Shylock?
@@ -1152,16 +1152,16 @@ A group of neighbours started a weekly reading circle in a community room. Each 
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-(a) Neighbours agreed to meet once a week.  
-(b) They chose a room for their reading circle.  
-(c) Members brought books and articles.  
-(d) Each person introduced a reading choice.  
-(e) The group listened and discussed ideas respectfully.  
-(f) Participants helped one another with difficult words.  
+(a) Members brought books and articles.  
+(b) Participants helped one another with difficult words.  
+(c) Neighbours agreed to meet once a week.  
+(d) The circle gradually became a regular community activity.  
+(e) Each person introduced a reading choice.  
+(f) They chose a room for their reading circle.  
 (g) Members selected a topic for the next meeting.  
-(h) The circle gradually became a regular community activity.
+(h) The group listened and discussed ideas respectfully.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** c,f,a,e,h,b,g,d.
 
 ---
 ## Model Pair 13
