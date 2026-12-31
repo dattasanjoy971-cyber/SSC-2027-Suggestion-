@@ -55,7 +55,7 @@ def render_md(text):
     return "\\n".join(out)
 
 def main():
-    files=[p for p in sorted(BOOK.glob("*.md")) if re.match(r"^(0[1-9]|10|11|14|15)-",p.name)]
+    files=[p for p in sorted(BOOK.glob("*.md")) if re.match(r"^(0[1-9]|10|11|14|15|16)-",p.name)]
     body=[]
     for p in files:
         body.append("<section class='chapter'>"+render_md(p.read_text(encoding="utf-8"))+"</section>")
