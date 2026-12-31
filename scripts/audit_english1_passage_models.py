@@ -55,8 +55,8 @@ for n in unseen:
     end = text.find("## Model Pair", start + 10)
     block = text[start:end if end >= 0 else len(text)]
     passage = block.split("#### Question 4.", 1)[0]
-    passage = re.sub(r"^###.*\\n", "", passage, count=1)
-    passage = re.sub(r"^\\*Original[^\\n]*\\n", "", passage, count=1, flags=re.M)
+    passage = re.sub(r"^###.*\n", "", passage, count=1)
+    passage = re.sub(r"^\*Original[^\n]*\n", "", passage, count=1, flags=re.M)
     passage_words = re.findall(r"[a-z]+", passage.lower())
     if len(passage_words) < 100:
         errors.append(f"Unseen Model {n}: passage should contain at least 100 words; found {len(passage_words)}")
