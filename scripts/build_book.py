@@ -249,7 +249,7 @@ def main():
     chapters = sorted(BOOK.glob("[0-1][1-1]-*.md"))
     # Explicitly select numbered teaching chapters 01 through 11, never 00/12/13.
     chapters = [p for p in sorted(BOOK.glob("*.md"))
-                if re.match(r"^(0[1-9]|10|11|14|15)-", p.name)]
+                if re.match(r"^(0[1-9]|10|11|14|15|16)-", p.name)]
     if not chapters:
         raise RuntimeError("No student-facing subject chapters (01–11) found.")
     # A stable, reader-facing subject/chapter index. Page numbers are omitted
