@@ -482,7 +482,7 @@ Cyclone preparedness can save lives. Families should know their shelter and evac
 
 ## Editorial verification notes
 
-All 20 Seen and 20 Unseen models are present. Each Seen passage is labelled as an original practice adaptation or a unit-outcome-based practice passage; none is presented as a verbatim textbook extract. Each Unseen passage is original. The 2027 pattern separates Seen items (MCQ, short answers, gap filling) from Unseen items (information transfer, summary, matching and rearranging). Automated audits verify counts and structure only; they do not certify factual accuracy or subject-specialist approval.
+All 20 Seen and 20 Unseen models are present. Each Seen passage is labelled as an original practice adaptation or a unit-outcome-based practice passage; none is presented as a verbatim textbook extract. Each Unseen passage is original. The 2027 pattern separates Seen items (MCQ, short answers, gap filling) from Unseen items (information transfer, summary, matching and rearranging). Automated audits verify 100+ word passage length, exact model/item counts, unique passage text, answer-key counts, balanced MCQ option positions, matching-label permutations and shuffled rearranging permutations. These checks do not certify source fidelity, factual accuracy or subject-specialist approval.
 
 ## Official-pattern source
 
