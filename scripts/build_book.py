@@ -201,14 +201,6 @@ class BookDoc(BaseDocTemplate):
             self.notify("TOCEntry", (1, inline(label), self.page, key))
 
 def main():
-    toc = TableOfContents()
-    toc.levelStyles = [
-        ParagraphStyle(name="TOCSubject", fontName="Book-Bold", fontSize=10.2,
-            leading=17, leftIndent=4*mm, textColor=NAVY),
-        ParagraphStyle(name="TOCChapter", fontName="Book", fontSize=8.6,
-            leading=13, leftIndent=12*mm, textColor=MUTED),
-    ]
-    toc.dotsMinLevel = 0
     story = [
         Spacer(1, 22*mm),
         Paragraph("এসএসসি ২০২৭", styles["CoverTitle"]),
@@ -221,13 +213,10 @@ def main():
         Spacer(1, 15*mm),
         Paragraph("প্রস্তুতকারক: সঞ্জয় দত্ত", styles["CoverAuthor"]),
         Paragraph("Sanjoy Datta", styles["CoverSub"]),
-        Spacer(1, 4*mm),
+        Spacer(1, 3*mm),
         Paragraph("বাংলাদেশের এসএসসি ২০২৭ পরীক্ষার্থীদের প্রস্তুতির সহায়ক বই",
                   styles["CoverSmall"]),
-        PageBreak(),
-        Paragraph("বিষয়ভিত্তিক সূচিপত্র", styles["IndexTitle"]),
-        Paragraph("বিষয় ও অধ্যায়ের শিরোনাম অনুযায়ী পৃষ্ঠা নম্বর", styles["Smallx"]),
-        Spacer(1, 4*mm), toc, PageBreak()
+        PageBreak()
     ]
 
     # Publish only student-facing subject material. Research ledgers, source logs,
@@ -238,6 +227,24 @@ def main():
                 if re.match(r"^(0[1-9]|10|11)-", p.name)]
     if not chapters:
         raise RuntimeError("No student-facing subject chapters (01–11) found.")
+    # A stable, reader-facing subject/chapter index. Page numbers are omitted
+    # intentionally rather than risking stale or unresolved automatic references.
+    story.append(Paragraph("বিষয়ভিত্তিক সূচিপত্র", styles["IndexTitle"]))
+    story.append(Paragraph("বিষয় ও অধ্যায়ের তালিকা", styles["Smallx"]))
+    story.append(Spacer(1, 4*mm))
+    for path in chapters:
+        headings = []
+        for raw in path.read_text(encoding="utf-8").splitlines():
+            line = raw.strip()
+            if line.startswith("# ") or line.startswith("## "):
+                depth = 0 if line.startswith("# ") else 1
+                title = line[2:] if depth == 0 else line[3:]
+                headings.append((depth, title))
+        for depth, title in headings:
+            style = styles["H2x"] if depth == 0 else styles["Smallx"]
+            story.append(Paragraph(("• " if depth == 0 else "　– ") + inline(title), style))
+    story.append(PageBreak())
+
     width = A4[0] - 36*mm
     for path in chapters:
         story.extend(parse_md(path, width))
@@ -248,7 +255,7 @@ def main():
                   title="এসএসসি ২০২৭: সাজেশন ও উত্তরবই",
                   author="Sanjoy Datta",
                   subject="এসএসসি ২০২৭ পরীক্ষার বিষয়ভিত্তিক প্রস্তুতি")
-    doc.multiBuild(story)
+    doc.build(story)
     print(f"Created {OUT} ({OUT.stat().st_size} bytes; {len(chapters)} student-facing chapters)")
 
 if __name__ == "__main__":
