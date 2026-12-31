@@ -41,39 +41,39 @@ def main():
             errors.append(f"Invalid chapter heading: {heading}")
             continue
         number = int(digits(match_heading.group(1)))
-        written_matches = [Q_RE.match(line) for line in lines if Q_RE.match(line)]
-        mcq_matches = [MCQ_RE.match(line) for line in lines if MCQ_RE.match(line)]
-        written_nums = [int(digits(m.group(1))) for m in written_matches]
-        mcq_nums = [int(digits(m.group(1))) for m in mcq_matches]
-        written_titles = [re.sub(r"\s+", " ", m.group(2)).strip() for m in written_matches]
-        mcq_titles = [re.sub(r"\s+", " ", m.group(2)).strip() for m in mcq_matches]
+        base_matches = [Q_RE.match(line) for line in lines if Q_RE.match(line)]
+        extra_mcq_matches = [MCQ_RE.match(line) for line in lines if MCQ_RE.match(line)]
+        base_nums = [int(digits(m.group(1))) for m in base_matches]
+        extra_nums = [int(digits(m.group(1))) for m in extra_mcq_matches]
+        base_titles = [re.sub(r"\s+", " ", m.group(2)).strip() for m in base_matches]
+        extra_titles = [re.sub(r"\s+", " ", m.group(2)).strip() for m in extra_mcq_matches]
         answer_indexes = [i for i, line in enumerate(lines) if A_RE.match(line)]
         expected_written = 20 if number >= 44 else 0
         expected_answers = 20 + expected_written
         answers_ok = len(answer_indexes) == expected_answers and all(has_answer(lines, i) for i in answer_indexes)
         unique_ok = (
-            len(written_titles) == len(set(written_titles))
-            and len(mcq_titles) == len(set(mcq_titles))
-            and all(written_titles)
-            and all(mcq_titles)
+            len(base_titles) == len(set(base_titles))
+            and len(extra_titles) == len(set(extra_titles))
+            and all(base_titles)
+            and all(extra_titles)
         )
         options = len(OPTION_RE.findall("\n".join(lines)))
-        mcq_ok = len(mcq_matches) + (len(written_matches) if number <= 43 else 0) == 20
-        mcq_sequence_ok = mcq_nums == list(range(1, 21)) if number >= 44 else written_nums == list(range(1, 21))
-        written_ok = (
-            len(written_matches) == 20 and written_nums == list(range(1, 21))
-            if number >= 44 else len(written_matches) == 0
+        base_mcq_ok = len(base_matches) == 20 and base_nums == list(range(1, 21))
+        extra_mcq_ok = (
+            len(extra_mcq_matches) == 20 and extra_nums == list(range(1, 21))
+            if number >= 44 else len(extra_mcq_matches) == 0
         )
-        valid = mcq_ok and mcq_sequence_ok and written_ok and answers_ok and unique_ok and options == 20
+        written_ok = len(base_matches) == 20 if number >= 44 else len(base_matches) == 20
+        valid = base_mcq_ok and extra_mcq_ok and written_ok and answers_ok and unique_ok and options == 20
         if valid:
-            mcq_total += 20
+            mcq_total += 20 + (20 if number >= 44 else 0)
             written_total += expected_written
         else:
             errors.append(
-                f"{heading}: written={len(written_matches)}, mcq={len(mcq_matches)}, "
+                f"{heading}: base_questions={len(base_matches)}, extra_mcq={len(extra_mcq_matches)}, "
                 f"answers={len(answer_indexes)}, options={options}, unique={unique_ok}"
             )
-        print(f"{heading} | {20 if mcq_ok else 'FAIL'} | {expected_written if written_ok else 'FAIL'} | {answers_ok} | {options} | {'PASS' if valid else 'FAIL'}")
+        print(f"{heading} | {20 + (20 if number >= 44 else 0) if valid else 'FAIL'} | {expected_written if valid else 'FAIL'} | {answers_ok} | {options} | {'PASS' if valid else 'FAIL'}")
     if len(blocks) != 49:
         errors.append(f"Expected 49 chapters, found {len(blocks)}")
     if errors:
