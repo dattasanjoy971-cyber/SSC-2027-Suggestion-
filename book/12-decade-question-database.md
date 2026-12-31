@@ -910,3 +910,19 @@
 **সীমাবদ্ধতা:** রসায়ন ও জীববিজ্ঞানে ২৫ MCQ-এর প্রথম ১০টি করে দৃশ্যমান; English 2nd-এ ৩৫টি written item-এর প্রথম ৫টির task type দেখা গেছে। পূর্ণ প্রশ্নপত্র ও মূল scan এখনো বাকি।
 
 **Deduplication safeguard:** `record_id` is the unique occurrence key. The `canonical_question_id` and `duplicate_group_id` fields remain blank until full question stems can be compared. A unique row ID must never be mistaken for proof that a question is unique. No distinct-canonical total is published yet.
+
+
+## ১৫. ২০২৫ সালের নতুন উদ্ধারকৃত PDF উৎস (৩১ ডিসেম্বর ২০২৬)
+
+নিচের PDF-গুলো সংগ্রহ ও খোলা হয়েছে। এগুলো প্রকাশক/শিক্ষা-আর্কাইভের secondary compilation; মূল শিক্ষা বোর্ডের scan নয়। তাই প্রশ্নের item-level transcription, board/year locator, duplicate check, answer verification এবং primary scan corroboration না হওয়া পর্যন্ত এগুলোকে পূর্ণ ডেটাবেজের verified occurrence হিসেবে গণনা করা হয়নি।
+
+- Physics: [Chancellor Publications — 2025 Board Questions & Solutions (52 pages)](https://chancellorpb.com/wp-content/uploads/2025/07/12.-Physics-Board-Que.-Solution-2025-PDFCP.pdf)
+- Chemistry: [Chancellor Publications — 2025 Board Questions & Solutions (60 pages)](https://chancellorpb.com/wp-content/uploads/2025/07/13.-Chemistry-Board-Que.-Solution-2025-PDFCP.pdf)
+- Biology: [Chancellor Publications — 2025 Board Questions & Solutions (48 pages)](https://chancellorpb.com/wp-content/uploads/2025/07/14.-Biology-Board.-Que.-Solution-2025-PDFCP.pdf)
+- English 1st: [RS Academy — 2025 Board Questions & Solutions (28 pages)](https://rsacademybd.com/wp-content/uploads/2026/01/02-1.-SSC-English-Board-Questions-1st-Papers-1.pdf). এতে ঢাকা, রাজশাহী, কুমিল্লা, যশোর, চট্টগ্রাম, সিলেট, বরিশাল, দিনাজপুর ও ময়মনসিংহ বোর্ডের অংশ দৃশ্যমান।
+- General Mathematics: [RS Academy — 2025 Board Questions & Solutions (69 pages)](https://rsacademybd.com/wp-content/uploads/2026/01/03.-Math-Board-Question-Solution.pdf)
+- Combined collection: [RS Academy — 2025 Combined Board Question Solutions (134 pages)](https://rsacademybd.com/wp-content/uploads/2026/01/01.-SSC-B.-Q.-Somadhan-2025-QR-1.pdf)
+
+**ডেটাবেজ পরিবর্তন:** নতুন ছয়টি উৎস source-register-এ যোগ হয়েছে। English 1st-এর ৯টি বোর্ডের source availability board-year coverage-এ যোগ হয়েছে; প্রতিটি সারিতে transcribed ও answer-verified সংখ্যা এখনো ০। আগের ৯২টি ledger occurrence অপরিবর্তিত—এগুলো এখনো ২০২৫ সালের আংশিক নমুনা, দশ বছরের পূর্ণ ডেটাবেজ নয়।
+
+বিস্তারিত সংগ্রহ লগ: research/2025-source-recovery-log.md। পরবর্তী ধাপে PDF-গুলোর প্রতিটি পৃষ্ঠা থেকে বোর্ড, প্রশ্ন নম্বর, বিভাগ, অধ্যায় ও প্রশ্নের ধরন আলাদা করে ledger-এ তুলতে হবে। উৎসের পৃষ্ঠা পাওয়া মানেই প্রশ্ন ডেটাবেজে অন্তর্ভুক্ত হয়েছে—এমন নয়।
