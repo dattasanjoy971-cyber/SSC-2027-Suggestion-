@@ -729,3 +729,182 @@
 - যাচাই: B; উত্তর: pending; সিলেবাস: review
 
 **সীমাবদ্ধতা:** বাংলা ১মে ৮টি MCQ ও ২টি CQ উপ-প্রশ্ন; English 1st-এ ৭টি MCQ দৃশ্যমান। বাংলা ১ম পৃষ্ঠায় ৩০ MCQ/৫৯ CQ এবং English 1st পৃষ্ঠায় ৭ MCQ/২৬ CQ দেখানো হলেও বাকি CQ/MCQ পূর্ণাঙ্গভাবে অডিট হয়নি।
+
+## ১১. ২০২৫ ঢাকা রসায়ন, জীববিজ্ঞান ও English 2nd: দৃশ্যমান রেকর্ড
+
+### SSC25-DHK-CHEM-MCQ-01
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Chemistry Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 1 / MCQ
+- অধ্যায়/কাজের ধরন: পর্যায় সারণি / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 1 — https://sattacademy.com/board-exams/রসায়ন-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-CHEM-MCQ-02
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Chemistry Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 2 / MCQ
+- অধ্যায়/কাজের ধরন: রসায়ন ও শক্তি / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 2 — https://sattacademy.com/board-exams/রসায়ন-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-CHEM-MCQ-03
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Chemistry Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 3 / MCQ
+- অধ্যায়/কাজের ধরন: রাসায়নিক বন্ধন / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 3 — https://sattacademy.com/board-exams/রসায়ন-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-CHEM-MCQ-04
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Chemistry Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 4 / MCQ
+- অধ্যায়/কাজের ধরন: পর্যায় সারণি / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 4 — https://sattacademy.com/board-exams/রসায়ন-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-CHEM-MCQ-05
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Chemistry Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 5 / MCQ
+- অধ্যায়/কাজের ধরন: এসিড-ক্ষারক সমতা / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 5 — https://sattacademy.com/board-exams/রসায়ন-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-CHEM-MCQ-06
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Chemistry Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 6 / MCQ
+- অধ্যায়/কাজের ধরন: মোলের ধারণা ও রাসায়নিক গণনা / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 6 — https://sattacademy.com/board-exams/রসায়ন-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-CHEM-MCQ-07
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Chemistry Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 7 / MCQ
+- অধ্যায়/কাজের ধরন: রাসায়নিক বিক্রিয়া / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 7 — https://sattacademy.com/board-exams/রসায়ন-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-CHEM-MCQ-08
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Chemistry Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 8 / MCQ
+- অধ্যায়/কাজের ধরন: রসায়ন ও শক্তি / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 8 — https://sattacademy.com/board-exams/রসায়ন-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-CHEM-MCQ-09
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Chemistry Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 9 / MCQ
+- অধ্যায়/কাজের ধরন: এসিড-ক্ষারক সমতা / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 9 — https://sattacademy.com/board-exams/রসায়ন-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-CHEM-MCQ-10
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Chemistry Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 10 / MCQ
+- অধ্যায়/কাজের ধরন: খনিজ সম্পদ: জীবাশ্ম / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 10 — https://sattacademy.com/board-exams/রসায়ন-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BIO-MCQ-01
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Biology Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 1 / MCQ
+- অধ্যায়/কাজের ধরন: জীবনীশক্তি / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 1 — https://sattacademy.com/board-exams/জীববিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BIO-MCQ-02
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Biology Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 2 / MCQ
+- অধ্যায়/কাজের ধরন: জীবের পরিবেশ / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 2 — https://sattacademy.com/board-exams/জীববিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BIO-MCQ-03
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Biology Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 3 / MCQ
+- অধ্যায়/কাজের ধরন: রেচন প্রক্রিয়া / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 3 — https://sattacademy.com/board-exams/জীববিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BIO-MCQ-04
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Biology Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 4 / MCQ
+- অধ্যায়/কাজের ধরন: রেচন প্রক্রিয়া / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 4 — https://sattacademy.com/board-exams/জীববিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BIO-MCQ-05
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Biology Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 5 / MCQ
+- অধ্যায়/কাজের ধরন: দৃঢ়তা প্রদান ও চলন / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 5 — https://sattacademy.com/board-exams/জীববিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BIO-MCQ-06
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Biology Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 6 / MCQ
+- অধ্যায়/কাজের ধরন: সমন্বয় / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 6 — https://sattacademy.com/board-exams/জীববিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BIO-MCQ-07
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Biology Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 7 / MCQ
+- অধ্যায়/কাজের ধরন: জীবের প্রজনন / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 7 — https://sattacademy.com/board-exams/জীববিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BIO-MCQ-08
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Biology Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 8 / MCQ
+- অধ্যায়/কাজের ধরন: খাদ্য, পুষ্টি এবং পরিপাক / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 8 — https://sattacademy.com/board-exams/জীববিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BIO-MCQ-09
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Biology Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 9 / MCQ
+- অধ্যায়/কাজের ধরন: গ্যাসীয় বিনিময় / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 9 — https://sattacademy.com/board-exams/জীববিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-BIO-MCQ-10
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / Biology Theory
+- বিভাগ/প্রশ্ন নম্বর/ধরন: MCQ / 10 / MCQ
+- অধ্যায়/কাজের ধরন: খাদ্য, পুষ্টি এবং পরিপাক / —
+- উৎস-লোকেটর: Satt Academy, page 1, item 10 — https://sattacademy.com/board-exams/জীববিজ্ঞান-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-ENG2-CQ-01
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / English 2nd
+- বিভাগ/প্রশ্ন নম্বর/ধরন: CQ / 1 / grammar
+- অধ্যায়/কাজের ধরন: Grammar and Composition / Gap filling with clues
+- উৎস-লোকেটর: Satt Academy, written item 1 — https://sattacademy.com/board-exams/english-2nd-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/written
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-ENG2-CQ-02
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / English 2nd
+- বিভাগ/প্রশ্ন নম্বর/ধরন: CQ / 2 / grammar
+- অধ্যায়/কাজের ধরন: Grammar and Composition / Gap filling with suitable words
+- উৎস-লোকেটর: Satt Academy, written item 2 — https://sattacademy.com/board-exams/english-2nd-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/written
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-ENG2-CQ-03
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / English 2nd
+- বিভাগ/প্রশ্ন নম্বর/ধরন: CQ / 3 / grammar
+- অধ্যায়/কাজের ধরন: Grammar and Composition / Making sentences from columns
+- উৎস-লোকেটর: Satt Academy, written item 3 — https://sattacademy.com/board-exams/english-2nd-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/written
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-ENG2-CQ-04
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / English 2nd
+- বিভাগ/প্রশ্ন নম্বর/ধরন: CQ / 4 / grammar
+- অধ্যায়/কাজের ধরন: Grammar and Composition / Right form of verbs
+- উৎস-লোকেটর: Satt Academy, written item 4 — https://sattacademy.com/board-exams/english-2nd-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/written
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+### SSC25-DHK-ENG2-CQ-05
+- সাল/বোর্ড/পত্র: 2025 / Dhaka / English 2nd
+- বিভাগ/প্রশ্ন নম্বর/ধরন: CQ / 5 / grammar
+- অধ্যায়/কাজের ধরন: Grammar and Composition / Narration
+- উৎস-লোকেটর: Satt Academy, written item 5 — https://sattacademy.com/board-exams/english-2nd-paper-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/written
+- যাচাই: B; উত্তর: pending; সিলেবাস: review
+
+**সীমাবদ্ধতা:** রসায়ন ও জীববিজ্ঞানে ২৫ MCQ-এর প্রথম ১০টি করে দৃশ্যমান; English 2nd-এ ৩৫টি written item-এর প্রথম ৫টির task type দেখা গেছে। পূর্ণ প্রশ্নপত্র ও মূল scan এখনো বাকি।
