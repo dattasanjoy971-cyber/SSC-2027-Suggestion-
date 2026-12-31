@@ -282,103 +282,6 @@ The spider became a symbol of perseverance for him.
 
 ---
 
-## Progress and verification
-
-- Completing-story models drafted: 10 of 20.
-- Dialogue models drafted: 10 of 20.
-- Each model includes a complete practice answer; independent language review remains pending.
-- The prompts are practice topics, not verified predictions or a substitute for analysis of the complete board-question archive.
-
-### Model 06 — The Lion and the Mouse
-
-**Question:** Complete the story and give it a suitable title.
-
-Once a lion was sleeping in a forest. A little mouse was playing nearby. By chance, it ran over the lion's body and woke him up.
-
-**Model answer — A Little Friend Can Be a Great Help**
-
-The lion caught the mouse with his huge paw. The frightened mouse begged for mercy and promised to help the lion one day if he was allowed to go free. The lion laughed at the idea that such a tiny creature could help him. However, he felt generous and released the mouse.
-
-A few days later, the lion was caught in a hunter's net. He roared loudly and struggled to escape, but the ropes held him tightly. The little mouse heard the roar and hurried to the spot. It recognised the lion and began to gnaw the ropes with its sharp teeth.
-
-After some time, the net broke and the lion became free. He thanked the mouse and realised that even a small creature could be useful in a difficult moment.
-
-**Moral:** Kindness is never wasted; even the weak can help the strong.
-
-### Model 07 — Unity Is Strength
-
-**Question:** Complete the story and give it a suitable title.
-
-There lived an old farmer in a village. He had several sons who often quarrelled with one another. The farmer was worried about their behaviour.
-
-**Model answer — Unity Is Strength**
-
-The farmer tried many times to make his sons understand the value of unity, but they did not listen. One day, he called them and asked them to bring a bundle of sticks. He gave the bundle to his eldest son and told him to break it.
-
-The son tried hard but could not break the bundle. The other sons also tried, but none of them succeeded. Then the farmer untied the bundle and gave each son a single stick. They broke the sticks easily.
-
-The farmer explained that the sticks were strong when they remained together but weak when separated. In the same way, the brothers would be strong if they supported one another. They understood the lesson and promised to stop quarrelling.
-
-From that day, they lived and worked together peacefully.
-
-**Moral:** Unity is strength.
-
-### Model 08 — An Honest Woodcutter
-
-**Question:** Complete the story and give it a suitable title.
-
-Once there lived a poor woodcutter near a forest. Every day he went to the forest, cut wood and sold it in the market. One day, while cutting a tree beside a river, his axe slipped from his hand and fell into the water.
-
-**Model answer — Honesty Brings Its Own Reward**
-
-The woodcutter became very sad because the axe was his only tool for earning a living. He sat beside the river and began to cry. Suddenly, a mysterious figure appeared and asked why he was weeping.
-
-After hearing the story, the figure dived into the river and returned with a golden axe. The woodcutter said that it was not his. The figure tried again and brought a silver axe, but the woodcutter refused that one too.
-
-At last, the figure brought an iron axe. The woodcutter happily recognised it as his own. Pleased with his honesty, the figure gave him all three axes as a reward.
-
-The woodcutter returned home joyfully, grateful that he had not told a lie.
-
-**Moral:** Honesty is always rewarded.
-
-### Model 09 — King Midas and the Golden Touch
-
-**Question:** Complete the story and give it a suitable title.
-
-King Midas loved gold more than anything else. One day, he received a special gift: whatever he touched would turn into gold. At first, he was delighted.
-
-**Model answer — The Danger of Greed**
-
-Midas touched a chair, a table and several objects in his palace. They immediately turned into shining gold. He thought he had become the happiest king in the world.
-
-Soon, however, he became hungry. When food was brought to him, it turned into gold as soon as he touched it. He tried to drink water, but that too became useless metal. His happiness quickly changed into fear and regret.
-
-The greatest shock came when his beloved daughter ran to him. As he embraced her, she turned into a golden statue. Midas cried bitterly and understood that his greed had destroyed the things he valued most.
-
-He begged for the gift to be taken away. After learning his lesson, he valued love and ordinary human needs more than riches.
-
-**Moral:** Greed brings misery.
-
-### Model 10 — Look Before You Leap
-
-**Question:** Complete the story and give it a suitable title.
-
-One day, a fox was walking through a forest. It saw a well and looked inside. The water seemed cool and inviting, and the fox became curious.
-
-**Model answer — Look Before You Leap**
-
-The fox leaned too far over the edge and suddenly fell into the well. It tried to jump out, but the walls were too high and slippery. After struggling for some time, it realised that it was trapped.
-
-A goat came there to drink water. Seeing the fox inside, it asked whether the water was good. The fox, wanting to escape, praised the water and told the goat that it was delicious. Without thinking carefully, the goat jumped into the well.
-
-The clever fox immediately climbed onto the goat's back and leapt out of the well. The goat then understood that it had been tricked. It regretted jumping without considering how to get out.
-
-The incident taught the goat to think before taking a risk.
-
-**Moral:** Look before you leap.
-
----
-
 ### Model 06 — Preparation for the Coming Examination
 
 **Question:** Write a dialogue between you and your friend about preparation for the coming examination.
@@ -544,4 +447,12 @@ The incident taught the goat to think before taking a risk.
 **Shuvo:** Let us encourage our classmates to take part in regular physical activities.
 
 **You:** Certainly. A healthy mind and a healthy body support each other.
+
+## Progress and verification
+
+- Completing-story models drafted: 10 of 20.
+- Dialogue models drafted: 10 of 20.
+- Each model includes a complete practice answer; independent language review remains pending.
+- The prompts are practice topics, not verified predictions or a substitute for analysis of the complete board-question archive.
+
 
