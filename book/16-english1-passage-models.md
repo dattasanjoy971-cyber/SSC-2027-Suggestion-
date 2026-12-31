@@ -134,6 +134,220 @@ A community library supports education by offering people a place to read and le
 
 ---
 
+
+
+## Model Pair 02
+
+### A. Seen Passage Model 02 — “The Greed of the Mighty Rivers”
+
+*Textbook-based practice adaptation:* The following passage is a newly written paraphrase for comprehension practice, not a verbatim textbook extract.
+
+**Read the passage and answer questions 1 and 2.**
+
+Rivers are essential to the life and economy of Bangladesh. They carry water and fertile silt, support agriculture and provide routes for transport. Yet rivers are often treated as if their resources were unlimited. People occupy riverbanks, dump waste into the water and remove sand without proper control. Such activities weaken river systems and increase the risks of erosion and pollution. Powerful rivers also change their courses naturally, but human interference can make the damage more severe. Communities living beside rivers may lose homes, farmland and sources of income. Protecting rivers therefore requires planned development, responsible use of resources and cooperation among citizens and authorities. A river should be valued not merely as a source of profit but as a living part of the environment.
+
+#### Question 1. Choose the correct answer. (1×7=7)
+
+1. What does a river carry that helps agriculture?
+   - (a) Plastic  (b) Fertile silt  (c) Smoke  (d) Oil
+2. Which activity can pollute river water?
+   - (a) Planting trees  (b) Dumping waste  (c) Reading books  (d) Rainfall
+3. What may communities lose because of river erosion?
+   - (a) Homes and farmland  (b) Schools only  (c) Roads in every case  (d) Mountains
+4. According to the passage, rivers change their courses—
+   - (a) only because of people  (b) naturally as well as through human interference  (c) never  (d) only in winter
+5. What is needed to protect rivers?
+   - (a) Unplanned construction  (b) Responsible resource use  (c) More waste dumping  (d) Uncontrolled sand removal
+6. The word “essential” means—
+   - (a) unnecessary  (b) very important  (c) harmful  (d) temporary
+7. What is the central message of the passage?
+   - (a) Rivers should be exploited for quick profit.
+   - (b) River protection needs responsible action.
+   - (c) Agriculture does not need rivers.
+   - (d) River communities should leave the country.
+
+**Answer key:** 1(b), 2(b), 3(a), 4(b), 5(b), 6(b), 7(b).
+
+#### Question 2. Answer the following questions. (2×5=10)
+
+1. Mention two ways rivers support the people of Bangladesh.
+2. How do human activities harm river systems?
+3. Why can riverbank communities become vulnerable?
+4. How can human interference increase the effects of natural river changes?
+5. What attitude towards rivers does the writer encourage?
+
+**Model answers**
+
+1. Rivers support agriculture by carrying water and fertile silt. They also provide routes for transport and support the economy.
+2. Dumping waste pollutes river water, occupying riverbanks reduces natural space, and uncontrolled sand removal damages the river system.
+3. Erosion may destroy their homes and farmland and affect their income. Pollution can also harm their daily lives and livelihoods.
+4. Rivers naturally change their courses, but unplanned occupation, extraction and other harmful activities can weaken the river environment and make the resulting damage more severe.
+5. The writer encourages people to value rivers as living parts of the environment and to protect them through responsible use and cooperation.
+
+#### Question 3. Fill in the gaps with suitable words. (1×5=5)
+
+Rivers support (a) ______ by carrying water and fertile silt. They are also used for (b) ______. Dumping waste causes water (c) ______. River erosion may destroy homes and (d) ______. River protection needs public (e) ______.
+
+**Answers:** (a) agriculture, (b) transport, (c) pollution, (d) farmland, (e) cooperation.
+
+### B. Unseen Passage Model 02 — Urban Trees
+
+*Original unseen passage written for this practice model.*
+
+Trees make towns and cities healthier places to live. Their leaves absorb carbon dioxide and release oxygen, while their shade reduces the heat felt by pedestrians and buildings. Trees can also trap some dust and provide shelter for birds and insects. However, rapid construction often removes roadside trees and reduces green spaces. When this happens, neighbourhoods may become hotter and less pleasant. Planting trees is useful, but young trees need regular watering and protection until they become strong. Local authorities can select suitable native species, while residents can help care for them. Schools may organise tree-care programmes to teach students that environmental protection is a shared responsibility. A greener city is not created by planting trees for one day; it requires long-term planning and community care.
+
+#### Question 4. Complete the table with information from the passage. (1×5=5)
+
+| Aspect | Information |
+|---|---|
+| One gas absorbed by leaves | (a) ______ |
+| One benefit of tree shade | (b) ______ |
+| Animals that receive shelter | (c) ______ |
+| What young trees need | (d) ______ |
+| Who can help care for trees | (e) ______ |
+
+**Answers:**  
+(a) Carbon dioxide.  
+(b) It reduces heat for pedestrians and buildings.  
+(c) Birds and insects.  
+(d) Regular watering and protection.  
+(e) Residents and local authorities (schools can also organise care programmes).
+
+#### Question 5. Write a summary of the passage. (10)
+
+**Model summary:**  
+Urban trees improve city life by absorbing carbon dioxide, providing shade, trapping dust and sheltering wildlife. Construction can reduce green spaces and make neighbourhoods hotter. Planting trees alone is not enough; young trees need care and protection. Authorities, residents and schools should work together through long-term planning to maintain a greener and healthier city.
+
+#### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
+
+| Column A | Column B | Column C |
+|---|---|---|
+| (a) Trees | (i) provide | (p) the heat of streets. |
+| (b) Their shade | (ii) can reduce | (q) shelter for wildlife. |
+| (c) Young trees | (iii) need | (r) regular care. |
+| (d) Schools | (iv) may organise | (s) tree-care programmes. |
+| (e) A greener city | (v) requires | (t) long-term planning. |
+
+**Answers:** (a)-(i)-(q), (b)-(ii)-(p), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
+
+#### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
+
+(a) The students discussed how the schoolyard could become greener.  
+(b) Their teacher explained why young trees needed regular care.  
+(c) They selected a suitable place for planting.  
+(d) The school arranged a tree-planting day.  
+(e) Students planted several young trees.  
+(f) They formed groups to water and protect the plants.  
+(g) After some months, the trees began to grow well.  
+(h) The project taught everyone that caring for nature takes time.
+
+**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+
+## Model Pair 03
+
+### A. Seen Passage Model 03 — “Environmental Pollution”
+
+*Textbook-based practice adaptation:* This is an original exam-practice passage based on the prescribed lesson topic, not a verbatim extract.
+
+**Read the passage and answer questions 1 and 2.**
+
+Environmental pollution is a serious problem because it affects air, water and soil. Smoke from vehicles and factories adds harmful substances to the air. Untreated industrial waste and household rubbish can pollute rivers and other water sources. Excessive use of chemicals may also damage soil and threaten plants, animals and human health. Pollution is not caused by one group alone; it is linked to careless habits, weak waste management and a lack of public awareness. Individuals can help by avoiding unnecessary plastic, keeping surroundings clean and disposing of waste properly. Industries should treat harmful waste before releasing it, and authorities need to enforce environmental rules. Protecting the environment requires both personal responsibility and organised action.
+
+#### Question 1. Choose the correct answer. (1×7=7)
+
+1. Which of the following is affected by environmental pollution?
+   - (a) Air only  (b) Water only  (c) Soil only  (d) Air, water and soil
+2. Smoke from vehicles and factories mainly pollutes—
+   - (a) air  (b) underground minerals  (c) sunlight  (d) forests only
+3. What can pollute rivers?
+   - (a) Untreated industrial waste  (b) Clean rainwater  (c) Fresh air  (d) Sunlight
+4. Excessive chemicals may damage—
+   - (a) soil  (b) the moon  (c) stars  (d) sound
+5. Which action can individuals take?
+   - (a) Dump waste into rivers  (b) Dispose of waste properly  (c) Burn more plastic  (d) Ignore cleanliness
+6. The word “enforce” means—
+   - (a) cancel  (b) make people obey  (c) forget  (d) hide
+7. The passage suggests that pollution control requires—
+   - (a) only individual action  (b) only government action  (c) both personal and organised action  (d) no action
+
+**Answer key:** 1(d), 2(a), 3(a), 4(a), 5(b), 6(b), 7(c).
+
+#### Question 2. Answer the following questions. (2×5=10)
+
+1. Name the three environmental components mentioned in the passage.
+2. How do vehicles and factories contribute to air pollution?
+3. Why is untreated industrial waste dangerous?
+4. Mention two steps individuals can take to reduce pollution.
+5. What responsibilities do industries and authorities have?
+
+**Model answers**
+
+1. The three components are air, water and soil.
+2. Smoke from vehicles and factories releases harmful substances into the air and reduces air quality.
+3. Untreated industrial waste can contaminate rivers and other water sources, harming living organisms and human health.
+4. Individuals can avoid unnecessary plastic and dispose of waste properly. They can also keep their surroundings clean.
+5. Industries should treat harmful waste before releasing it, while authorities should enforce environmental rules and ensure proper management.
+
+#### Question 3. Fill in the gaps with suitable words. (1×5=5)
+
+Pollution affects air, water and (a) ______. Vehicle and factory smoke harms the (b) ______. Untreated industrial waste may pollute (c) ______. People should dispose of waste (d) ______. Pollution control needs personal and organised (e) ______.
+
+**Answers:** (a) soil, (b) air, (c) rivers, (d) properly, (e) action.
+
+### B. Unseen Passage Model 03 — Safe Drinking Water
+
+*Original unseen passage written for this practice model.*
+
+Safe drinking water is necessary for good health. Water that looks clear is not always free from harmful germs or chemicals. People should use a safe source and follow local public-health advice about treatment. Boiling water properly can kill many disease-causing microorganisms, while suitable filtration can remove some impurities; however, not every filter removes every chemical contaminant. Water should be stored in a clean, covered container, and people should avoid dipping dirty hands or cups into it. Communities can protect water sources by keeping latrines, waste and harmful chemicals away from wells and ponds. Schools can teach children simple hygiene habits. Ensuring safe water is therefore a shared task involving households, communities and public services.
+
+#### Question 4. Complete the table with information from the passage. (1×5=5)
+
+| Topic | Information |
+|---|---|
+| Why safe water is needed | (a) ______ |
+| What boiling can kill | (b) ______ |
+| How water should be stored | (c) ______ |
+| What should be kept away from water sources | (d) ______ |
+| One place where hygiene can be taught | (e) ______ |
+
+**Answers:**  
+(a) For good health.  
+(b) Many disease-causing microorganisms.  
+(c) In a clean, covered container.  
+(d) Latrines, waste and harmful chemicals.  
+(e) Schools.
+
+#### Question 5. Write a summary of the passage. (10)
+
+**Model summary:**  
+Safe drinking water protects health, but clear-looking water may still contain germs or chemicals. People should use safe sources, treat water appropriately and store it hygienically. Communities must protect wells and ponds from waste and harmful substances. Households, schools and public services all have roles in promoting safe-water practices.
+
+#### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
+
+| Column A | Column B | Column C |
+|---|---|---|
+| (a) Safe drinking water | (i) is necessary | (p) in a covered container. |
+| (b) Boiling | (ii) can kill | (q) for good health. |
+| (c) Water should be stored | (iii) helps protect | (r) many harmful microorganisms. |
+| (d) Communities | (iv) should protect | (s) local water sources. |
+| (e) Schools | (v) can teach | (t) hygiene habits. |
+
+**Answers:** (a)-(i)-(q), (b)-(ii)-(r), (c)-(iii)-(p), (d)-(iv)-(s), (e)-(v)-(t).
+
+#### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
+
+(a) A community noticed that several families were storing drinking water in open containers.  
+(b) A health worker visited the area and explained safe storage.  
+(c) The residents cleaned their water containers.  
+(d) They began keeping the containers covered.  
+(e) The school arranged a hygiene-awareness session.  
+(f) Children shared the new habits with their families.  
+(g) The community also agreed to keep waste away from the nearby pond.  
+(h) Gradually, safe-water practices became part of their daily routine.
+
+**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+
+
 ## Remaining model plan
 
 - Seen 02–20: choose prescribed prose passages from the current *English for Today* syllabus, ensuring balanced coverage across units and avoiding repetition of the same lesson in adjacent models.
