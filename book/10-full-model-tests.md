@@ -93,18 +93,29 @@
 **Full marks 100: Reading 70, Writing 30**
 
 ### Reading — 70
-Read the following original passage.
+
+**Part A: Seen passage — 22 marks**  
+Choose one passage from the prescribed 2027 English For Today textbook. The text itself is not reprinted here; answer from the exact lesson in your own book.
+
+1. MCQ (7×1=7): prepare seven items covering main idea, factual detail, vocabulary in context, reference word, cause/effect, inference and suitable title.  
+2. Short answers (5×2=10): answer five questions in complete but concise sentences, using evidence from the prescribed passage.  
+3. Gap filling (5×1=5): complete five gaps using accurate words/phrases from the seen text.  
+**Marking:** one mark per correct MCQ/gap; short answers are marked for relevant content and textual accuracy.
+
+**Part B: Unseen passage — 38 marks**  
+Read this original practice passage.
 
 **A village water project:** A village faced a shortage of safe drinking water during the dry season. A group of young volunteers surveyed the wells, discussed the problem with health workers and arranged a community meeting. The residents decided to repair a deep tube well and collect rainwater from the roofs of public buildings. The volunteers also prepared simple posters explaining how to keep stored water covered and clean. The project did not solve every water problem, but it reduced the distance many families had to walk and improved awareness about hygiene. The villagers agreed to maintain the facilities together.
 
-1. Choose the best answer (5×1=5): The main problem was (a) road damage (b) safe-water shortage (c) lack of schools (d) crop disease. **b**. The volunteers first (a) surveyed wells (b) left the village (c) sold water (d) built a road. **a**. Rainwater was collected from (a) fields (b) roofs (c) rivers (d) drains. **b**. Posters focused on (a) sports (b) water hygiene (c) transport (d) tourism. **b**. The project required (a) cooperation (b) secrecy (c) competition (d) punishment. **a**.
-2. Answer briefly (5×2=10): Why did the village face difficulty? What did volunteers inspect? Which two solutions were selected? How did posters help? Why was shared maintenance important?
-3. Fill in the gaps with suitable words (5×1=5): The village needed safe ____. Volunteers examined the ____. Rainwater was collected from public-building ____. Stored water should be kept ____ and clean. Residents agreed to ____ the facilities. **Key:** water; wells; roofs; covered; maintain.
-4. Information transfer (5): Complete: Problem—dry-season safe-water shortage; action 1—repair deep tube well; action 2—roof rainwater collection; awareness—safe storage; outcome—less walking and better hygiene awareness.
-5. Write a summary in about 50 words (10). **Key points:** shortage, survey, community decisions, well repair/rainwater, hygiene awareness, shared maintenance.
-6. Match the ideas (5): volunteers—survey; residents—decide; posters—explain; roofs—collect rain; maintenance—shared responsibility.
-7. Rearrange these sentences (8): (a) The villagers held a meeting. (b) They identified the water shortage. (c) They agreed on repairs and rainwater collection. (d) Volunteers surveyed the wells. **Order:** b, d, a, c. (Use these as a sequence exercise; add four more textbook-based sentence sets for full practice.)
-8. From your prescribed English For Today poems, answer any 5 of 8 short questions (10); from prescribed stories, answer any 5 of 8 (10). Prepare each poem/story with speaker/characters, setting, key event, theme and evidence. Questions must be drawn from the current prescribed units.
+4. Information transfer (5): Complete the table: Problem—dry-season safe-water shortage; action 1—repair deep tube well; action 2—roof rainwater collection; awareness—safe storage; outcome—less walking and better hygiene awareness.  
+5. Write a summary in about 50 words (10). **Key points:** shortage, survey, community decisions, well repair/rainwater, hygiene awareness, shared maintenance.  
+6. Match the ideas (5): volunteers—survey; residents—decide; posters—explain; roofs—collect rain; maintenance—shared responsibility.  
+7. Rearrange these eight sentences (8): (a) The villagers held a meeting. (b) They identified the water shortage. (c) They agreed on repairs and rainwater collection. (d) Volunteers surveyed the wells. (e) They prepared hygiene posters. (f) The residents repaired a deep tube well. (g) Families began collecting rainwater. (h) The community planned shared maintenance. **One logical order:** b, d, a, c, e, f, g, h.
+
+**Part C: Prescribed poems and stories — 20 marks**  
+8. From the prescribed English For Today poems, answer any 5 of 8 short questions (10); prepare each poem with speaker, situation, imagery, tone, theme and textual evidence.  
+9. From the prescribed English For Today stories, answer any 5 of 8 short questions (10); prepare each story with characters, setting, key events, conflict, theme and textual evidence.  
+The exact 8 poem and 8 story questions must be made from the current prescribed textbook edition, not from an older edition.
 
 ### Writing — 30
 1. Complete a story (15): “When Mina found a wallet on the school playground, she…” Write a coherent story with an appropriate ending.  
