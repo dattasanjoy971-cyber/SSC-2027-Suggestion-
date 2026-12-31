@@ -80,9 +80,9 @@ styles.add(ParagraphStyle(
 
 def inline(s):
     s = escape(s.strip())
-    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\\1</b>", s)
-    s = re.sub(r"(?<!\*)\*([^*]+?)\*(?!\*)", r"<i>\\1</i>", s)
-    s = re.sub(r"`(.+?)`", r"<font name='Book'>\\1</font>", s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+    s = re.sub(r"(?<!\*)\*([^*]+?)\*(?!\*)", r"<i>\1</i>", s)
+    s = re.sub(r"`(.+?)`", r"<font name='Book'>\1</font>", s)
     return s
 
 def parse_md(path):
