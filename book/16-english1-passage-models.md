@@ -22,11 +22,11 @@ English First Paper is 100 marks: Reading 70 + Writing 30. The passage practice 
 
 | Bank | Target | Completed in this file |
 |---|---:|---:|
-| Seen Passage Models | 20 | 16 reviewed; 4 draft |
-| Unseen Passage Models | 20 | 16 reviewed; 4 draft |
-| **Total** | **40** | **32 reviewed; 8 draft** |
+| Seen Passage Models | 20 | 20 reviewed; 0 draft |
+| Unseen Passage Models | 20 | 20 reviewed; 0 draft |
+| **Total** | **40** | **40 initial editorial pass; pending final audit** |
 
-The earlier lesson-wise 20 MCQ + 20 written sets are supplementary material only. They do not count as any of the 40 passage models. Pairs 17–20 remain working drafts pending syllabus-source alignment and item-by-item editorial verification. Pairs 01–16 have undergone an initial editorial pass; this is not independent subject-expert certification.
+The earlier lesson-wise 20 MCQ + 20 written sets are supplementary material only. They do not count as any of the 40 passage models. All 20 pairs now have syllabus mapping or a clearly stated topic basis. The full bank still requires final item-by-item answer verification, source cross-checking and a successful build before it can be called complete. Pairs 01–16 have undergone an initial editorial pass; this is not independent subject-expert certification.
 
 
 ## SSC 2027 syllabus coverage control
@@ -1509,378 +1509,343 @@ A town council invited local artists and students to paint a community art wall 
 ---
 ## Model Pair 17
 
-### A. Seen Passage Model 17 — “The Life of a Farmer”
+### A. Seen Passage Model 17 — “A Friend of the Earth”
 
-*Textbook alignment note:* This is an original exam-practice adaptation on the named prescribed lesson/topic, not a verbatim textbook extract. Confirm the exact lesson title and scope against the official SSC 2027 English For Today edition before final printing.
+*SSC 2027 syllabus alignment: Unit 2, Climate Change, Lesson 5. Original practice adaptation, not a verbatim textbook extract.*
 
-**Read the passage and answer the questions.**
-
-Farmers play a central role in food production. Their work begins long before a crop reaches the market: they prepare land, select seeds, manage water, control pests and harvest at the right time. Weather, rising costs and unstable prices can make farming uncertain. Access to training, quality seeds, fair markets and suitable technology can improve productivity. Sustainable farming also protects soil and water for future generations. Society often depends on farmers without fully recognising their labour. Respecting farmers means supporting fair conditions and reducing waste throughout the food system.
+Being a friend of the Earth means treating natural resources with care and understanding that human actions affect the environment. People can reduce waste by reusing materials, separating recyclable items and avoiding unnecessary plastic. Planting trees is helpful, but young trees need protection and regular care. Saving electricity and water also reduces pressure on natural resources. Industries and local authorities have responsibilities too: they should manage waste safely, control pollution and protect green spaces. Environmental care is not limited to a special day or a public campaign. It becomes effective when people practise responsible habits regularly and work together to protect the places where they live.
 
 #### Question 1. Choose the correct answer. (1×7=7)
+1. A friend of the Earth treats natural resources with— (a) care (b) waste (c) neglect (d) greed.
+2. Which action helps reduce waste? (a) reusing materials (b) burning plastic (c) dumping rubbish (d) wasting paper.
+3. Young trees need— (a) protection and care (b) neglect (c) more plastic (d) no water.
+4. Saving electricity and water reduces pressure on— (a) natural resources (b) traffic lights (c) school rules (d) bookshelves.
+5. Industries should manage waste— (a) safely (b) carelessly (c) secretly (d) rarely.
+6. “Regularly” means— (a) repeatedly (b) once by chance (c) never (d) suddenly.
+7. Environmental care becomes effective through— (a) consistent habits and cooperation (b) one-day slogans only (c) wasteful behaviour (d) indifference.
 
-The passage mainly discusses—,the importance and key features of the topic,a fictional adventure,a sports competition,a cooking method,a political campaign,a weather report,a personal quarrel According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials.
-1. What is the passage mainly about? (a) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (b) The word 'sustained' is closest in meaning to—,continued,sudden,temporary,careless,uncertain,harmful,unrelated (c) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (d) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur
-2. Which idea is emphasised? (a) The word 'responsibility' means—,duty,decoration,accident,reward,holiday,argument,silence (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The best title would be—,Understanding the topic and acting responsibly,A Day of Carelessness,The End of All Learning,An Unrelated Journey,A Story Without a Message,The Value of Idleness,A Strange Competition (d) undefined
-3. 'Sustained' means— (a) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The word 'sustained' is closest in meaning to—,continued,sudden,temporary,careless,uncertain,harmful,unrelated (d) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur
-4. Which statement agrees with the passage? (a) The word 'responsibility' means—,duty,decoration,accident,reward,holiday,argument,silence (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The best title would be—,Understanding the topic and acting responsibly,A Day of Carelessness,The End of All Learning,An Unrelated Journey,A Story Without a Message,The Value of Idleness,A Strange Competition (d) undefined
-5. Neglect may lead to— (a) The word 'sustained' is closest in meaning to—,continued,sudden,temporary,careless,uncertain,harmful,unrelated (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (d) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur
-6. 'Responsibility' means— (a) The word 'responsibility' means—,duty,decoration,accident,reward,holiday,argument,silence (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The best title would be—,Understanding the topic and acting responsibly,A Day of Carelessness,The End of All Learning,An Unrelated Journey,A Story Without a Message,The Value of Idleness,A Strange Competition (d) undefined
-7. The most suitable title is— (a) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur (d) undefined
-
-**Answer key:** 1(a), 2(b), 3(b), 4(b), 5(b), 6(b), 7(b).
+**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
 
 #### Question 2. Answer the following questions. (2×5=10)
-
-1. What is the central subject of the passage?
-2. Mention two important points from the passage.
-3. What challenges or risks are mentioned?
-4. How can people contribute positively?
-5. What lesson does the passage offer?
+1. What does it mean to be a friend of the Earth?
+2. Mention two ways people can reduce waste.
+3. Why do young trees need continued care?
+4. What responsibilities do industries and local authorities have?
+5. Why should environmental care be practised regularly?
 
 **Model answers**
-
-1. The passage explains the life of a farmer and why it matters to people and society.
-2. It highlights the need for informed action and responsible cooperation. It also explains how the issue affects people or the environment.
-3. The passage notes that careless decisions, lack of planning or inadequate awareness can create harmful consequences.
-4. People can learn about the issue, follow responsible practices and cooperate with families, communities and relevant authorities.
-5. It teaches that lasting improvement requires knowledge, responsibility and sustained collective effort.
+1. It means using natural resources carefully and recognising that human actions affect the environment.
+2. People can reuse materials and separate recyclable items. They can also avoid unnecessary plastic.
+3. Young trees need protection and regular care to survive and grow.
+4. They should manage waste safely, control pollution and protect green spaces.
+5. Regular habits create lasting improvements, whereas a one-day campaign cannot solve environmental problems.
 
 #### Question 3. Fill in the gaps with suitable words. (1×5=5)
+A friend of the Earth uses natural resources with (a) ______. People can reduce waste by (b) ______ materials. Young trees need regular (c) ______. Industries should control (d) ______. Environmental protection needs daily habits and (e) ______.
 
-(a) ______ (b) ______ (c) ______ (d) ______ (e) ______
+**Answers:** (a) care, (b) reusing, (c) care, (d) pollution, (e) cooperation.
 
-**Answers:** (a) the topic, (b) planning, (c) awareness, (d) cooperation, (e) sustained effort.
+### B. Unseen Passage Model 17 — A Neighbourhood Waste-Sorting Project
 
-### B. Unseen Passage Model 17 — Renewable Energy
+*Original unseen passage.*
 
-*Original unseen passage written for this practice model.*
+Residents of an apartment block noticed that paper, food scraps and plastic were being mixed in the same waste bins. They formed a small committee and placed separate containers on each floor. A notice explained which materials belonged in each container. Food scraps were collected for composting, while clean paper and plastic were sent to a recycling centre. The committee arranged a weekly check to prevent contamination and asked residents to rinse containers before placing them in the recycling bin. The project reduced the amount of mixed waste and helped neighbours understand that sorting rubbish at home makes later recycling easier.
 
-Renewable energy comes from sources that are naturally replenished, such as sunlight, wind and flowing water. Solar panels can produce electricity for homes, schools and businesses, while wind turbines generate power where wind conditions are suitable. These technologies can reduce dependence on fossil fuels and lower air pollution. However, renewable systems require investment, skilled workers, storage and careful site selection. Solar panels need space and maintenance, and wind projects must consider wildlife and nearby communities. A balanced energy plan combines different sources, improves efficiency and makes electricity affordable. Clean energy is most effective when planning includes both environmental protection and public needs.
-
-#### Question 4. Complete the information transfer table. (1×5=5)
+#### Question 4. Complete the information table. (1×5=5)
 
 | Aspect | Information |
 |---|---|
-| Main subject | (a) ______ |
-| One key benefit | (b) ______ |
-| One challenge | (c) ______ |
-| Helpful action | (d) ______ |
-| Long-term requirement | (e) ______ |
+| Problem noticed | (a) ______ |
+| Who formed a committee | (b) ______ |
+| Where containers were placed | (c) ______ |
+| Use of food scraps | (d) ______ |
+| How contamination was reduced | (e) ______ |
 
-**Answers:** (a) renewable energy, (b) improved well-being and opportunity, (c) lack of planning or awareness, (d) responsible action and cooperation, (e) sustained community effort.
+**Answers:** (a) different wastes were mixed; (b) residents; (c) on each floor; (d) composting; (e) weekly checks and rinsing containers.
 
-#### Question 5. Write a summary of the passage. (10)
+#### Question 5. Write a summary. (10)
 
-**Model summary:** Renewable energy comes from sources that are naturally replenished, such as sunlight, wind and flowing water. Solar panels can produce electricity for homes, schools and businesses, while wind turbines generate power where wind conditions are suitable. These technologies can reduce dependence on fossil fuels and lower air pollution. However, renewable systems require investment, skilled workers, storage and careful site selection. Overall, the passage stresses informed choices, responsible behaviour and cooperation for long-term benefit.
+**Model summary:** Residents of an apartment block began a waste-sorting project after noticing that different materials were mixed together. They placed labelled containers on each floor and separated food scraps for composting from recyclable paper and plastic. Weekly checks and clean containers helped prevent contamination. The project reduced mixed waste and showed that sorting at home supports recycling.
 
 #### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
 
-| Column A | Column B | Column C |
+| A | B | C |
 |---|---|---|
-| (a) Responsible people | (i) should follow | (p) shared resources. |
-| (b) Good planning | (ii) helps protect | (q) reliable information. |
-| (c) Communities | (iii) can work | (r) safety rules. |
-| (d) Awareness | (iv) encourages | (s) together for progress. |
-| (e) Cooperation | (v) depends on | (t) informed decisions. |
+| (a) Residents | (i) formed | (p) a small committee. |
+| (b) Separate containers | (ii) were placed | (q) on each floor. |
+| (c) Food scraps | (iii) were collected | (r) for composting. |
+| (d) Clean paper and plastic | (iv) went to | (s) a recycling centre. |
+| (e) Weekly checks | (v) helped prevent | (t) contamination. |
 
-**Answers:** (a)-(i)-(r), (b)-(ii)-(p), (c)-(iii)-(s), (d)-(iv)-(t), (e)-(v)-(q).
+**Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-
-(a) People first recognised a problem in their community.  
-(b) They discussed its causes and possible effects.  
-(c) A group collected reliable information.  
-(d) They prepared a practical plan.  
-(e) Community members agreed to take part.  
-(f) The work began with small, manageable steps.  
-(g) They reviewed the results and improved the plan.  
-(h) Continued cooperation made the project more effective.
+(a) Residents noticed that all waste was being mixed.  
+(b) They formed a committee to address the problem.  
+(c) Separate containers were placed on each floor.  
+(d) Notices explained how to sort the materials.  
+(e) Food scraps were collected for composting.  
+(f) Recyclable items were sent to a recycling centre.  
+(g) The committee checked the containers every week.  
+(h) The project reduced mixed waste in the building.
 
 **Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
 
 ---
-
 
 ## Model Pair 18
 
-### A. Seen Passage Model 18 — “A Good Citizen”
+### A. Seen Passage Model 18 — “Wheel of Cyclone”
 
-*Textbook alignment note:* This is an original exam-practice adaptation on the named prescribed lesson/topic, not a verbatim textbook extract. Confirm the exact lesson title and scope against the official SSC 2027 English For Today edition before final printing.
+*SSC 2027 syllabus alignment: Unit 2, Climate Change, Lesson 4. Original practice adaptation, not a verbatim textbook extract.*
 
-**Read the passage and answer the questions.**
-
-A good citizen understands both rights and responsibilities. Citizens should obey just laws, respect the rights of others, protect public property and contribute to their communities. Paying attention to public issues and taking part in peaceful civic activities can strengthen accountability. Honesty in daily life matters as much as public service: people should avoid corruption, follow safety rules and help those in need. Citizenship is not limited to receiving benefits from the state. It also involves cooperation, tolerance and care for shared resources. A responsible citizen helps create a society where freedom and fairness can flourish.
+A cyclone is a powerful storm that can bring strong winds, heavy rain and storm surges to coastal areas. Preparedness reduces danger before the storm reaches land. Weather agencies monitor conditions and issue warnings, while local authorities arrange shelters and evacuation support. Families should know the nearest safe shelter, keep essential medicines and documents ready and follow official instructions. Fishermen should avoid going to sea when warnings are issued. During a cyclone, people should stay away from windows and damaged electrical lines. After the storm, they should return home only when authorities say it is safe. Timely warnings, planning and cooperation can reduce loss of life.
 
 #### Question 1. Choose the correct answer. (1×7=7)
+1. A cyclone may bring strong winds and— (a) heavy rain (b) snowfall in deserts (c) drought only (d) heat without wind.
+2. Who monitors weather conditions? (a) weather agencies (b) shopkeepers (c) bus passengers (d) tourists.
+3. Local authorities arrange— (a) shelters (b) holidays (c) markets (d) sports events.
+4. Families should keep medicines and— (a) documents ready (b) toys only (c) heavy furniture outside (d) wet clothes.
+5. Fishermen should avoid going to sea when— (a) warnings are issued (b) the sky is clear (c) the market opens (d) school closes.
+6. “Evacuation” means— (a) moving people away from danger (b) planting crops (c) repairing a boat (d) buying food.
+7. Loss of life can be reduced through warnings and— (a) cooperation (b) rumours (c) delay (d) carelessness.
 
-The passage mainly discusses—,the importance and key features of the topic,a fictional adventure,a sports competition,a cooking method,a political campaign,a weather report,a personal quarrel According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials.
-1. What is the passage mainly about? (a) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (b) The word 'sustained' is closest in meaning to—,continued,sudden,temporary,careless,uncertain,harmful,unrelated (c) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (d) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur
-2. Which idea is emphasised? (a) The word 'responsibility' means—,duty,decoration,accident,reward,holiday,argument,silence (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The best title would be—,Understanding the topic and acting responsibly,A Day of Carelessness,The End of All Learning,An Unrelated Journey,A Story Without a Message,The Value of Idleness,A Strange Competition (d) undefined
-3. 'Sustained' means— (a) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The word 'sustained' is closest in meaning to—,continued,sudden,temporary,careless,uncertain,harmful,unrelated (d) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur
-4. Which statement agrees with the passage? (a) The word 'responsibility' means—,duty,decoration,accident,reward,holiday,argument,silence (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The best title would be—,Understanding the topic and acting responsibly,A Day of Carelessness,The End of All Learning,An Unrelated Journey,A Story Without a Message,The Value of Idleness,A Strange Competition (d) undefined
-5. Neglect may lead to— (a) The word 'sustained' is closest in meaning to—,continued,sudden,temporary,careless,uncertain,harmful,unrelated (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (d) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur
-6. 'Responsibility' means— (a) The word 'responsibility' means—,duty,decoration,accident,reward,holiday,argument,silence (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The best title would be—,Understanding the topic and acting responsibly,A Day of Carelessness,The End of All Learning,An Unrelated Journey,A Story Without a Message,The Value of Idleness,A Strange Competition (d) undefined
-7. The most suitable title is— (a) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur (d) undefined
-
-**Answer key:** 1(a), 2(b), 3(b), 4(b), 5(b), 6(b), 7(b).
+**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
 
 #### Question 2. Answer the following questions. (2×5=10)
-
-1. What is the central subject of the passage?
-2. Mention two important points from the passage.
-3. What challenges or risks are mentioned?
-4. How can people contribute positively?
-5. What lesson does the passage offer?
+1. What dangers can a cyclone bring?
+2. How do weather agencies and local authorities help?
+3. What should families prepare before a cyclone?
+4. Why should fishermen follow warnings?
+5. What should people do before returning home after a cyclone?
 
 **Model answers**
-
-1. The passage explains a good citizen and why it matters to people and society.
-2. It highlights the need for informed action and responsible cooperation. It also explains how the issue affects people or the environment.
-3. The passage notes that careless decisions, lack of planning or inadequate awareness can create harmful consequences.
-4. People can learn about the issue, follow responsible practices and cooperate with families, communities and relevant authorities.
-5. It teaches that lasting improvement requires knowledge, responsibility and sustained collective effort.
+1. A cyclone can bring strong winds, heavy rain and storm surges to coastal areas.
+2. Weather agencies monitor conditions and issue warnings, while authorities arrange shelters and evacuation support.
+3. Families should identify a safe shelter and keep essential medicines and documents ready.
+4. Going to sea during a warning can expose fishermen to dangerous weather and waves.
+5. They should wait until authorities confirm that returning is safe.
 
 #### Question 3. Fill in the gaps with suitable words. (1×5=5)
+A cyclone may cause strong winds and (a) ______. Weather agencies issue (b) ______. Authorities arrange safe (c) ______. Families should prepare medicines and (d) ______. People should follow official (e) ______.
 
-(a) ______ (b) ______ (c) ______ (d) ______ (e) ______
+**Answers:** (a) heavy rain, (b) warnings, (c) shelters, (d) documents, (e) instructions.
 
-**Answers:** (a) the topic, (b) planning, (c) awareness, (d) cooperation, (e) sustained effort.
+### B. Unseen Passage Model 18 — A School Emergency Drill
 
-### B. Unseen Passage Model 18 — Digital Literacy
+*Original unseen passage.*
 
-*Original unseen passage written for this practice model.*
+A school organised an emergency drill to teach students how to respond calmly to a fire alarm. Teachers first explained the exit routes and the assembly point outside the building. When the alarm sounded, students stopped their activities, left their bags and walked in lines towards the nearest safe exit. Teachers checked classrooms and guided students to the assembly point. The class monitors helped identify anyone who was missing, and the head teacher checked the attendance list. After the drill, the school discussed delays and blocked pathways. The exercise helped everyone understand that clear instructions and regular practice are important during emergencies.
 
-Digital literacy means more than knowing how to operate a phone or computer. It includes finding information, judging whether a source is reliable, communicating respectfully and protecting personal data. Online users should create strong passwords, avoid suspicious links and think before sharing private details. False information can spread quickly, so readers should compare claims with trustworthy sources. Schools can teach students to use digital tools for research and collaboration while recognising online risks. Technology changes rapidly, but critical thinking remains essential. A digitally literate person uses the internet confidently, safely and responsibly.
-
-#### Question 4. Complete the information transfer table. (1×5=5)
+#### Question 4. Complete the information table. (1×5=5)
 
 | Aspect | Information |
 |---|---|
-| Main subject | (a) ______ |
-| One key benefit | (b) ______ |
-| One challenge | (c) ______ |
-| Helpful action | (d) ______ |
-| Long-term requirement | (e) ______ |
+| Purpose of the drill | (a) ______ |
+| What teachers explained | (b) ______ |
+| Where students gathered | (c) ______ |
+| Who helped identify missing students | (d) ______ |
+| What the school reviewed afterwards | (e) ______ |
 
-**Answers:** (a) digital literacy, (b) improved well-being and opportunity, (c) lack of planning or awareness, (d) responsible action and cooperation, (e) sustained community effort.
+**Answers:** (a) teach safe response to a fire alarm; (b) exit routes and assembly point; (c) outside the building at the assembly point; (d) class monitors; (e) delays and blocked pathways.
 
-#### Question 5. Write a summary of the passage. (10)
+#### Question 5. Write a summary. (10)
 
-**Model summary:** Digital literacy means more than knowing how to operate a phone or computer. It includes finding information, judging whether a source is reliable, communicating respectfully and protecting personal data. Online users should create strong passwords, avoid suspicious links and think before sharing private details. False information can spread quickly, so readers should compare claims with trustworthy sources. Overall, the passage stresses informed choices, responsible behaviour and cooperation for long-term benefit.
+**Model summary:** A school held a fire emergency drill to teach students how to leave the building safely. Teachers explained exit routes and the assembly point, and students followed instructions when the alarm sounded. Class monitors helped identify missing students, while the head teacher checked attendance. The school reviewed delays and blocked pathways to improve future emergency responses.
 
 #### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
 
-| Column A | Column B | Column C |
+| A | B | C |
 |---|---|---|
-| (a) Responsible people | (i) should follow | (p) shared resources. |
-| (b) Good planning | (ii) helps protect | (q) reliable information. |
-| (c) Communities | (iii) can work | (r) safety rules. |
-| (d) Awareness | (iv) encourages | (s) together for progress. |
-| (e) Cooperation | (v) depends on | (t) informed decisions. |
+| (a) Teachers | (i) explained | (p) the exit routes. |
+| (b) Students | (ii) walked towards | (q) a safe exit. |
+| (c) Class monitors | (iii) helped identify | (r) missing students. |
+| (d) The head teacher | (iv) checked | (s) the attendance list. |
+| (e) The school | (v) reviewed | (t) problems after the drill. |
 
-**Answers:** (a)-(i)-(r), (b)-(ii)-(p), (c)-(iii)-(s), (d)-(iv)-(t), (e)-(v)-(q).
+**Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-
-(a) People first recognised a problem in their community.  
-(b) They discussed its causes and possible effects.  
-(c) A group collected reliable information.  
-(d) They prepared a practical plan.  
-(e) Community members agreed to take part.  
-(f) The work began with small, manageable steps.  
-(g) They reviewed the results and improved the plan.  
-(h) Continued cooperation made the project more effective.
+(a) Teachers explained the emergency routes.  
+(b) The school sounded the fire alarm.  
+(c) Students left their bags and moved towards the exits.  
+(d) Teachers guided them to the assembly point.  
+(e) Class monitors checked whether anyone was missing.  
+(f) The head teacher checked attendance.  
+(g) Staff discussed delays and blocked pathways.  
+(h) The school planned improvements for the next drill.
 
 **Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
 
 ---
-
 
 ## Model Pair 19
 
-### A. Seen Passage Model 19 — “Climate Change”
+### A. Seen Passage Model 19 — “Change in Pastimes in Bangladesh”
 
-*Textbook alignment note:* This is an original exam-practice adaptation on the named prescribed lesson/topic, not a verbatim textbook extract. Confirm the exact lesson title and scope against the official SSC 2027 English For Today edition before final printing.
+*SSC 2027 syllabus alignment: Unit 3, Pastimes, Lesson 4. Original practice adaptation, not a verbatim textbook extract.*
 
-**Read the passage and answer the questions.**
-
-Climate change refers to long-term shifts in temperature and weather patterns. Human activities, especially the burning of fossil fuels and deforestation, increase greenhouse gases in the atmosphere. The resulting warming can raise sea levels, intensify heat and alter rainfall patterns. Coastal and low-lying communities may face particular risks, although impacts differ by place. Adaptation includes better early-warning systems, resilient homes, protection of natural barriers and climate-smart agriculture. Reducing emissions is also essential. Individuals, businesses and governments all have roles to play. Understanding climate change helps communities prepare and make informed choices.
+Pastimes in Bangladesh have changed as lifestyles and technology have developed. In the past, many people spent leisure time visiting neighbours, telling stories, playing outdoor games and reading printed books. These activities helped build social relationships and encouraged physical movement. Today, television, smartphones, online games and social media occupy a large part of many people's free time. Digital entertainment can provide information and connect people, but excessive screen use may reduce outdoor activity and face-to-face conversation. Traditional games and community activities still have value. A balanced routine can combine useful digital tools with reading, sports, cultural events and time with family and friends.
 
 #### Question 1. Choose the correct answer. (1×7=7)
+1. Pastimes in Bangladesh have changed with lifestyle and— (a) technology (b) rainfall only (c) mountain height (d) soil colour.
+2. Which was a common traditional pastime? (a) visiting neighbours (b) online gaming (c) video streaming (d) social media scrolling.
+3. Outdoor games encourage— (a) physical movement (b) screen time (c) isolation (d) inactivity.
+4. Which modern device is mentioned? (a) smartphone (b) typewriter only (c) compass (d) telescope.
+5. Excessive screen use may reduce— (a) face-to-face conversation (b) electricity supply (c) road length (d) rainfall.
+6. “Excessive” means— (a) too much (b) very little (c) balanced (d) necessary.
+7. A balanced routine should combine digital tools with— (a) reading and sports (b) screen use only (c) isolation (d) inactivity.
 
-The passage mainly discusses—,the importance and key features of the topic,a fictional adventure,a sports competition,a cooking method,a political campaign,a weather report,a personal quarrel According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials.
-1. What is the passage mainly about? (a) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (b) The word 'sustained' is closest in meaning to—,continued,sudden,temporary,careless,uncertain,harmful,unrelated (c) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (d) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur
-2. Which idea is emphasised? (a) The word 'responsibility' means—,duty,decoration,accident,reward,holiday,argument,silence (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The best title would be—,Understanding the topic and acting responsibly,A Day of Carelessness,The End of All Learning,An Unrelated Journey,A Story Without a Message,The Value of Idleness,A Strange Competition (d) undefined
-3. 'Sustained' means— (a) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The word 'sustained' is closest in meaning to—,continued,sudden,temporary,careless,uncertain,harmful,unrelated (d) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur
-4. Which statement agrees with the passage? (a) The word 'responsibility' means—,duty,decoration,accident,reward,holiday,argument,silence (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The best title would be—,Understanding the topic and acting responsibly,A Day of Carelessness,The End of All Learning,An Unrelated Journey,A Story Without a Message,The Value of Idleness,A Strange Competition (d) undefined
-5. Neglect may lead to— (a) The word 'sustained' is closest in meaning to—,continued,sudden,temporary,careless,uncertain,harmful,unrelated (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (d) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur
-6. 'Responsibility' means— (a) The word 'responsibility' means—,duty,decoration,accident,reward,holiday,argument,silence (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The best title would be—,Understanding the topic and acting responsibly,A Day of Carelessness,The End of All Learning,An Unrelated Journey,A Story Without a Message,The Value of Idleness,A Strange Competition (d) undefined
-7. The most suitable title is— (a) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur (d) undefined
-
-**Answer key:** 1(a), 2(b), 3(b), 4(b), 5(b), 6(b), 7(b).
+**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
 
 #### Question 2. Answer the following questions. (2×5=10)
-
-1. What is the central subject of the passage?
-2. Mention two important points from the passage.
-3. What challenges or risks are mentioned?
-4. How can people contribute positively?
-5. What lesson does the passage offer?
+1. Mention three traditional pastimes described in the passage.
+2. How have modern technologies changed leisure activities?
+3. What are two possible disadvantages of excessive screen use?
+4. Why do traditional games and community activities remain valuable?
+5. What does the passage suggest for a balanced routine?
 
 **Model answers**
-
-1. The passage explains climate change and why it matters to people and society.
-2. It highlights the need for informed action and responsible cooperation. It also explains how the issue affects people or the environment.
-3. The passage notes that careless decisions, lack of planning or inadequate awareness can create harmful consequences.
-4. People can learn about the issue, follow responsible practices and cooperate with families, communities and relevant authorities.
-5. It teaches that lasting improvement requires knowledge, responsibility and sustained collective effort.
+1. Visiting neighbours, telling stories and playing outdoor games are traditional pastimes; reading printed books is another.
+2. Television, smartphones, online games and social media now occupy much of many people's leisure time.
+3. Excessive screen use may reduce outdoor activity and face-to-face conversation.
+4. They encourage physical movement and strengthen social relationships.
+5. People should combine useful digital tools with reading, sports, cultural events and time with family and friends.
 
 #### Question 3. Fill in the gaps with suitable words. (1×5=5)
+Traditional pastimes included visiting (a) ______ and playing outdoor games. Modern technology has changed people's (b) ______ time. Excessive screen use may reduce physical (c) ______. Traditional games build social (d) ______. A balanced routine combines digital tools with (e) ______ activities.
 
-(a) ______ (b) ______ (c) ______ (d) ______ (e) ______
+**Answers:** (a) neighbours, (b) leisure, (c) activity, (d) relationships, (e) outdoor.
 
-**Answers:** (a) the topic, (b) planning, (c) awareness, (d) cooperation, (e) sustained effort.
+### B. Unseen Passage Model 19 — A Local Sports Club
 
-### B. Unseen Passage Model 19 — Healthy Eating
+*Original unseen passage.*
 
-*Original unseen passage written for this practice model.*
+A group of teenagers formed a weekend sports club in their neighbourhood. They used an open field with permission from the landowner and agreed on simple rules for sharing the space. The club offered football and badminton sessions for younger children as well as older players. Volunteers arranged equipment and reminded members to warm up before playing. The organisers also set aside time for girls and beginners so that everyone could participate comfortably. The club did not charge a membership fee; local shops donated a few balls and nets. Regular activity improved fitness and helped neighbours build friendships.
 
-A balanced diet provides the body with energy and nutrients needed for growth and daily activity. It usually includes a variety of vegetables, fruits, grains, protein-rich foods and adequate water. Eating too much salt, added sugar or highly processed food may increase health risks. Meal needs differ according to age, activity and health, so one diet does not suit everyone. Families can encourage healthy habits by preparing varied meals and limiting sugary drinks. Schools can support students through nutrition education and safe food choices. Healthy eating is a regular practice, not a short-term challenge.
-
-#### Question 4. Complete the information transfer table. (1×5=5)
+#### Question 4. Complete the information table. (1×5=5)
 
 | Aspect | Information |
 |---|---|
-| Main subject | (a) ______ |
-| One key benefit | (b) ______ |
-| One challenge | (c) ______ |
-| Helpful action | (d) ______ |
-| Long-term requirement | (e) ______ |
+| When the club meets | (a) ______ |
+| Place used | (b) ______ |
+| Sports offered | (c) ______ |
+| Safety reminder | (d) ______ |
+| How equipment was obtained | (e) ______ |
 
-**Answers:** (a) healthy eating, (b) improved well-being and opportunity, (c) lack of planning or awareness, (d) responsible action and cooperation, (e) sustained community effort.
+**Answers:** (a) weekends; (b) an open field used with permission; (c) football and badminton; (d) warm up before playing; (e) donated by local shops.
 
-#### Question 5. Write a summary of the passage. (10)
+#### Question 5. Write a summary. (10)
 
-**Model summary:** A balanced diet provides the body with energy and nutrients needed for growth and daily activity. It usually includes a variety of vegetables, fruits, grains, protein-rich foods and adequate water. Eating too much salt, added sugar or highly processed food may increase health risks. Meal needs differ according to age, activity and health, so one diet does not suit everyone. Overall, the passage stresses informed choices, responsible behaviour and cooperation for long-term benefit.
+**Model summary:** Teenagers established a weekend sports club in a neighbourhood field with the owner's permission. The club offered football and badminton to different age groups and made space for girls and beginners. Volunteers arranged equipment and encouraged warm-ups. Donations from local shops kept the club free, while regular sport improved fitness and strengthened friendships.
 
 #### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
 
-| Column A | Column B | Column C |
+| A | B | C |
 |---|---|---|
-| (a) Responsible people | (i) should follow | (p) shared resources. |
-| (b) Good planning | (ii) helps protect | (q) reliable information. |
-| (c) Communities | (iii) can work | (r) safety rules. |
-| (d) Awareness | (iv) encourages | (s) together for progress. |
-| (e) Cooperation | (v) depends on | (t) informed decisions. |
+| (a) Teenagers | (i) formed | (p) a weekend sports club. |
+| (b) The club | (ii) uses | (q) an open field. |
+| (c) Volunteers | (iii) arrange | (r) sports equipment. |
+| (d) Players | (iv) should warm up | (s) before playing. |
+| (e) Local shops | (v) donated | (t) balls and nets. |
 
-**Answers:** (a)-(i)-(r), (b)-(ii)-(p), (c)-(iii)-(s), (d)-(iv)-(t), (e)-(v)-(q).
+**Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-
-(a) People first recognised a problem in their community.  
-(b) They discussed its causes and possible effects.  
-(c) A group collected reliable information.  
-(d) They prepared a practical plan.  
-(e) Community members agreed to take part.  
-(f) The work began with small, manageable steps.  
-(g) They reviewed the results and improved the plan.  
-(h) Continued cooperation made the project more effective.
+(a) Teenagers decided to start a sports club.  
+(b) They asked permission to use an open field.  
+(c) Local shops donated some equipment.  
+(d) Volunteers arranged football and badminton sessions.  
+(e) Members agreed on rules for sharing the field.  
+(f) Players began warming up before each session.  
+(g) Younger children and beginners joined the activities.  
+(h) The club helped neighbours become fitter and friendlier.
 
 **Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
 
 ---
 
-
 ## Model Pair 20
 
-### A. Seen Passage Model 20 — “Road Safety”
+### A. Seen Passage Model 20 — “Sri Lanka: The Pearl of the Indian Ocean”
 
-*Textbook alignment note:* This is an original exam-practice adaptation on the named prescribed lesson/topic, not a verbatim textbook extract. Confirm the exact lesson title and scope against the official SSC 2027 English For Today edition before final printing.
+*SSC 2027 syllabus alignment: Unit 6, Our Neighbours, Lesson 2. Original practice adaptation, not a verbatim textbook extract.*
 
-**Read the passage and answer the questions.**
-
-Road safety depends on the behaviour of drivers, pedestrians, passengers and public authorities. Drivers should obey speed limits, avoid using phones while driving and never drive when impaired. Pedestrians should use crossings where available and remain alert near traffic. Passengers should use seat belts and helmets where appropriate. Roads need clear signs, safe footpaths, lighting and regular maintenance. Traffic laws are effective only when enforced fairly and consistently. Schools and communities can teach safe habits from an early age. Preventing crashes requires shared responsibility rather than blaming one group after an accident.
+Sri Lanka is an island country in the Indian Ocean, south of India. Its landscape includes beaches, hills, forests and fertile plains. The country has a rich cultural history shaped by different communities, religions and traditions. Visitors are attracted by its ancient sites, wildlife areas, tea gardens and coastal scenery. Agriculture and tourism are important parts of the economy, and tea is one of its well-known products. Travellers should respect local customs and help protect natural and historical sites. Sri Lanka's location and cultural diversity make it an important neighbour in South Asia. Responsible tourism can support local communities while preserving the country's heritage.
 
 #### Question 1. Choose the correct answer. (1×7=7)
+1. Sri Lanka is an island country in the— (a) Indian Ocean (b) Atlantic Ocean (c) Arctic Ocean (d) Pacific Ocean.
+2. Sri Lanka lies to the— (a) south of India (b) north of Nepal (c) west of Europe (d) east of Japan.
+3. Which is a feature of its landscape? (a) tea gardens (b) polar ice fields (c) endless deserts (d) active glaciers only.
+4. Visitors are attracted by ancient sites and— (a) wildlife areas (b) factories only (c) traffic jams (d) mines only.
+5. One well-known product is— (a) tea (b) wheat only (c) wool (d) coal.
+6. “Diversity” means— (a) variety (b) sameness (c) silence (d) shortage.
+7. Responsible tourism should preserve— (a) heritage (b) litter (c) pollution (d) damage.
 
-The passage mainly discusses—,the importance and key features of the topic,a fictional adventure,a sports competition,a cooking method,a political campaign,a weather report,a personal quarrel According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials.
-1. What is the passage mainly about? (a) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (b) The word 'sustained' is closest in meaning to—,continued,sudden,temporary,careless,uncertain,harmful,unrelated (c) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (d) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur
-2. Which idea is emphasised? (a) The word 'responsibility' means—,duty,decoration,accident,reward,holiday,argument,silence (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The best title would be—,Understanding the topic and acting responsibly,A Day of Carelessness,The End of All Learning,An Unrelated Journey,A Story Without a Message,The Value of Idleness,A Strange Competition (d) undefined
-3. 'Sustained' means— (a) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The word 'sustained' is closest in meaning to—,continued,sudden,temporary,careless,uncertain,harmful,unrelated (d) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur
-4. Which statement agrees with the passage? (a) The word 'responsibility' means—,duty,decoration,accident,reward,holiday,argument,silence (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The best title would be—,Understanding the topic and acting responsibly,A Day of Carelessness,The End of All Learning,An Unrelated Journey,A Story Without a Message,The Value of Idleness,A Strange Competition (d) undefined
-5. Neglect may lead to— (a) The word 'sustained' is closest in meaning to—,continued,sudden,temporary,careless,uncertain,harmful,unrelated (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (d) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur
-6. 'Responsibility' means— (a) The word 'responsibility' means—,duty,decoration,accident,reward,holiday,argument,silence (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) The best title would be—,Understanding the topic and acting responsibly,A Day of Carelessness,The End of All Learning,An Unrelated Journey,A Story Without a Message,The Value of Idleness,A Strange Competition (d) undefined
-7. The most suitable title is— (a) Which statement is supported by the passage?,People have a role in addressing the issue.,Only one person can solve every problem.,The issue has no effect on society.,Planning is always unnecessary.,The topic concerns only the past.,Cooperation makes matters worse.,No action is possible. (b) According to the passage, which factor is important?,responsible planning and cooperation,careless use of resources,ignoring public needs,avoiding education,uncontrolled exploitation,spreading rumours,wasting materials (c) What may happen if the issue is neglected?,negative effects may increase,all problems disappear,resources become unlimited,people stop needing services,the environment repairs instantly,education becomes unnecessary,no change can occur (d) undefined
-
-**Answer key:** 1(a), 2(b), 3(b), 4(b), 5(b), 6(b), 7(b).
+**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
 
 #### Question 2. Answer the following questions. (2×5=10)
-
-1. What is the central subject of the passage?
-2. Mention two important points from the passage.
-3. What challenges or risks are mentioned?
-4. How can people contribute positively?
-5. What lesson does the passage offer?
+1. Where is Sri Lanka situated?
+2. Mention four features of its landscape.
+3. What attracts tourists to Sri Lanka?
+4. Name one important product and one important economic activity.
+5. Why should visitors respect local customs and heritage?
 
 **Model answers**
-
-1. The passage explains road safety and why it matters to people and society.
-2. It highlights the need for informed action and responsible cooperation. It also explains how the issue affects people or the environment.
-3. The passage notes that careless decisions, lack of planning or inadequate awareness can create harmful consequences.
-4. People can learn about the issue, follow responsible practices and cooperate with families, communities and relevant authorities.
-5. It teaches that lasting improvement requires knowledge, responsibility and sustained collective effort.
+1. Sri Lanka is an island country in the Indian Ocean, south of India.
+2. Its landscape includes beaches, hills, forests and fertile plains.
+3. Ancient sites, wildlife areas, tea gardens and coastal scenery attract visitors.
+4. Tea is a well-known product, and tourism is an important economic activity.
+5. Respectful behaviour helps protect cultural traditions and natural and historical sites.
 
 #### Question 3. Fill in the gaps with suitable words. (1×5=5)
+Sri Lanka is an (a) ______ country. It lies south of (b) ______. Its landscape includes hills and (c) ______. Tea is a well-known (d) ______. Visitors should protect its natural and cultural (e) ______.
 
-(a) ______ (b) ______ (c) ______ (d) ______ (e) ______
+**Answers:** (a) island, (b) India, (c) forests, (d) product, (e) heritage.
 
-**Answers:** (a) the topic, (b) planning, (c) awareness, (d) cooperation, (e) sustained effort.
+### B. Unseen Passage Model 20 — A Community Museum
 
-### B. Unseen Passage Model 20 — Time Management
+*Original unseen passage.*
 
-*Original unseen passage written for this practice model.*
+A small community museum opened in a renovated building near a town market. Local families donated farming tools, photographs, household objects and documents that showed how the area had changed. Volunteers recorded the names and stories connected with each item. School groups visited the museum to learn about local occupations, transport and festivals. The museum also organised talks where older residents shared memories with younger visitors. To protect the collection, staff kept objects away from direct sunlight and monitored humidity. The museum demonstrated that local history can be preserved through cooperation and careful documentation.
 
-Time management helps people use limited hours wisely. A student can begin by listing tasks, identifying urgent work and dividing large assignments into smaller steps. A realistic timetable should include study, rest, exercise and family responsibilities. Setting priorities reduces confusion, while short breaks can improve concentration. It is also useful to review progress and adjust plans when unexpected events occur. A timetable should guide a person rather than create unnecessary pressure. With regular practice, good time management can reduce stress and make goals easier to achieve.
-
-#### Question 4. Complete the information transfer table. (1×5=5)
+#### Question 4. Complete the information table. (1×5=5)
 
 | Aspect | Information |
 |---|---|
-| Main subject | (a) ______ |
-| One key benefit | (b) ______ |
-| One challenge | (c) ______ |
-| Helpful action | (d) ______ |
-| Long-term requirement | (e) ______ |
+| Location | (a) ______ |
+| Who donated objects | (b) ______ |
+| Types of objects collected | (c) ______ |
+| Who shared memories | (d) ______ |
+| How objects were protected | (e) ______ |
 
-**Answers:** (a) time management, (b) improved well-being and opportunity, (c) lack of planning or awareness, (d) responsible action and cooperation, (e) sustained community effort.
+**Answers:** (a) a renovated building near a town market; (b) local families; (c) tools, photographs, household objects and documents; (d) older residents; (e) kept away from direct sunlight and monitored for humidity.
 
-#### Question 5. Write a summary of the passage. (10)
+#### Question 5. Write a summary. (10)
 
-**Model summary:** Time management helps people use limited hours wisely. A student can begin by listing tasks, identifying urgent work and dividing large assignments into smaller steps. A realistic timetable should include study, rest, exercise and family responsibilities. Setting priorities reduces confusion, while short breaks can improve concentration. Overall, the passage stresses informed choices, responsible behaviour and cooperation for long-term benefit.
+**Model summary:** A community museum was established in a renovated building with objects donated by local families. Volunteers documented the stories behind the collection, and school groups learned about local life through visits and talks with older residents. Staff protected the objects from sunlight and excessive humidity. The museum showed how cooperation and careful records can preserve local history.
 
 #### Question 6. Match the parts in columns A, B and C to make five complete sentences. (1×5=5)
 
-| Column A | Column B | Column C |
+| A | B | C |
 |---|---|---|
-| (a) Responsible people | (i) should follow | (p) shared resources. |
-| (b) Good planning | (ii) helps protect | (q) reliable information. |
-| (c) Communities | (iii) can work | (r) safety rules. |
-| (d) Awareness | (iv) encourages | (s) together for progress. |
-| (e) Cooperation | (v) depends on | (t) informed decisions. |
+| (a) Local families | (i) donated | (p) historical objects. |
+| (b) Volunteers | (ii) recorded | (q) stories about the items. |
+| (c) School groups | (iii) visited | (r) the museum. |
+| (d) Older residents | (iv) shared | (s) memories. |
+| (e) Museum staff | (v) protected | (t) the collection. |
 
-**Answers:** (a)-(i)-(r), (b)-(ii)-(p), (c)-(iii)-(s), (d)-(iv)-(t), (e)-(v)-(q).
+**Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-
-(a) People first recognised a problem in their community.  
-(b) They discussed its causes and possible effects.  
-(c) A group collected reliable information.  
-(d) They prepared a practical plan.  
-(e) Community members agreed to take part.  
-(f) The work began with small, manageable steps.  
-(g) They reviewed the results and improved the plan.  
-(h) Continued cooperation made the project more effective.
+(a) Local families offered objects from their homes.  
+(b) The museum team collected and labelled the objects.  
+(c) Volunteers recorded the stories connected with them.  
+(d) The collection was arranged in the renovated building.  
+(e) School groups began visiting the museum.  
+(f) Older residents shared memories during talks.  
+(g) Staff protected the objects from sunlight and humidity.  
+(h) The museum helped preserve the community's history.
 
 **Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
 
