@@ -929,5 +929,20 @@
 
 ### ২০২৫ English First Paper — নয় বোর্ডের PDF inventory
 
-RS Academy BD-এর ২৮ পৃষ্ঠার secondary compilation-এ ঢাকা, রাজশাহী, কুমিল্লা, যশোর, চট্টগ্রাম, সিলেট, বরিশাল, দিনাজপুর ও ময়মনসিংহ বোর্ডের অংশের PDF page range এবং দৃশ্যমান reading/writing theme আলাদা inventory-তে রাখা হয়েছে: `data/english1-2025-board-inventory.csv`। এটি ২০২৫ সালের syllabus-ভিত্তিক paper inventory; SSC 2027 pattern-এর সঙ্গে এক করে দেখা যাবে না। এই ধাপে প্রশ্নগুলো ledger-এ transcribe করা হয়নি, তাই নয়টি coverage row-তেই `questions_transcribed=0` বজায় আছে। Original board scan cross-check এবং item-level extraction বাকি।
+RS Academy BD-এর ২৮ পৃষ্ঠার secondary compilation-এ ঢাকা, রাজশাহী, কুমিল্লা, যশোর, চট্টগ্রাম, সিলেট, বরিশাল, দিনাজপুর ও ময়মনসিংহ বোর্ডের অংশের PDF page range এবং দৃশ্যমান reading/writing theme আলাদা inventory-তে রাখা হয়েছে: `data/english1-2025-board-inventory.csv`। এটি ২০২৫ সালের syllabus-ভিত্তিক paper inventory; SSC 2027 pattern-এর সঙ্গে এক করে দেখা যাবে না। এই ধাপে প্রশ্নগুলো ledger-এ transcribe করা হয়নি, তাই নয়টি coverage row-তেই `questions_transcribed=0` বজায় আছে।
+
+
+| বোর্ড | PDF পৃষ্ঠা | মুদ্রিত পৃষ্ঠা | Q1–2 Seen passage-এর বিষয় |
+|---|---:|---:|---|
+| ঢাকা | ১–৩ | ১৩৫–১৩৭ | মে দিবস ও শ্রমিকের ৮ ঘণ্টা কর্মদিবস |
+| রাজশাহী | ৪–৬ | ১৩৮–১৪০ | ষাট গম্বুজ মসজিদ ও খলিফাতাবাদ |
+| কুমিল্লা | ৭–৯ | ১৪১–১৪৩ | জলবায়ু পরিবর্তন ও গ্রিনহাউস গ্যাস |
+| যশোর | ১০–১২ | ১৪৪–১৪৬ | ষাট গম্বুজ মসজিদ ও বিশ্ব ঐতিহ্য |
+| চট্টগ্রাম | ১৩–১৫ | ১৪৭–১৪৯ | মাদার তেরেসা ও নির্মল হৃদয় |
+| সিলেট | ১৬–১৯ | ১৫০–১৫৩ | নবায়নযোগ্য ও অনবায়নযোগ্য শক্তি |
+| বরিশাল | ২০–২২ | ১৫৪–১৫৬ | গ্রিনহাউস গ্যাস, জীবাশ্ম জ্বালানি ও বন উজাড় |
+| দিনাজপুর | ২৩–২৫ | ১৫৭–১৫৯ | মে দিবস ও শ্রমিকের অধিকার |
+| ময়মনসিংহ | ২৬–২৮ | ১৬০–১৬২ | ঈদযাত্রা, শিকড় ও পরিচয় |
+
+ Original board scan cross-check এবং item-level extraction বাকি।
 
