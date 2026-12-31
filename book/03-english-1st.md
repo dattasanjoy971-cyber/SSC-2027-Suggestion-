@@ -367,4 +367,4 @@ English for Today/English 1st-এর MCQ ও CQ পৃষ্ঠা পাওয়�
 
 ## Separate textual-literature question bank progress
 
-The exam's poem and story questions are a separate 20-mark component (any 5 out of 8 from poems and any 5 out of 8 from stories; 2×5 each). A dedicated practice bank is being built in `17-english1-poem-story-models.md`. Its first 15 sets in each section are drafted: 15 poem sets + 15 story sets, containing 240 questions and 240 model answers. This is an intermediate milestone; the target is 20 sets in each section, and independent subject-specialist review is still pending.
+The exam's poem and story questions are a separate 20-mark component (any 5 out of 8 from poems and any 5 out of 8 from stories; 2×5 each). A dedicated practice bank is being built in `17-english1-poem-story-models.md`. All 20 sets in each section are drafted: 20 poem sets + 20 story sets, containing 320 questions and 320 model answers. Structural audit and second editorial verification are in progress; independent subject-specialist review is still pending.
