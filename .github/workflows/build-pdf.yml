@@ -32,13 +32,17 @@ jobs:
           cache: pip
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
+      - name: Generate UTF-8 Bengali HTML master
+        run: python scripts/build_html.py
       - name: Generate PDF
         run: python scripts/build_book.py
-      - name: Upload PDF artifact
+      - name: Upload HTML and PDF artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: SSC-2027-Suggestion-PDF
-          path: dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
+          name: SSC-2027-Suggestion-HTML-and-PDF
+          path: |
+            dist/SSC_2027_Suggestion_Sanjoy_Datta.html
+            dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
           if-no-files-found: error
           retention-days: 90
       - name: Commit generated PDF
@@ -49,11 +53,14 @@ jobs:
           # Preserve generated binary; retry if another content commit advances main during build.
           generated="$RUNNER_TEMP/SSC_2027_Suggestion_Sanjoy_Datta.pdf"
           cp dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf "$generated"
+          html_generated="$RUNNER_TEMP/SSC_2027_Suggestion_Sanjoy_Datta.html"
+          cp dist/SSC_2027_Suggestion_Sanjoy_Datta.html "$html_generated"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             git reset --hard origin/main
             cp "$generated" dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
-            git add dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf
+            cp "$html_generated" dist/SSC_2027_Suggestion_Sanjoy_Datta.html
+            git add dist/SSC_2027_Suggestion_Sanjoy_Datta.pdf dist/SSC_2027_Suggestion_Sanjoy_Datta.html
             if git diff --cached --quiet; then
               echo "PDF is already up to date"
               exit 0
