@@ -304,3 +304,28 @@ A clear aim gives direction to life. My aim is to become a teacher. A teacher he
 - [ ] Capitalisation, quotation marks, apostrophe and punctuation
 - [ ] 8 paragraph topics, 3 formal email/application formats, 5 short compositions
 - [ ] At least three timed 100-mark mock tests
+
+
+## 8. Second full model test — 100 marks
+**Part A: Grammar — 60 marks**
+1. Gap filling with clues — 10: use Set B, item 1.
+2. Substitution table — 5: use Set B, item 2.
+3. Right form of verbs — 10: use Set B, item 3.
+4. Changing sentences — 10: use Set B, item 4.
+5. Tag questions — 5: use Set B, item 5.
+6. Suffixes and prefixes — 5: use Set B, item 6.
+7. Prepositions — 5: use Set B, item 7.
+8. Connectors — 5: use Set B, item 8.
+9. Punctuation and capitalisation — 5: use Set B, item 9.
+
+**Part B: Writing — 40 marks**
+10. Paragraph (10): “Tree Plantation”.  
+11. Email/letter/application (10): Write an email to your cousin describing how you are preparing for the SSC examination.  
+12. Short composition (20): “Climate Change and Bangladesh”.
+
+**Suggested marking rubric**
+- Grammar: one mark for each correct answer; accept contextually correct alternatives in open cloze where appropriate.
+- Paragraph: relevance and development 4; organisation 2; grammar and vocabulary 3; spelling/punctuation 1.
+- Email/application: format 2; task completion 4; organisation 2; language accuracy 2.
+- Composition: content 8; organisation/coherence 4; grammar 4; vocabulary 2; spelling/punctuation 2.
+
