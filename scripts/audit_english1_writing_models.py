@@ -37,7 +37,7 @@ for n in range(1, 6):
     start = part_b.find(title.group(0))
     end = part_b.find("### Model", start + 10)
     block = part_b[start:end if end >= 0 else len(part_b)]
-    turns = re.findall(r"^\\*\\*[A-Z][A-Za-z ]+:\\*\\*", block, re.M)
+    turns = re.findall(r"^\*\*[A-Z][A-Za-z ]+:\*\*", block, re.M)
     if len(turns) < 10:
         errors.append(f"Dialogue Model {n:02d}: expected at least 10 speaking turns, found {len(turns)}")
 if "first five models in each section" not in text:
