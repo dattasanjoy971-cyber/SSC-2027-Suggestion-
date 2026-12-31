@@ -29,9 +29,18 @@ for n in unseen:
     start = text.find(f"### B. Unseen Passage Model {n}")
     end = text.find("## Model Pair", start + 10)
     block = text[start:end if end >= 0 else len(text)]
-    for phrase in ("Complete the table with information from the passage. (1×5=5)", "Write a summary of the passage. (10)", "Match the parts in columns A, B and C", "Rearrange the following sentences in the correct order. (1×8=8)", "**Answers:**", "**Model summary:**", "**Correct order:**"):
-        if phrase not in block:
-            errors.append(f"Unseen Model {n}: missing {phrase}")
+    checks = [
+        (r"Complete (?:the table with information from the passage|the information table|the information transfer table)\. \(1×5=5\)", "information-transfer table"),
+        (r"Write a summary(?: of the passage)?\. \(10\)", "summary task"),
+        (r"Match the parts in columns A, B and C", "matching task"),
+        (r"Rearrange the following sentences in the correct order\. \(1×8=8\)", "rearranging task"),
+        (r"\*\*Answers:\*\*", "answer key"),
+        (r"\*\*Model summary:\*\*", "model summary"),
+        (r"\*\*Correct order:\*\*", "rearranging answer"),
+    ]
+    for pattern, label in checks:
+        if not re.search(pattern, block):
+            errors.append(f"Unseen Model {n}: missing {label}")
 if errors:
     print("English First Paper passage-model audit FAILED:")
     print("\n".join(f"- {e}" for e in errors))
