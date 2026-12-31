@@ -24,6 +24,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Audit Biology question bank structure
         run: python scripts/audit_biology_bank.py
+      - name: Audit Bangla Second Paper question bank structure
+        run: python scripts/audit_bangla2_bank.py
       - name: Install Bengali fonts
         run: |
           sudo apt-get update
