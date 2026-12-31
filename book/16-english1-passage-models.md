@@ -550,7 +550,7 @@ Community radio can help people in coastal areas prepare for cyclones. Local pre
 
 **Answers:** (a)-(i)-(q), (b)-(ii)-(p), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
-#### Question 7. Rearrange the sentences. (1×8=8)
+#### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
 (a) Residents learned where the shelters were.  
 (b) A cyclone warning reached the radio station.  
 (c) Families prepared essential belongings.  
@@ -636,7 +636,7 @@ A school in a crowded town converted an unused rooftop into a garden. Before sta
 
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
-#### Question 7. Rearrange the sentences. (1×8=8)
+#### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
 (a) The school selected suitable plants.  
 (b) Students noticed an unused rooftop.  
 (c) They recorded changes in growth.  
@@ -722,7 +722,7 @@ A student noticed that rainwater flowing through a roadside drain often looked m
 
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
-#### Question 7. Rearrange the sentences. (1×8=8)
+#### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
 (a) She discussed the problem with her science teacher.  
 (b) She arranged the materials in layers.  
 (c) A student observed muddy water in a drain.  
@@ -808,7 +808,7 @@ Farmers in a village began saving seeds from healthy local crops. They dried the
 
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
-#### Question 7. Rearrange the sentences. (1×8=8)
+#### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
 (a) The seeds were placed in containers.  
 (b) Farmers selected healthy seeds from their crops.  
 (c) Farmers borrowed seeds before planting.  
