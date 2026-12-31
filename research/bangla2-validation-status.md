@@ -53,8 +53,8 @@ A chapter-index cross-check found that the NCTB Class 9–10 Bangla Grammar and 
 
 A separate student-facing file has therefore been started:
 - File: `book/15-bangla2-chapter-wise.md`
-- Chapters 1–44 now each contain 20 numbered questions and answers (880 questions and 880 answers total).
-- The remaining 5 textbook chapters are listed in the file's coverage table and are not yet complete.
+- All 49 chapters now each contain 20 drafted questions and answers (980 questions and 980 answers total).
+- All 49 chapter sections are drafted. Editorial verification, question quality review, exact syllabus mapping, answer completeness and mark-appropriate review remain in progress.
 - `scripts/audit_bangla2_49_chapters.py` checks every chapter already started for 20 sequential questions and 20 answer markers, and reports remaining chapters.
 - Both HTML and PDF build scripts now include the new chapter-wise file.
 
@@ -106,8 +106,13 @@ Textbook detail pages consulted for the first four chapters:
 - Chapter 42, Antonyms: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch42
 - Chapter 43, Word Pairs: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch43
 - Chapter 44, Paragraph Writing: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch44
+- Chapter 45, Summary and Gist: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch45
+- Chapter 46, Idea Elaboration: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch46
+- Chapter 47, Letters: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch47
+- Chapter 48, News Reports: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch48
+- Chapter 49, Essays: https://zntext.com/learn/nctb/c9-10/bangla-grammar/ch49
 
-**Updated completion status:** 44/49 textbook chapters have 20 questions and 20 answers. Do not call Bangla Second Paper chapter-wise complete until all 49 chapters are populated and reviewed.
+**Updated drafting status:** 49/49 textbook chapters have 20 question-and-answer items each (980 total). This is a drafting/count status, not a final editorial sign-off. Do not call Bangla Second Paper chapter-wise complete until all 49 chapters are populated and reviewed.
 
 ## AI-assisted editorial pass — 31 December 2026
 
