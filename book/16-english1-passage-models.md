@@ -1517,14 +1517,14 @@ Being a friend of the Earth means treating natural resources with care and under
 
 #### Question 1. Choose the correct answer. (1×7=7)
 1. A friend of the Earth treats natural resources with— (a) care (b) waste (c) neglect (d) greed.
-2. Which action helps reduce waste? (a) reusing materials (b) burning plastic (c) dumping rubbish (d) wasting paper.
-3. Young trees need— (a) protection and care (b) neglect (c) more plastic (d) no water.
-4. Saving electricity and water reduces pressure on— (a) natural resources (b) traffic lights (c) school rules (d) bookshelves.
+2. Which action helps reduce waste? (a) burning plastic (b) dumping rubbish (c) reusing materials (d) wasting paper.
+3. Young trees need— (a) neglect (b) protection and care (c) more plastic (d) no water.
+4. Saving electricity and water reduces pressure on— (a) traffic lights (b) school rules (c) bookshelves. (d) natural resources
 5. Industries should manage waste— (a) safely (b) carelessly (c) secretly (d) rarely.
-6. “Regularly” means— (a) repeatedly (b) once by chance (c) never (d) suddenly.
-7. Environmental care becomes effective through— (a) consistent habits and cooperation (b) one-day slogans only (c) wasteful behaviour (d) indifference.
+6. “Regularly” means— (a) once by chance (b) never (c) repeatedly (d) suddenly.
+7. Environmental care becomes effective through— (a) one-day slogans only (b) consistent habits and cooperation (c) wasteful behaviour (d) indifference.
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(a), 2(c), 3(b), 4(d), 5(a), 6(c), 7(b).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What does it mean to be a friend of the Earth?
@@ -1580,16 +1580,16 @@ Residents of an apartment block noticed that paper, food scraps and plastic were
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-(a) Residents noticed that all waste was being mixed.  
-(b) They formed a committee to address the problem.  
-(c) Separate containers were placed on each floor.  
-(d) Notices explained how to sort the materials.  
-(e) Food scraps were collected for composting.  
-(f) Recyclable items were sent to a recycling centre.  
-(g) The committee checked the containers every week.  
-(h) The project reduced mixed waste in the building.
+(a) Notices explained how to sort the materials.  
+(b) Residents noticed that all waste was being mixed.  
+(c) Recyclable items were sent to a recycling centre.  
+(d) Separate containers were placed on each floor.  
+(e) The project reduced mixed waste in the building.  
+(f) They formed a committee to address the problem.  
+(g) Food scraps were collected for composting.  
+(h) The committee checked the containers every week.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** b,f,d,a,g,c,h,e.
 
 ---
 
@@ -1602,15 +1602,15 @@ Residents of an apartment block noticed that paper, food scraps and plastic were
 A cyclone is a powerful storm that can bring strong winds, heavy rain and storm surges to coastal areas. Preparedness reduces danger before the storm reaches land. Weather agencies monitor conditions and issue warnings, while local authorities arrange shelters and evacuation support. Families should know the nearest safe shelter, keep essential medicines and documents ready and follow official instructions. Fishermen should avoid going to sea when warnings are issued. During a cyclone, people should stay away from windows and damaged electrical lines. After the storm, they should return home only when authorities say it is safe. Timely warnings, planning and cooperation can reduce loss of life.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. A cyclone may bring strong winds and— (a) heavy rain (b) snowfall in deserts (c) drought only (d) heat without wind.
-2. Who monitors weather conditions? (a) weather agencies (b) shopkeepers (c) bus passengers (d) tourists.
-3. Local authorities arrange— (a) shelters (b) holidays (c) markets (d) sports events.
+1. A cyclone may bring strong winds and— (a) snowfall in deserts (b) drought only (c) heat without wind. (d) heavy rain
+2. Who monitors weather conditions? (a) shopkeepers (b) weather agencies (c) bus passengers (d) tourists.
+3. Local authorities arrange— (a) holidays (b) markets (c) shelters (d) sports events.
 4. Families should keep medicines and— (a) documents ready (b) toys only (c) heavy furniture outside (d) wet clothes.
-5. Fishermen should avoid going to sea when— (a) warnings are issued (b) the sky is clear (c) the market opens (d) school closes.
-6. “Evacuation” means— (a) moving people away from danger (b) planting crops (c) repairing a boat (d) buying food.
-7. Loss of life can be reduced through warnings and— (a) cooperation (b) rumours (c) delay (d) carelessness.
+5. Fishermen should avoid going to sea when— (a) the sky is clear (b) the market opens (c) school closes. (d) warnings are issued
+6. “Evacuation” means— (a) planting crops (b) moving people away from danger (c) repairing a boat (d) buying food.
+7. Loss of life can be reduced through warnings and— (a) rumours (b) delay (c) cooperation (d) carelessness.
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(d), 2(b), 3(c), 4(a), 5(d), 6(b), 7(c).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What dangers can a cyclone bring?
@@ -1666,16 +1666,16 @@ A school organised an emergency drill to teach students how to respond calmly to
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-(a) Teachers explained the emergency routes.  
-(b) The school sounded the fire alarm.  
-(c) Students left their bags and moved towards the exits.  
-(d) Teachers guided them to the assembly point.  
-(e) Class monitors checked whether anyone was missing.  
+(a) The school sounded the fire alarm.  
+(b) Class monitors checked whether anyone was missing.  
+(c) Teachers explained the emergency routes.  
+(d) The school planned improvements for the next drill.  
+(e) Students left their bags and moved towards the exits.  
 (f) The head teacher checked attendance.  
-(g) Staff discussed delays and blocked pathways.  
-(h) The school planned improvements for the next drill.
+(g) Teachers guided them to the assembly point.  
+(h) Staff discussed delays and blocked pathways.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** c,a,e,g,b,f,h,d.
 
 ---
 
@@ -1688,15 +1688,15 @@ A school organised an emergency drill to teach students how to respond calmly to
 Pastimes in Bangladesh have changed as lifestyles and technology have developed. In the past, many people spent leisure time visiting neighbours, telling stories, playing outdoor games and reading printed books. These activities helped build social relationships and encouraged physical movement. Today, television, smartphones, online games and social media occupy a large part of many people's free time. Digital entertainment can provide information and connect people, but excessive screen use may reduce outdoor activity and face-to-face conversation. Traditional games and community activities still have value. A balanced routine can combine useful digital tools with reading, sports, cultural events and time with family and friends.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. Pastimes in Bangladesh have changed with lifestyle and— (a) technology (b) rainfall only (c) mountain height (d) soil colour.
-2. Which was a common traditional pastime? (a) visiting neighbours (b) online gaming (c) video streaming (d) social media scrolling.
+1. Pastimes in Bangladesh have changed with lifestyle and— (a) rainfall only (b) technology (c) mountain height (d) soil colour.
+2. Which was a common traditional pastime? (a) online gaming (b) video streaming (c) social media scrolling. (d) visiting neighbours
 3. Outdoor games encourage— (a) physical movement (b) screen time (c) isolation (d) inactivity.
-4. Which modern device is mentioned? (a) smartphone (b) typewriter only (c) compass (d) telescope.
-5. Excessive screen use may reduce— (a) face-to-face conversation (b) electricity supply (c) road length (d) rainfall.
-6. “Excessive” means— (a) too much (b) very little (c) balanced (d) necessary.
+4. Which modern device is mentioned? (a) typewriter only (b) compass (c) smartphone (d) telescope.
+5. Excessive screen use may reduce— (a) electricity supply (b) face-to-face conversation (c) road length (d) rainfall.
+6. “Excessive” means— (a) very little (b) balanced (c) necessary. (d) too much
 7. A balanced routine should combine digital tools with— (a) reading and sports (b) screen use only (c) isolation (d) inactivity.
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(b), 2(d), 3(a), 4(c), 5(b), 6(d), 7(a).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. Mention three traditional pastimes described in the passage.
@@ -1752,16 +1752,16 @@ A group of teenagers formed a weekend sports club in their neighbourhood. They u
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-(a) Teenagers decided to start a sports club.  
-(b) They asked permission to use an open field.  
-(c) Local shops donated some equipment.  
-(d) Volunteers arranged football and badminton sessions.  
-(e) Members agreed on rules for sharing the field.  
-(f) Players began warming up before each session.  
+(a) Local shops donated some equipment.  
+(b) Players began warming up before each session.  
+(c) Teenagers decided to start a sports club.  
+(d) The club helped neighbours become fitter and friendlier.  
+(e) Volunteers arranged football and badminton sessions.  
+(f) They asked permission to use an open field.  
 (g) Younger children and beginners joined the activities.  
-(h) The club helped neighbours become fitter and friendlier.
+(h) Members agreed on rules for sharing the field.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** c,f,a,e,h,b,g,d.
 
 ---
 
@@ -1774,15 +1774,15 @@ A group of teenagers formed a weekend sports club in their neighbourhood. They u
 Sri Lanka is an island country in the Indian Ocean, south of India. Its landscape includes beaches, hills, forests and fertile plains. The country has a rich cultural history shaped by different communities, religions and traditions. Visitors are attracted by its ancient sites, wildlife areas, tea gardens and coastal scenery. Agriculture and tourism are important parts of the economy, and tea is one of its well-known products. Travellers should respect local customs and help protect natural and historical sites. Sri Lanka's location and cultural diversity make it an important neighbour in South Asia. Responsible tourism can support local communities while preserving the country's heritage.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. Sri Lanka is an island country in the— (a) Indian Ocean (b) Atlantic Ocean (c) Arctic Ocean (d) Pacific Ocean.
+1. Sri Lanka is an island country in the— (a) Atlantic Ocean (b) Arctic Ocean (c) Indian Ocean (d) Pacific Ocean.
 2. Sri Lanka lies to the— (a) south of India (b) north of Nepal (c) west of Europe (d) east of Japan.
-3. Which is a feature of its landscape? (a) tea gardens (b) polar ice fields (c) endless deserts (d) active glaciers only.
-4. Visitors are attracted by ancient sites and— (a) wildlife areas (b) factories only (c) traffic jams (d) mines only.
-5. One well-known product is— (a) tea (b) wheat only (c) wool (d) coal.
+3. Which is a feature of its landscape? (a) polar ice fields (b) endless deserts (c) active glaciers only. (d) tea gardens
+4. Visitors are attracted by ancient sites and— (a) factories only (b) wildlife areas (c) traffic jams (d) mines only.
+5. One well-known product is— (a) wheat only (b) wool (c) tea (d) coal.
 6. “Diversity” means— (a) variety (b) sameness (c) silence (d) shortage.
-7. Responsible tourism should preserve— (a) heritage (b) litter (c) pollution (d) damage.
+7. Responsible tourism should preserve— (a) litter (b) pollution (c) damage. (d) heritage
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(c), 2(a), 3(d), 4(b), 5(c), 6(a), 7(d).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. Where is Sri Lanka situated?
@@ -1838,15 +1838,15 @@ A small community museum opened in a renovated building near a town market. Loca
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-(a) Local families offered objects from their homes.  
-(b) The museum team collected and labelled the objects.  
-(c) Volunteers recorded the stories connected with them.  
-(d) The collection was arranged in the renovated building.  
-(e) School groups began visiting the museum.  
-(f) Older residents shared memories during talks.  
-(g) Staff protected the objects from sunlight and humidity.  
-(h) The museum helped preserve the community's history.
+(a) School groups began visiting the museum.  
+(b) Volunteers recorded the stories connected with them.  
+(c) Local families offered objects from their homes.  
+(d) Staff protected the objects from sunlight and humidity.  
+(e) The museum team collected and labelled the objects.  
+(f) The museum helped preserve the community's history.  
+(g) The collection was arranged in the renovated building.  
+(h) Older residents shared memories during talks.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** c,e,b,g,a,h,d,f.
 
 ---
