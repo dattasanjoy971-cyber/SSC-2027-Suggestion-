@@ -58,7 +58,7 @@ Sonabhan lived with her only son, Ameen, in a village. Her husband had died, and
 5. Where was Moti buried?
    - (a) Near the river  (b) In the market  (c) Beside her husband's grave  (d) In the schoolyard
 6. The word “companion” means—
-   - (a) enemy  (b) companion/friend  (c) stranger  (d) customer
+   - (a) enemy  (b) friend  (c) stranger  (d) customer
 7. Which theme is most evident in the passage?
    - (a) Industrialisation  (b) Affection and loneliness  (c) Tourism  (d) Political rivalry
 
