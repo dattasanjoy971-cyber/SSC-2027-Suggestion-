@@ -13,6 +13,25 @@ This pass located and opened the following downloadable PDF sources. They are se
 | General Mathematics | RS Academy BD | [2025 Mathematics board questions and solutions](https://rsacademybd.com/wp-content/uploads/2026/01/03.-Math-Board-Question-Solution.pdf) | 69 pages; PDF retrieved; exact board/year inventory and item-level extraction remain. |
 | Combined subjects | RS Academy BD | [2025 combined board question and solution compilation](https://rsacademybd.com/wp-content/uploads/2026/01/01.-SSC-B.-Q.-Somadhan-2025-QR-1.pdf) | 134 pages; broad compilation retrieved. Do not assign question records until each page is inventoried by subject, board and year. |
 
+
+## English First Paper — nine-board PDF page inventory (new)
+
+The 28-page RS Academy BD compilation was opened and its board sections were located. The page-level inventory is stored in `data/english1-2025-board-inventory.csv`:
+
+| Board | PDF pages | Printed pages | Q1–2 reading theme |
+|---|---:|---:|---|
+| Dhaka | 1–3 | 135–137 | May Day and the eight-hour workday |
+| Rajshahi | 4–6 | 138–140 | Shat Gambuj Mosque / Khalifatabad |
+| Cumilla | 7–9 | 141–143 | Climate change / greenhouse gases |
+| Jessore | 10–12 | 144–146 | Shat Gambuj Mosque / World Heritage |
+| Chattogram | 13–15 | 147–149 | Mother Teresa / Nirmol Hriday |
+| Sylhet | 16–19 | 150–153 | Renewable and non-renewable energy |
+| Barishal | 20–22 | 154–156 | Greenhouse gases / fossil fuels / deforestation |
+| Dinajpur | 23–25 | 157–159 | May Day / workers' rights |
+| Mymensingh | 26–28 | 160–162 | Eid travel, family roots and identity |
+
+The inventory also records visible Q3 gap-fill themes, Q4–5 biographical/information passages, Q6 matching themes, Q7 rearranging-story themes and writing prompts where inspected. Cells marked “Not inventoried” are intentionally left unresolved. This is a page/topic inventory, **not** item-level question transcription; no rows were added to `data/question-ledger.csv`, and all nine coverage rows retain `questions_transcribed=0`. The compilation follows the **2025 syllabus**, not the SSC 2027 format, and remains secondary evidence pending original board-paper cross-check.
+
 ## What changed in the dataset
 
 - Added six source entries to `data/source-register.csv`.
