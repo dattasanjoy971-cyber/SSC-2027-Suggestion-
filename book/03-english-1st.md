@@ -45,7 +45,7 @@ The current Class 9–10 *English for Today* contents index lists 17 units and 7
 - [ ] Unit 16 — Graffiti: Graffiti
 - [ ] Unit 17 — Sample Question: The Nobel Prize; A Lesson in Priorities; A Dialogue: Bus or Train? (Model)
 
-**Question-bank target:** 20 complete practice questions with model answers for every prescribed prose/poem/story lesson, plus full coverage of the reading and writing task formats. Poems and stories must be kept distinct because the 2027 assessment asks text-based questions from both categories. Do not count a model sample dialogue as a prescribed story or poem.
+**Question-bank target:** 20 priority lessons are selected in `research/english1-priority-20.md`. Each selected lesson must contain two separate sets: 20 four-option MCQs with answers and explanations, plus 20 written questions with complete model answers. Target: 400 MCQs + 400 written questions. This is a priority practice set, not an official chapter-weighting or a claim that other prescribed lessons can be omitted from study. Poems and stories must be kept distinct because the 2027 assessment asks text-based questions from both categories. Do not count a model sample dialogue as a prescribed story or poem.
 
 **Sources consulted:** textbook lesson index: https://www.smartnctbenglishbook.com/class-9-10/ ; 2027 cohort school syllabus copy (Class Nine, 2025): https://www.mmodel.edu.bd/public/upload/syllabusDoc/9XXaU.pdf . The latter supports the stated reading/writing mark pattern, but is a school-issued annual plan rather than a board-issued subject-specific syllabus. The textbook index is a secondary index; lesson titles and scope must be checked against the NCTB book itself.
 
