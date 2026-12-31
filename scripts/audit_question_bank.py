@@ -9,6 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 BANK = ROOT / "book" / "14-chapter-wise-question-bank.md"
 LEDGER = ROOT / "data" / "question-ledger.csv"
 
+QUESTION_RE = re.compile(r"^\*\*প্রশ্ন\s+[০-৯0-9]+[.)]")
+
 def audit_bank():
     text = BANK.read_text(encoding="utf-8")
     subject = "(unassigned)"
@@ -26,7 +28,7 @@ def audit_bank():
                 counts.append((subject, chapter, n))
             chapter = line[4:].strip()
             n = 0
-        elif chapter is not None and re.match(r"^\d+[.)]\s+", line.strip()):
+        elif chapter is not None and QUESTION_RE.match(line.strip()):
             n += 1
     if chapter is not None:
         counts.append((subject, chapter, n))
@@ -44,18 +46,20 @@ def audit_ledger():
 def main():
     counts = audit_bank()
     rows, missing, pending_answers, pending_syllabus = audit_ledger()
-    print("CHAPTER QUESTION COVERAGE (target: 20 per chapter)")
+    print("CHAPTER QUESTION COVERAGE (target: exactly 20 per chapter)")
     for subject, chapter, count in counts:
         state = "OK" if count == 20 else ("SHORT" if count < 20 else "OVER")
         print(f"{state:5} | {count:2}/20 | {subject} | {chapter}")
-    short = sum(count < 20 for _, _, count in counts)\n    over = sum(count > 20 for _, _, count in counts)
+    short = sum(count < 20 for _, _, count in counts)
+    over = sum(count > 20 for _, _, count in counts)
     print("\nDECADE LEDGER")
     print(f"Occurrences recorded: {len(rows)}")
     print(f"Missing canonical IDs: {missing['canonical_question_id']}")
     print(f"Missing duplicate-group IDs: {missing['duplicate_group_id']}")
     print(f"Answers not verified: {pending_answers}")
     print(f"2027 syllabus mapping not confirmed: {pending_syllabus}")
-    print(f"Chapters below 20 questions: {short}/{len(counts)}")\n    print(f"Chapters above 20 questions (review numbering/scope): {over}/{len(counts)}")
+    print(f"Chapters below 20 questions: {short}/{len(counts)}")
+    print(f"Chapters above 20 questions (review numbering/scope): {over}/{len(counts)}")
     if short or over or any(missing.values()) or pending_answers or pending_syllabus:
         print("\nAUDIT STATUS: INCOMPLETE — do not label the book as final.")
         return 1
