@@ -511,7 +511,7 @@ A pastime is an activity people enjoy in their free time. It may be indoor or ou
 4. Outdoor games help people maintain physical fitness.
 5. It helps people enjoy leisure without neglecting study, work or family duties.
 
-#### Question 3. Fill in the gaps. (1×5=5)
+#### Question 3. Fill in the gaps with suitable words. (1×5=5)
 A pastime is enjoyed in (a) ______ time. Gardening and drawing are examples of (b) ______ activities. Reading increases (c) ______. Outdoor games support physical (d) ______. A hobby should not disturb one's (e) ______.
 
 **Answers:** (a) free, (b) leisure, (c) knowledge, (d) fitness, (e) duties.
@@ -597,7 +597,7 @@ Reading is a useful pastime because it develops both knowledge and imagination. 
 4. A beginner can start with short familiar texts and gradually read more challenging material.
 5. Reflection develops understanding, while mechanical memorisation may leave the meaning unclear.
 
-#### Question 3. Fill in the gaps. (1×5=5)
+#### Question 3. Fill in the gaps with suitable words. (1×5=5)
 Reading develops knowledge and (a) ______. It introduces readers to new (b) ______. Newspapers provide information about current (c) ______. Beginners may start with short (d) ______. Readers should reflect on the (e) ______.
 
 **Answers:** (a) imagination, (b) words, (c) affairs, (d) texts, (e) ideas.
@@ -683,7 +683,7 @@ Nepal is a landlocked country in South Asia. The Himalayan mountain range extend
 4. Tourism provides employment for guides, hotel staff and transport operators.
 5. Responsible behaviour protects fragile mountain environments and respects Nepal's cultural heritage and local customs.
 
-#### Question 3. Fill in the gaps. (1×5=5)
+#### Question 3. Fill in the gaps with suitable words. (1×5=5)
 Nepal is a (a) ______ country in South Asia. The Himalayas extend along its (b) ______ region. Mount Everest lies on the Nepal-China (c) ______. Tourism creates local (d) ______. Visitors should protect the mountain (e) ______.
 
 **Answers:** (a) landlocked, (b) northern, (c) border, (d) employment, (e) environment.
@@ -769,7 +769,7 @@ A dream may be a personal ambition or a hope for a better world. It gives people
 4. Failure can teach valuable lessons and help people improve their efforts.
 5. Personal dreams contribute to society when people work for progress while respecting others.
 
-#### Question 3. Fill in the gaps. (1×5=5)
+#### Question 3. Fill in the gaps with suitable words. (1×5=5)
 A dream gives people a (a) ______. Students may dream of a (b) ______. Knowledge and discipline support (c) ______. Failure can teach useful (d) ______. Dreams should inspire responsible (e) ______.
 
 **Answers:** (a) goal, (b) profession, (c) progress, (d) lessons, (e) action.
@@ -854,7 +854,7 @@ Rosamond was walking with her mother when she noticed a beautiful purple jar in 
 4. Her mother encourages her to think about the consequences instead of choosing only from excitement.
 5. The episode teaches readers to think carefully and distinguish attractive appearance from practical value.
 
-#### Question 3. Fill in the gaps. (1×5=5)
+#### Question 3. Fill in the gaps with suitable words. (1×5=5)
 Rosamond noticed a (a) ______ jar in a shop window. She was walking with her (b) ______. The jar attracted her by its colour and (c) ______. Her mother asked her to consider the (d) ______ of her choice. The episode warns against judging only by (e) ______.
 
 **Answers:** (a) purple, (b) mother, (c) shape, (d) consequences, (e) appearance.
@@ -940,7 +940,7 @@ Rosamond's choice of the jar brings an unexpected disappointment. She had believ
 4. Her mother wanted her to understand that appearance can be misleading and that choices should be thoughtful.
 5. Information helps people understand an object's real value and avoid giving up a better or more useful option.
 
-#### Question 3. Fill in the gaps. (1×5=5)
+#### Question 3. Fill in the gaps with suitable words. (1×5=5)
 Rosamond expected the jar to remain (a) ______. The colour came from the (b) ______ inside it. When the liquid was removed, her expectation led to (c) ______. She had not examined the jar (d) ______. The story encourages careful (e) ______.
 
 **Answers:** (a) purple, (b) liquid, (c) disappointment, (d) carefully, (e) decision-making.
@@ -1026,7 +1026,7 @@ The story of the purple jar shows how a small decision can reveal a person's way
 4. Experience makes the result of a decision clear and helps a learner understand why careful judgement matters.
 5. The story encourages self-control and practical wisdom; careful observation is also important.
 
-#### Question 3. Fill in the gaps. (1×5=5)
+#### Question 3. Fill in the gaps with suitable words. (1×5=5)
 Rosamond is attracted by the jar's outward (a) ______. Her mother stresses its (b) ______ and consequences. The jar's appearance proves (c) ______. Rosamond learns through (d) ______. The story promotes practical (e) ______.
 
 **Answers:** (a) beauty, (b) usefulness, (c) deceptive, (d) experience, (e) wisdom.
@@ -1112,7 +1112,7 @@ In the story of “A Pound of Flesh”, a financial agreement becomes a serious 
 4. The story suggests that mercy and humanity should temper the strict application of rules.
 5. People should understand every condition and possible consequence before accepting a legal or financial agreement.
 
-#### Question 3. Fill in the gaps. (1×5=5)
+#### Question 3. Fill in the gaps with suitable words. (1×5=5)
 Antonio borrows money from (a) ______. The agreement is called a (b) ______. The unusual condition becomes a serious (c) ______. The dispute is taken to a (d) ______. The story explores justice and (e) ______.
 
 **Answers:** (a) Shylock, (b) bond, (c) conflict, (d) court, (e) mercy.
