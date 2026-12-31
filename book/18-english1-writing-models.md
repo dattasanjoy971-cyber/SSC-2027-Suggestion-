@@ -192,6 +192,92 @@ The incident taught the goat to think before taking a risk.
 
 ---
 
+### Model 11 — The Greedy Dog
+
+**Question:** Complete the story and give it a suitable title.
+
+One day, a dog found a piece of meat near a market. It was very happy and decided to take it to a quiet place to eat. On its way, it had to cross a narrow bridge over a stream.
+
+**Model answer — Greed Brings Loss**
+
+As the dog crossed the bridge, it looked down into the clear water. It saw its own reflection and mistook it for another dog carrying a larger piece of meat. The greedy dog wanted that piece too.
+
+It opened its mouth and barked at the reflection. At once, the meat slipped from its mouth and fell into the water. The current carried it away. The dog searched for the meat but could not find it.
+
+It returned home hungry and disappointed. It then realised that it had lost what it already had because it wanted more.
+
+**Moral:** Be content with what you have; greed brings loss.
+
+### Model 12 — The Pied Piper of Hamelin
+
+**Question:** Complete the story and give it a suitable title.
+
+Long ago, the town of Hamelin was troubled by a large number of rats. They entered houses, spoiled food and spread fear among the people. The townspeople did not know how to get rid of them.
+
+**Model answer — Keep Your Promises**
+
+One day, a strange piper came to the town and promised to drive away the rats in return for a payment. The mayor agreed. The piper began to play his pipe, and the rats followed him out of the town towards a river. They were swept away, and the people became free from the trouble.
+
+But when the piper returned for his payment, the mayor refused to give him the promised money. The piper became angry and played his pipe again. This time, the children of the town followed him out of the town.
+
+The people were frightened and regretted the mayor's dishonesty. They searched for the children and finally understood the seriousness of breaking a promise. The mayor arranged to pay the piper, and the town learned a lasting lesson.
+
+**Moral:** Always keep your promises.
+
+### Model 13 — Slow and Steady Wins the Race
+
+**Question:** Complete the story and give it a suitable title.
+
+One day, a hare met a tortoise on a forest path. The hare laughed at the tortoise for moving so slowly. The tortoise calmly challenged the hare to a race.
+
+**Model answer — Slow and Steady Wins the Race**
+
+The hare accepted the challenge with great confidence. Soon the race began. The hare ran very fast and went far ahead. Looking back, it saw the tortoise moving slowly and thought there was no chance of losing.
+
+The hare decided to rest under a tree. It fell asleep. Meanwhile, the tortoise continued moving at the same steady pace. It did not stop or become discouraged.
+
+After some time, the tortoise passed the sleeping hare and reached the finishing point. When the hare woke up, it ran as fast as it could, but it was too late. The tortoise had already won.
+
+The hare learned that overconfidence and carelessness can destroy even a strong competitor's chances.
+
+**Moral:** Slow and steady wins the race.
+
+### Model 14 — Bayazid's Love for His Mother
+
+**Question:** Complete the story and give it a suitable title.
+
+Bayazid Bostami was a devoted son. He loved and respected his mother deeply. One night, his mother woke up and asked him to bring her a glass of water.
+
+**Model answer — Love and Respect for Parents**
+
+Bayazid immediately went to fetch water, but he found that there was no water in the house. He went outside to a nearby source and brought some water. By the time he returned, his mother had fallen asleep.
+
+He did not want to disturb her rest. So he stood beside her bed, holding the glass and waiting patiently. The night passed, but he continued to wait. In the morning, his mother woke up and saw him standing there.
+
+She was moved by his devotion and prayed for him. Bayazid felt happy because he had been able to serve his mother. His conduct became an example of respect and love for parents.
+
+**Moral:** Serving and respecting parents is a noble duty.
+
+### Model 15 — The Two Cats and the Monkey
+
+**Question:** Complete the story and give it a suitable title.
+
+One day, two cats found a piece of bread on the road. Both wanted to eat it, but neither was willing to share equally. Soon they began to quarrel over the bread.
+
+**Model answer — Do Not Let Others Exploit Your Quarrel**
+
+A clever monkey was passing by. Seeing the cats quarrelling, it offered to divide the bread fairly. The cats agreed and gave the bread to the monkey.
+
+The monkey broke the bread into two pieces, but one piece looked larger than the other. It took a bite from the larger piece to make them equal. Now the other piece became larger, so it took a bite from that one too.
+
+The monkey continued doing this until only two tiny pieces remained. It ate those pieces as its fee and left. The cats realised that their quarrel had allowed the monkey to take all the bread.
+
+They regretted their foolishness and decided to share fairly in the future.
+
+**Moral:** Quarrelling can make others take advantage of you.
+
+---
+
 ## Part B — Dialogue Writing
 
 ### Model 01 — Importance of Tree Plantation
@@ -538,101 +624,6 @@ The incident taught the goat to think before taking a risk.
 
 **You:** Certainly. A healthy mind and a healthy body support each other.
 
-## Progress and verification
-
-- Completing-story models drafted: 15 of 20.
-- Dialogue models drafted: 15 of 20.
-- Each model includes a complete practice answer; independent language review remains pending.
-- The prompts are practice topics, not verified predictions or a substitute for analysis of the complete board-question archive.
-
-
-
-### Model 11 — The Greedy Dog
-
-**Question:** Complete the story and give it a suitable title.
-
-One day, a dog found a piece of meat near a market. It was very happy and decided to take it to a quiet place to eat. On its way, it had to cross a narrow bridge over a stream.
-
-**Model answer — Greed Brings Loss**
-
-As the dog crossed the bridge, it looked down into the clear water. It saw its own reflection and mistook it for another dog carrying a larger piece of meat. The greedy dog wanted that piece too.
-
-It opened its mouth and barked at the reflection. At once, the meat slipped from its mouth and fell into the water. The current carried it away. The dog searched for the meat but could not find it.
-
-It returned home hungry and disappointed. It then realised that it had lost what it already had because it wanted more.
-
-**Moral:** Be content with what you have; greed brings loss.
-
-### Model 12 — The Pied Piper of Hamelin
-
-**Question:** Complete the story and give it a suitable title.
-
-Long ago, the town of Hamelin was troubled by a large number of rats. They entered houses, spoiled food and spread fear among the people. The townspeople did not know how to get rid of them.
-
-**Model answer — Keep Your Promises**
-
-One day, a strange piper came to the town and promised to drive away the rats in return for a payment. The mayor agreed. The piper began to play his pipe, and the rats followed him out of the town towards a river. They were swept away, and the people became free from the trouble.
-
-But when the piper returned for his payment, the mayor refused to give him the promised money. The piper became angry and played his pipe again. This time, the children of the town followed him out of the town.
-
-The people were frightened and regretted the mayor's dishonesty. They searched for the children and finally understood the seriousness of breaking a promise. The mayor arranged to pay the piper, and the town learned a lasting lesson.
-
-**Moral:** Always keep your promises.
-
-### Model 13 — Slow and Steady Wins the Race
-
-**Question:** Complete the story and give it a suitable title.
-
-One day, a hare met a tortoise on a forest path. The hare laughed at the tortoise for moving so slowly. The tortoise calmly challenged the hare to a race.
-
-**Model answer — Slow and Steady Wins the Race**
-
-The hare accepted the challenge with great confidence. Soon the race began. The hare ran very fast and went far ahead. Looking back, it saw the tortoise moving slowly and thought there was no chance of losing.
-
-The hare decided to rest under a tree. It fell asleep. Meanwhile, the tortoise continued moving at the same steady pace. It did not stop or become discouraged.
-
-After some time, the tortoise passed the sleeping hare and reached the finishing point. When the hare woke up, it ran as fast as it could, but it was too late. The tortoise had already won.
-
-The hare learned that overconfidence and carelessness can destroy even a strong competitor's chances.
-
-**Moral:** Slow and steady wins the race.
-
-### Model 14 — Bayazid's Love for His Mother
-
-**Question:** Complete the story and give it a suitable title.
-
-Bayazid Bostami was a devoted son. He loved and respected his mother deeply. One night, his mother woke up and asked him to bring her a glass of water.
-
-**Model answer — Love and Respect for Parents**
-
-Bayazid immediately went to fetch water, but he found that there was no water in the house. He went outside to a nearby source and brought some water. By the time he returned, his mother had fallen asleep.
-
-He did not want to disturb her rest. So he stood beside her bed, holding the glass and waiting patiently. The night passed, but he continued to wait. In the morning, his mother woke up and saw him standing there.
-
-She was moved by his devotion and prayed for him. Bayazid felt happy because he had been able to serve his mother. His conduct became an example of respect and love for parents.
-
-**Moral:** Serving and respecting parents is a noble duty.
-
-### Model 15 — The Two Cats and the Monkey
-
-**Question:** Complete the story and give it a suitable title.
-
-One day, two cats found a piece of bread on the road. Both wanted to eat it, but neither was willing to share equally. Soon they began to quarrel over the bread.
-
-**Model answer — Do Not Let Others Exploit Your Quarrel**
-
-A clever monkey was passing by. Seeing the cats quarrelling, it offered to divide the bread fairly. The cats agreed and gave the bread to the monkey.
-
-The monkey broke the bread into two pieces, but one piece looked larger than the other. It took a bite from the larger piece to make them equal. Now the other piece became larger, so it took a bite from that one too.
-
-The monkey continued doing this until only two tiny pieces remained. It ate those pieces as its fee and left. The cats realised that their quarrel had allowed the monkey to take all the bread.
-
-They regretted their foolishness and decided to share fairly in the future.
-
-**Moral:** Quarrelling can make others take advantage of you.
-
----
-
 ### Model 11 — Duties of a Student
 
 **Question:** Write a dialogue between you and your friend about the duties of a student.
@@ -799,3 +790,9 @@ They regretted their foolishness and decided to share fairly in the future.
 
 **Fahim:** Good idea. Protecting the environment is everyone's responsibility.
 
+## Progress and verification
+
+- Completing-story models drafted: 15 of 20.
+- Dialogue models drafted: 15 of 20.
+- Each model includes a complete practice answer; independent language review remains pending.
+- The prompts are practice topics, not verified predictions or a substitute for analysis of the complete board-question archive.
