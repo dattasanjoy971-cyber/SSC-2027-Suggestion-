@@ -908,3 +908,5 @@
 - যাচাই: B; উত্তর: pending; সিলেবাস: review
 
 **সীমাবদ্ধতা:** রসায়ন ও জীববিজ্ঞানে ২৫ MCQ-এর প্রথম ১০টি করে দৃশ্যমান; English 2nd-এ ৩৫টি written item-এর প্রথম ৫টির task type দেখা গেছে। পূর্ণ প্রশ্নপত্র ও মূল scan এখনো বাকি।
+
+**Deduplication safeguard:** `record_id` is the unique occurrence key. The `canonical_question_id` and `duplicate_group_id` fields remain blank until full question stems can be compared. A unique row ID must never be mistaken for proof that a question is unique. No distinct-canonical total is published yet.
