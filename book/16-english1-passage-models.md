@@ -1174,14 +1174,14 @@ Loneliness is a feeling of being emotionally disconnected from other people. A p
 
 #### Question 1. Choose the correct answer. (1×7=7)
 1. Loneliness is mainly a feeling of— (a) emotional disconnection (b) physical strength (c) celebration (d) curiosity.
-2. A person may feel lonely even when— (a) surrounded by others (b) travelling alone only (c) asleep (d) reading.
-3. Which may cause loneliness? (a) separation or loss (b) healthy friendship (c) shared understanding (d) support.
-4. Solitude may be— (a) peaceful and useful (b) always harmful (c) a disease (d) a punishment.
+2. A person may feel lonely even when— (a) travelling alone only (b) asleep (c) surrounded by others (d) reading.
+3. Which may cause loneliness? (a) healthy friendship (b) separation or loss (c) shared understanding (d) support.
+4. Solitude may be— (a) always harmful (b) a disease (c) a punishment. (d) peaceful and useful
 5. One helpful step is to— (a) talk to a trusted person (b) avoid everyone forever (c) hide every feeling (d) reject support.
-6. “Empathy” means— (a) understanding another person's feelings (b) making fun of someone (c) ignoring others (d) giving orders.
-7. The passage advises people not to— (a) judge quiet people unfairly (b) build relationships (c) include others (d) listen carefully.
+6. “Empathy” means— (a) making fun of someone (b) ignoring others (c) understanding another person's feelings (d) giving orders.
+7. The passage advises people not to— (a) build relationships (b) judge quiet people unfairly (c) include others (d) listen carefully.
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(a), 2(c), 3(b), 4(d), 5(a), 6(c), 7(b).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What is loneliness?
@@ -1237,16 +1237,16 @@ A secondary school formed a peer support group to help new students adjust to sc
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-(a) New students arrived at the school.  
-(b) Volunteer members welcomed them.  
-(c) The volunteers showed them important rooms.  
-(d) They explained the daily routines.  
-(e) A new student shared a concern.  
-(f) The group referred a serious issue to a counsellor.  
-(g) The student received appropriate support.  
-(h) The programme continued with regular meetings.
+(a) They explained the daily routines.  
+(b) New students arrived at the school.  
+(c) The group referred a serious issue to a counsellor.  
+(d) The volunteers showed them important rooms.  
+(e) The programme continued with regular meetings.  
+(f) Volunteer members welcomed them.  
+(g) A new student shared a concern.  
+(h) The student received appropriate support.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** b,f,d,a,g,c,h,e.
 
 ---
 
@@ -1259,15 +1259,15 @@ A secondary school formed a peer support group to help new students adjust to sc
 Solitude means spending time alone by choice. It can give a person an opportunity to think, read, create or enjoy nature without interruption. Writers and artists sometimes seek solitude because quiet surroundings help them concentrate. A student may also use a short period alone to review lessons and organise ideas. However, solitude should not become complete isolation. Human beings need friendship, cooperation and emotional support. The value of being alone depends on whether it is chosen and balanced with healthy social contact. A person who enjoys solitude can still maintain close relationships and participate in community life. Thus, solitude may strengthen self-understanding without requiring a person to withdraw from society.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. Solitude means being alone— (a) by choice (b) by force in every case (c) during illness only (d) without awareness.
-2. Solitude may help a person— (a) think and create (b) avoid all duties (c) forget language (d) reject learning.
-3. Writers may seek solitude to— (a) concentrate (b) create noise (c) avoid every reader (d) stop writing.
+1. Solitude means being alone— (a) by force in every case (b) during illness only (c) without awareness. (d) by choice
+2. Solitude may help a person— (a) avoid all duties (b) think and create (c) forget language (d) reject learning.
+3. Writers may seek solitude to— (a) create noise (b) avoid every reader (c) concentrate (d) stop writing.
 4. The passage warns that solitude should not become— (a) complete isolation (b) reflection (c) reading (d) creativity.
-5. Human beings need friendship and— (a) emotional support (b) permanent silence (c) loneliness (d) separation.
-6. “Interruption” means— (a) something that breaks concentration (b) a reward (c) a plan (d) a success.
-7. Balanced solitude can strengthen— (a) self-understanding (b) social rejection (c) fear (d) confusion.
+5. Human beings need friendship and— (a) permanent silence (b) loneliness (c) separation. (d) emotional support
+6. “Interruption” means— (a) a reward (b) something that breaks concentration (c) a plan (d) a success.
+7. Balanced solitude can strengthen— (a) social rejection (b) fear (c) self-understanding (d) confusion.
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(d), 2(b), 3(c), 4(a), 5(d), 6(b), 7(c).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What is meant by solitude?
@@ -1323,16 +1323,16 @@ A community centre created a quiet study corner for students who lived in crowde
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-(a) Residents noticed that students needed a quiet place.  
-(b) They donated desks and books.  
-(c) The community centre prepared a room.  
-(d) The study corner opened in the afternoon.  
-(e) Students began using the facilities.  
-(f) A supervisor helped them find reference books.  
+(a) The community centre prepared a room.  
+(b) A supervisor helped them find reference books.  
+(c) Residents noticed that students needed a quiet place.  
+(d) The organisers considered extending the opening hours.  
+(e) The study corner opened in the afternoon.  
+(f) They donated desks and books.  
 (g) Weekly discussion sessions were introduced.  
-(h) The organisers considered extending the opening hours.
+(h) Students began using the facilities.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** c,f,a,e,h,b,g,d.
 
 ---
 
@@ -1345,15 +1345,15 @@ A community centre created a quiet study corner for students who lived in crowde
 Louise Mallard is told that her husband has died in a railway accident. Because she has a heart condition, her sister Josephine and a family friend try to give her the news gently. Louise weeps at first and then goes alone to her room. Looking through the open window, she notices signs of spring and gradually experiences a feeling she cannot immediately explain. She begins to imagine a future in which she can make decisions for herself. Her response is complicated: she has lost someone, yet she also recognises a desire for independence. The story explores marriage, identity, freedom and the limits of social expectations. Its ending changes the reader's understanding of the events.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. Louise Mallard is informed about her husband's— (a) death (b) promotion (c) journey abroad (d) illness.
-2. Who is Louise's sister? (a) Josephine (b) Mary (c) Laura (d) Helen.
+1. Louise Mallard is informed about her husband's— (a) promotion (b) death (c) journey abroad (d) illness.
+2. Who is Louise's sister? (a) Mary (b) Laura (c) Helen. (d) Josephine
 3. Why is the news given gently? (a) Louise has a heart condition (b) she is travelling (c) she is a child (d) she cannot read.
-4. Where does Louise go after hearing the news? (a) to her room (b) to the station (c) to a market (d) to a school.
-5. What does the open window help her notice? (a) signs of spring (b) a storm at sea (c) a crowded market (d) a railway engine.
-6. The story explores the desire for— (a) independence (b) wealth only (c) travel (d) fame.
+4. Where does Louise go after hearing the news? (a) to the station (b) to a market (c) to her room (d) to a school.
+5. What does the open window help her notice? (a) a storm at sea (b) signs of spring (c) a crowded market (d) a railway engine.
+6. The story explores the desire for— (a) wealth only (b) travel (c) fame. (d) independence
 7. The ending changes the reader's— (a) understanding of events (b) knowledge of geography (c) interest in sports (d) daily schedule.
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(b), 2(d), 3(a), 4(c), 5(b), 6(d), 7(a).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What news is given to Louise?
@@ -1409,16 +1409,16 @@ A group of young people started a local history archive to preserve photographs,
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-(a) Young people decided to preserve their neighbourhood's history.  
-(b) They invited older residents to share memories.  
-(c) Volunteers collected photographs and letters.  
-(d) They asked permission before recording and scanning materials.  
-(e) Each item was labelled with relevant details.  
+(a) They invited older residents to share memories.  
+(b) Each item was labelled with relevant details.  
+(c) Young people decided to preserve their neighbourhood's history.  
+(d) Younger residents began exploring their local past.  
+(e) Volunteers collected photographs and letters.  
 (f) Digital copies were stored securely.  
-(g) The archive was opened for community learning.  
-(h) Younger residents began exploring their local past.
+(g) They asked permission before recording and scanning materials.  
+(h) The archive was opened for community learning.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** c,a,e,g,b,f,h,d.
 
 ---
 
@@ -1431,15 +1431,15 @@ A group of young people started a local history archive to preserve photographs,
 Graffiti is writing, drawing or painting made on walls and other public surfaces. It can communicate ideas, express protest or turn an ordinary space into a work of art. Some graffiti carries messages about equality, public safety or environmental protection. When created with permission, it may beautify a neighbourhood and encourage discussion. However, painting on private property or historic structures without permission can cause damage and conflict. Citizens should respect public and private spaces and use lawful ways to express opinions. Local authorities can provide designated spaces for public art. Graffiti therefore raises questions about creativity, freedom of expression and responsibility.
 
 #### Question 1. Choose the correct answer. (1×7=7)
-1. Graffiti may include writing, drawing or— (a) painting (b) farming (c) cooking (d) weaving.
+1. Graffiti may include writing, drawing or— (a) farming (b) cooking (c) painting (d) weaving.
 2. Graffiti can communicate— (a) ideas (b) rainfall (c) weight (d) temperature only.
-3. It may express— (a) protest (b) sleep (c) hunger only (d) silence.
-4. Graffiti is more appropriate when it is created— (a) with permission (b) on any private wall (c) on historic objects (d) secretly everywhere.
-5. Unauthorised painting may cause— (a) damage and conflict (b) better roads (c) clean water (d) new forests.
+3. It may express— (a) sleep (b) hunger only (c) silence. (d) protest
+4. Graffiti is more appropriate when it is created— (a) on any private wall (b) with permission (c) on historic objects (d) secretly everywhere.
+5. Unauthorised painting may cause— (a) better roads (b) clean water (c) damage and conflict (d) new forests.
 6. “Designated” means— (a) officially selected for a purpose (b) hidden (c) accidental (d) damaged.
-7. The passage connects creativity with— (a) responsibility (b) carelessness (c) destruction (d) secrecy.
+7. The passage connects creativity with— (a) carelessness (b) destruction (c) secrecy. (d) responsibility
 
-**Answer key:** 1(a), 2(a), 3(a), 4(a), 5(a), 6(a), 7(a).
+**Answer key:** 1(c), 2(a), 3(d), 4(b), 5(c), 6(a), 7(d).
 
 #### Question 2. Answer the following questions. (2×5=10)
 1. What is graffiti?
@@ -1495,16 +1495,16 @@ A town council invited local artists and students to paint a community art wall 
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-(a) The council proposed a community art wall.  
-(b) The organisers obtained permission from the owner.  
-(c) Artists and students discussed possible themes.  
-(d) Students prepared their sketches.  
-(e) Artists guided the painting process.  
-(f) The wall was opened after the paint dried.  
-(g) Residents were asked to protect the artwork.  
-(h) The project became a shared public space.
+(a) Artists guided the painting process.  
+(b) Artists and students discussed possible themes.  
+(c) The council proposed a community art wall.  
+(d) Residents were asked to protect the artwork.  
+(e) The organisers obtained permission from the owner.  
+(f) The project became a shared public space.  
+(g) Students prepared their sketches.  
+(h) The wall was opened after the paint dried.
 
-**Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
+**Correct order:** c,e,b,g,a,h,d,f.
 
 ---
 ## Model Pair 17
