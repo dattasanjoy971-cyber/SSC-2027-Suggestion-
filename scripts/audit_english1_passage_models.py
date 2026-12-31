@@ -26,18 +26,19 @@ for n in seen:
     for phrase in ("Choose the correct answer. (1×7=7)", "Answer the following questions. (2×5=10)", "Fill in the gaps with suitable words. (1×5=5)", "**Answer key:**", "**Model answers**"):
         if phrase not in block:
             errors.append(f"Seen Model {n}: missing {phrase}")
-    parts = block.split("#### Question 1.", 1)
-    mcq = parts[1].split("**Answer key:**", 1)[0] if len(parts) > 1 else ""
-    parts = block.split("#### Question 2.", 1)
-    short = parts[1].split("**Model answers**", 1)[0] if len(parts) > 1 else ""
-    parts = block.split("#### Question 3.", 1)
-    gap = parts[1].split("**Answers:**", 1)[0] if len(parts) > 1 else ""
+    mcq = block.split("#### Question 1.", 1)[-1].split("**Answer key:**", 1)[0]
+    short = block.split("#### Question 2.", 1)[-1].split("**Model answers**", 1)[0]
+    gap = block.split("#### Question 3.", 1)[-1].split("**Answers:**", 1)[0]
     if len(re.findall(r"^\d+\.", mcq, re.M)) != 7:
         errors.append(f"Seen Model {n}: MCQ item count is not 7")
     if len(re.findall(r"^\d+\.", short, re.M)) != 5:
         errors.append(f"Seen Model {n}: short-answer item count is not 5")
     if len(re.findall(r"\([a-e]\)\s*_+", gap)) != 5:
         errors.append(f"Seen Model {n}: gap-fill blank count is not 5")
+    key = re.search(r"\*\*Answer key:\*\*\s*([^\n]+)", block)
+    answers = re.findall(r"\d+\(([a-d])\)", key.group(1)) if key else []
+    if len(answers) != 7:
+        errors.append(f"Seen Model {n}: answer key must contain 7 MCQ answers")
 
 for n in unseen:
     start = text.find(f"### B. Unseen Passage Model {n}")
@@ -55,23 +56,32 @@ for n in unseen:
     for pattern, label in checks:
         if not re.search(pattern, block):
             errors.append(f"Unseen Model {n}: missing {label}")
-    parts = block.split("#### Question 4.", 1)
-    info = parts[1].split("#### Question 5.", 1)[0] if len(parts) > 1 else ""
-    parts = block.split("#### Question 6.", 1)
-    matching = parts[1].split("**Answers:**", 1)[0] if len(parts) > 1 else ""
-    parts = block.split("#### Question 7.", 1)
-    rearranging = parts[1].split("**Correct order:**", 1)[0] if len(parts) > 1 else ""
+    info = block.split("#### Question 4.", 1)[-1].split("#### Question 5.", 1)[0]
+    matching = block.split("#### Question 6.", 1)[-1].split("#### Question 7.", 1)[0]
+    rearranging = block.split("#### Question 7.", 1)[-1].split("**Correct order:**", 1)[0]
     if len(re.findall(r"\([a-e]\)\s*_+", info)) != 5:
         errors.append(f"Unseen Model {n}: information-transfer blank count is not 5")
-    if len(re.findall(r"^\|\s*\([a-e]\)", matching, re.M)) != 5:
-        errors.append(f"Unseen Model {n}: matching row count is not 5")
-    if len(re.findall(r"^\([a-h]\)", rearranging, re.M)) != 8:
-        errors.append(f"Unseen Model {n}: rearranging sentence count is not 8")
+    rows = [line for line in matching.splitlines() if re.match(r"^\|\s*\([a-e]\)", line)]
+    if len(rows) != 5:
+        errors.append(f"Unseen Model {n}: matching table must have 5 rows")
+    for line in rows:
+        if not re.search(r"\(i{1,3}|iv|v\)", line) or not re.search(r"\([p-t]\)", line):
+            errors.append(f"Unseen Model {n}: malformed matching row: {line}")
+    match_answers = re.findall(r"\(([a-e])\)-\((i{1,3}|iv|v)\)-\(([p-t])\)", matching)
+    if len(match_answers) != 5 or len({a for a, _, _ in match_answers}) != 5 or len({b for _, b, _ in match_answers}) != 5 or len({c for _, _, c in match_answers}) != 5:
+        errors.append(f"Unseen Model {n}: matching answer key must map five unique A/B/C parts")
+    labels = re.findall(r"^\(([a-h])\)", rearranging, re.M)
+    order_line = re.search(r"\*\*Correct order:\*\*\s*([^\n]+)", block)
+    order = re.findall(r"\(?([a-h])\)?(?=,|\.|$)", order_line.group(1)) if order_line else []
+    if len(labels) != 8 or set(labels) != set("abcdefgh"):
+        errors.append(f"Unseen Model {n}: rearranging must contain labels a-h exactly once")
+    if len(order) != 8 or set(order) != set("abcdefgh"):
+        errors.append(f"Unseen Model {n}: correct order must be a permutation of a-h")
 
 if errors:
     print("English First Paper passage-model audit FAILED:")
     print("\n".join(f"- {e}" for e in errors))
     sys.exit(1)
 print(f"English First Paper passage-model audit PASSED: {len(seen)} Seen + {len(unseen)} Unseen models.")
-print("Verified per model: 7 MCQs, 5 short answers, 5 gap blanks, 5 information items, 5 matching rows and 8 rearranging sentences.")
-print("This automated audit checks structure and item counts only; it does not certify syllabus fidelity or answer quality.")
+print("Verified item counts, answer-key structure, matching permutations and rearranging permutations.")
+print("This automated audit does not certify source fidelity, factual accuracy or subject-specialist approval.")
