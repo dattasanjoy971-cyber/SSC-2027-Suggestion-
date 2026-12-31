@@ -1166,7 +1166,7 @@ A group of neighbours started a weekly reading circle in a community room. Each 
 ---
 ## Model Pair 13
 
-### A. Seen Passage Model 13 — “Loneliness: Causes, Effects and Prevention”
+### A. Seen Passage Model 13 — “What Is Loneliness?”
 
 *SSC 2027 syllabus alignment: Unit 13, Loneliness, Lesson 1. Original practice adaptation, not a verbatim textbook extract.*
 
