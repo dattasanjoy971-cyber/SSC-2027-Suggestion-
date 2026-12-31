@@ -223,13 +223,13 @@ class BookDocTemplate(BaseDocTemplate):
             key = "section-%d" % self._heading_count
             self.canv.bookmarkPage(key)
             self.canv.addOutlineEntry(text, key, 0, 0)
-            self.notify("TOCEntry", (0, text, self.page, key))
+            self.notify("TOCEntry", (0, inline(text), self.page, key))
         elif flowable.style.name == "H2x" and self._has_subject_heading:
             self._heading_count += 1
             key = "section-%d" % self._heading_count
             self.canv.bookmarkPage(key)
             self.canv.addOutlineEntry(text, key, 1, 0)
-            self.notify("TOCEntry", (1, text, self.page, key))
+            self.notify("TOCEntry", (1, inline(text), self.page, key))
 
 def main():
     toc = TableOfContents()
