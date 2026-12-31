@@ -1,6 +1,6 @@
 # SSC 2027 Biology — validation log
 
-**Status: first-pass editorial correction completed; full scientific and syllabus sign-off still pending.**
+**Status: AI-assisted line-by-line editorial review of the 280-question written model bank completed on 31 December 2026; structural CI audit added. This is not an independent human subject-specialist certification, and the separate 25-mark practical component is not covered by these 280 written questions.**
 
 ## What was corrected
 
@@ -95,3 +95,63 @@ Useful discovery URLs:
 - 2019: https://teachingbd24.com/ssc-biology-board-question-2019-all-board/
 
 All new entries remain status B or D and `not_transcribed`. No frequency count or recurrence claim is permitted until original/credible paper capture, complete transcription, duplicate resolution and independent verification are done.
+
+
+## Full AI-assisted editorial review — 31 December 2026
+
+I re-opened the live GitHub source file and reviewed all 14 chapter blocks, including every question prompt and answer marker, for scientific plausibility, answer consistency, chapter fit, terminology, obvious duplication and SSC-level clarity. The 14 chapter blocks each contain 20 consecutively numbered prompts and 20 answer markers. A title-normalisation pass found no repeated question titles within a chapter.
+
+### Corrections made in this review
+
+1. **Chapter 1, Q8 — classification of Biology branches:** corrected the answer from Botany/Zoology to the textbook's two broad divisions, physical Biology and applied Biology, with examples.
+2. **Chapter 3, Q2 — types of cell division:** removed amitosis from the expected principal eukaryotic nuclear-division list and now distinguishes mitosis/meiosis from prokaryotic binary fission.
+3. **Chapter 13, Q14 — ecological competition:** replaced the imprecise competition-versus-coexistence comparison with the biologically defined distinction between intraspecific and interspecific competition.
+4. **Chapter 14, Q3 — fermentation:** narrowed the definition to anaerobic microbial breakdown of sugars and clarified alcoholic versus lactic-acid fermentation.
+5. Earlier corrections retained: Chapter 1 Q19 now tests human taxonomic classification rather than repeating the hierarchy definition; Chapter 14 Q20 tests transformed-host selection, vector replication and gene expression rather than repeating recombinant-DNA construction.
+
+### Chapter-by-chapter review record
+
+| Chapter | Main content checked | Editorial result |
+|---|---|---|
+| 1. জীবন পাঠ | Branches, classification criteria, five kingdoms, taxonomic ranks, binomial nomenclature | Corrected Q8 and retained Q19 refinement |
+| 2. জীবকোষ ও টিস্যু | Cell theory, prokaryote/eukaryote, organelles, plant/animal cells, tissues | No material scientific error identified in the reviewed answers |
+| 3. কোষ বিভাজন | Cell cycle, mitosis phases, meiosis, crossing-over, chromosome number | Corrected Q2 scope |
+| 4. জীবনীশক্তি | Photosynthesis, cellular respiration, glycolysis, ATP, aerobic/anaerobic processes | Core explanations checked; simplified school-level equations retained |
+| 5. খাদ্য, পুষ্টি ও পরিপাক | Nutrients, balanced diet, BMI caveat, digestive juices, absorption | BMI answer explicitly distinguishes adult and child/adolescent interpretation |
+| 6. জীবে পরিবহণ | Xylem/phloem, osmosis, transpiration, blood, circulation, pressure | Core transport mechanisms and terminology checked |
+| 7. গ্যাসীয় বিনিময় | Human and plant gas exchange, ventilation, haemoglobin, fish gills | Maintains distinction between breathing/gas exchange and cellular respiration |
+| 8. রেচন প্রক্রিয়া | Kidney, nephron, filtration, reabsorption, secretion, ADH, plant excretion | Main process sequence and homeostasis explanations checked |
+| 9. দৃঢ়তা প্রদান ও চলন | Skeleton, joints, cartilage, muscle, ATP, bone health | Main anatomical and movement explanations checked |
+| 10. সমন্বয় | Brain, spinal cord, neuron, reflex arc, endocrine glands, feedback | Main neural and hormonal explanations checked |
+| 11. জীবের প্রজনন | Asexual/sexual reproduction, pollination, fertilisation, human reproduction, reproductive health | Main processes and terminology checked |
+| 12. জীবের বংশগতি ও জৈব অভিব্যক্তি | Genes, alleles, Mendelian ratios, sex chromosomes, mutation, selection, evolution | Aa × Aa ratio and evolutionary mechanisms checked |
+| 13. জীবের পরিবেশ | Ecosystem, food web, trophic levels, energy flow, species interactions, pollution | Corrected Q14 competition terminology |
+| 14. জীবপ্রযুক্তি | Fermentation, tissue culture, genetic engineering, recombinant DNA, insulin, biosafety | Corrected Q3 definition and retained non-duplicative Q20 |
+
+### 2027 alignment and assessment scope
+
+- The NCTB subject-wise assessment notice for SSC/equivalent examinations effective from 2027 states that the exam is on the **full syllabus**. For Biology it allocates 75 theory marks (40 creative, 10 short-answer, 25 MCQ) and 25 practical marks (15 performance, 5 result explanation, 5 viva).
+- NCTB's 2025 Class 9–10 textbook catalogue is the primary textbook publication reference. The 14-chapter Biology sequence is cross-checked against the digitised contents index for the NCTB Class 9–10 Biology book.
+- This question bank is organised by all 14 textbook chapters. The 280 questions are newly authored model practice questions; none is represented as a historical board question or a frequency-derived prediction.
+- **Scope boundary:** the 280 items are written chapter-wise practice. They do not, by themselves, constitute a complete practical manual or guarantee coverage of every practical activity, diagram, specimen, instrument, experiment and viva requirement.
+
+Sources:
+- NCTB SSC 2027 subject-wise assessment notice (copy hosted by an education institution): https://bkhsl.edu.bd/uploads/file_uploads/ssc_exam_2027.pdf
+- NCTB official 2025 secondary textbook catalogue: https://nctb.portal.gov.bd/pages/static-pages/6922e0c0933eb65569e28767
+- NCTB Class 9–10 Biology 14-chapter contents index: https://zntext.com/learn/nctb/c9-10/biology
+- Chapter 1 detailed learning outcomes: https://nctbboi.talukdaracademy.com.bd/book/class-9/biology-en/section-1/lessons-on-life/lesson/intro
+
+### Automated GitHub safeguard
+
+Added `scripts/audit_biology_bank.py` and wired it into `.github/workflows/build-pdf.yml` before PDF generation. It checks:
+- exact 14 chapter names and order;
+- exactly 20 questions per chapter;
+- sequential question numbering 1–20;
+- exactly 20 answer markers per chapter;
+- 20 unique question titles per chapter.
+
+The script expressly reports that structural checks are not a scientific peer review. The GitHub Actions build must pass this audit before publishing a new PDF.
+
+### Final review disposition
+
+**Written model-bank editorial review: completed (AI-assisted).** No remaining obvious factual contradiction was identified in the 280 reviewed answers after the corrections above. This does not mean that every possible marking-scheme phrasing is guaranteed or that an independent human biology teacher has certified the work. The 25-mark practical preparation remains a separate work item and must be added/checked before describing the entire Biology subject preparation as complete.
