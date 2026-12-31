@@ -6,7 +6,7 @@ This file develops the separate textual-literature section of SSC 2027 English F
 
 The questions and answers below are original practice material written in our own words. They are not copied from board papers or reproduced textbook passages. The prescribed literature scope is based on the revised SSC 2027 English First Paper unit list: Unit 1 poem “O Me! O Life!”; Unit 11 poems “Books”, “Two Mothers Remembered”, “The Sands of Dee”, “Time, You Old Gipsy Man”, “Stopping by Woods on a Snowy Evening”; Unit 13 poem “Solitude”; and the prescribed stories “Mr. Moti”, “The Purple Jar”, “A Pound of Flesh”, “The Three Caskets”, “The Trial” and “The Story of an Hour”. Verify the final scope against the latest NCTB/board notice before print.
 
-**Progress:** all 20 model sets in each section are drafted (20 poem sets + 20 story sets = 320 questions with 320 model answers). A structural audit is being added; a second editorial pass for answer accuracy and syllabus alignment remains necessary, as does independent subject-specialist review.
+**Progress:** all 20 model sets in each section are drafted (20 poem sets + 20 story sets = 320 questions with 320 model answers). The automated structural audit is integrated into the GitHub build workflow and has passed. A second editorial pass for answer accuracy and syllabus alignment remains necessary, as does independent subject-specialist review.
 
 ---
 
