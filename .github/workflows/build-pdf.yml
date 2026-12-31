@@ -22,6 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Audit Biology question bank structure
+        run: python scripts/audit_biology_bank.py
       - name: Install Bengali fonts
         run: |
           sudo apt-get update
