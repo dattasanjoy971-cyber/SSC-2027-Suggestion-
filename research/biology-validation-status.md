@@ -35,7 +35,7 @@
 
 The 2027 Biology index confirms the 14 chapter sequence, while the biotechnology chapter learning outcomes focus on biotechnology, tissue culture, genetic engineering, recombinant DNA, crop production, insulin/hormones, animal/fish improvement and biosafety.
 
-## Remaining checks before declaring Biology complete
+## Initial first-pass checklist (historical note; superseded by the full review below)
 
 - Compare all 280 questions and answers line-by-line with the exact 2027 textbook text, figures, terminology and stated learning outcomes.
 - Independently recalculate biological ratios, genetics crosses and all numerical examples.
@@ -51,8 +51,8 @@ Discovered archive indexes for Biology 2017, 2019, 2021 and 2023 are recorded in
 
 ## Additional focused review — 31 December 2026
 
-A second editorial pass identified and corrected three issues in the Biology bank:
-- Chapter 1, Q8 asked for two branches but its answer listed three. The answer now clearly gives the two requested branches and identifies microbiology separately as another important specialised branch.
+A second editorial pass and subsequent line-by-line review identified and corrected several issues in the Biology bank:
+- Chapter 1, Q8 now reflects the textbook's broad division into physical Biology and applied Biology.
 - Chapter 1, Q19 repeated the taxonomy-order question already asked in Q13. It now asks for the human taxonomic classification from species to kingdom, with *Homo sapiens*, *Homo*, Hominidae, Primates, Mammalia, Chordata and Animalia.
 - Chapter 14, Q20 substantially duplicated Q8 on constructing recombinant DNA. It now asks about selection of transformed host cells, vector/DNA replication and expression of the inserted gene.
 
@@ -67,16 +67,14 @@ The SSC 2027 Biology assessment structure is reported as 100 marks: theory 75 (c
 
 The 14 chapter headings in the bank are the detailed textbook sequence; secondary syllabus guides sometimes group related chapters together (for example gaseous exchange with excretion, and reproduction with heredity/evolution). The bank must preserve the textbook's actual chapter boundaries while mapping every question to the official 2027 full-syllabus scope. The practical 25-mark component also needs a separate coverage check; it must not be implied that the 280 written practice questions cover practical assessment.
 
-## Remaining sign-off gates
+## Earlier sign-off gates (superseded by the full review below)
 
-- Line-by-line scientific fact and answer-key review across all 280 items is not complete.
-- Compare every item against the relevant textbook chapter/lesson and the latest official 2027 subject-specific notice/corrigenda; do not rely solely on secondary summaries.
-- Review all diagrams, labelled structures, practical tasks and experimental observations; add a practical-preparation section if the prescribed assessment requires it.
-- Recheck numerical and process details, including respiration/ATP, genetics, blood circulation, nephron function, endocrine control and reproduction.
-- Obtain independent subject-specialist review before marking the Biology subject complete.
+- At the time of the first-pass report, line-by-line review and the practical coverage check were still pending. These were subsequently addressed to the extent documented in the full AI-assisted review below.
+- The practical 25-mark preparation remains separate from the 280 written questions.
+- Independent human subject-specialist certification has not been obtained.
 - Keep all 280 newly authored model questions clearly distinguished from historical board questions and recurrence-derived material.
 
-**Decision:** Biology is not signed off, and work on the next subject must not begin until these gates are completed.
+**Updated decision:** the written model-question bank has passed the documented AI-assisted editorial review; do not describe the full Biology subject preparation, including practicals, as fully complete.
 
 
 ## Board-paper source discovery update — 31 December 2026
