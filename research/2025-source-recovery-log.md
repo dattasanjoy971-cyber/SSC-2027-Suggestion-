@@ -1,0 +1,35 @@
+# 2025 source recovery log — 31 December 2026
+
+## Newly retrieved question-paper compilations
+
+This pass located and opened the following downloadable PDF sources. They are secondary compilations, not official board-hosted scans. They are suitable for question recovery and cross-checking, but each paper must be checked against a primary scan where available before it receives Grade A status.
+
+| Subject | Source | Retrieved file | Current evidence |
+|---|---|---|---|
+| Physics | Chancellor Publications | [2025 Physics board questions and solutions](https://chancellorpb.com/wp-content/uploads/2025/07/12.-Physics-Board-Que.-Solution-2025-PDFCP.pdf) | 52 pages; Dhaka Board 2025 MCQ and CQ paper plus solution text are visible in the PDF. |
+| Chemistry | Chancellor Publications | [2025 Chemistry board questions and solutions](https://chancellorpb.com/wp-content/uploads/2025/07/13.-Chemistry-Board-Que.-Solution-2025-PDFCP.pdf) | 60 pages; PDF retrieved. Full board/year inventory and item-level transcription still required. |
+| Biology | Chancellor Publications | [2025 Biology board questions and solutions](https://chancellorpb.com/wp-content/uploads/2025/07/14.-Biology-Board.-Que.-Solution-2025-PDFCP.pdf) | 48 pages; PDF retrieved. Full board/year inventory and item-level transcription still required. |
+| English 1st | RS Academy BD | [2025 English 1st board questions and solutions](https://rsacademybd.com/wp-content/uploads/2026/01/02-1.-SSC-English-Board-Questions-1st-Papers-1.pdf) | 28 pages; board sections for Dhaka, Rajshahi, Cumilla, Jashore, Chattogram, Sylhet, Barishal, Dinajpur and Mymensingh are visible. This is source availability, not yet a question ledger. |
+| General Mathematics | RS Academy BD | [2025 Mathematics board questions and solutions](https://rsacademybd.com/wp-content/uploads/2026/01/03.-Math-Board-Question-Solution.pdf) | 69 pages; PDF retrieved; exact board/year inventory and item-level extraction remain. |
+| Combined subjects | RS Academy BD | [2025 combined board question and solution compilation](https://rsacademybd.com/wp-content/uploads/2026/01/01.-SSC-B.-Q.-Somadhan-2025-QR-1.pdf) | 134 pages; broad compilation retrieved. Do not assign question records until each page is inventoried by subject, board and year. |
+
+## What changed in the dataset
+
+- Added six source entries to `data/source-register.csv`.
+- Added nine 2025 English 1st paper source-availability rows to `data/board-year-coverage.csv`, one for each general education board. Each row correctly has `questions_transcribed=0` and `questions_answer_verified=0`: the paper PDFs are located, but no item-level records have been extracted in this pass.
+- Existing 92 question-ledger occurrences remain unchanged. They are still a partial 2025 sample, not a complete decade dataset.
+- Canonical IDs and duplicate-group IDs remain blank until complete question text is compared. No duplicate or recurrence claims have been fabricated.
+
+## Next extraction order
+
+1. Inventory each retrieved PDF page by page and create board/subject/paper/page locators.
+2. Transcribe one row per independently markable question/sub-question into `data/question-ledger.csv`; capture exact source page and item number.
+3. Cross-check scans against a second source; independently verify answer keys.
+4. Map each item to the 2027 syllabus and classify the exam regime (regular full, 2020 special, 2021 no regular compulsory papers, 2022 reduced).
+5. Deduplicate exact and near-duplicate questions across all board-years while preserving each occurrence.
+6. Complete 2025 before moving to 2024, then 2023 down to 2016.
+
+## Status
+
+**2025: source recovery improved; question transcription still incomplete.**
+No final ten-year chapter-frequency totals or database-derived final suggestion should be published until the ledger and coverage matrix demonstrate adequate, independently checked question-level coverage.
