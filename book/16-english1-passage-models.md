@@ -133,7 +133,7 @@ A community library supports education by offering people a place to read and le
 
 | Column A | Column B | Column C |
 |---|---|---|
-| (a) A community library | (i) can help | (p) their knowledge. |
+| (a) A community library | (i) can help | (p) readers' knowledge. |
 | (b) Teachers | (ii) provides | (q) a quiet learning space. |
 | (c) Volunteers | (iii) arrange | (r) reading sessions. |
 | (d) Books and newspapers | (iv) broaden | (s) students with lessons. |
