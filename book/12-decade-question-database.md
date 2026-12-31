@@ -41,3 +41,400 @@
 
 ## বর্তমান বাস্তব অবস্থা
 `data/question-ledger.csv` বর্তমানে schema/header-সহ প্রস্তুত; এতে এখনো পূর্ণ দশ বছরের question rows নেই। তাই এই মুহূর্তে পূর্ণ ডেটাবেজ বা সম্পূর্ণ recurrence total দাবি করা হচ্ছে না। মূল প্রশ্নপত্র সংগ্রহ ও যাচাই শেষ হলেই এই অধ্যায়ের পূর্ণ টেবিল তৈরি হবে। কোনো অনুপস্থিত প্রশ্ন অনুমান করে যোগ করা যাবে না।
+
+## ৬. বর্তমানে বইয়ের ডেটাবেজে অন্তর্ভুক্ত প্রশ্ন-রেকর্ড (প্রাথমিক batch)
+
+নিচের ৩০টি রেকর্ড ২০২৫ সালের বাংলা ২য় পত্রের তিন বোর্ডের প্রথম ১০টি করে দৃশ্যমান MCQ metadata। এটি ২০১৬–২০২৫ পূর্ণ ডেটাবেজ নয়; কেবল বর্তমান সংগ্রহ-অগ্রগতির প্রকাশ্য appendix। প্রতিটি রেকর্ডে মূল CSV-এর প্রশ্ন-পরিচয়, উৎস-লোকেটর, যাচাই অবস্থা এবং syllabus mapping status বজায় আছে।
+
+### SSC25-DHK-BN2-MCQ-001
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Dhaka / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 1
+- অধ্যায়/উপবিষয়: বাচ্য / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-DHK-001 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 1 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Chapter tag transcribed; primary board scan not yet cross-checked.
+
+### SSC25-DHK-BN2-MCQ-002
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Dhaka / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 2
+- অধ্যায়/উপবিষয়: যতিচিহ্ন / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-DHK-002 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 2 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Chapter tag transcribed; primary board scan not yet cross-checked.
+
+### SSC25-DHK-BN2-MCQ-003
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Dhaka / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 3
+- অধ্যায়/উপবিষয়: বাগধারা / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-DHK-003 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 3 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Chapter tag transcribed; primary board scan not yet cross-checked.
+
+### SSC25-DHK-BN2-MCQ-004
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Dhaka / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 4
+- অধ্যায়/উপবিষয়: প্রতিশব্দ / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-DHK-004 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 4 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Chapter tag transcribed; primary board scan not yet cross-checked.
+
+### SSC25-DHK-BN2-MCQ-005
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Dhaka / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 5
+- অধ্যায়/উপবিষয়: বিপরীত শব্দ / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-DHK-005 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 5 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Chapter tag transcribed; primary board scan not yet cross-checked.
+
+### SSC25-DHK-BN2-MCQ-006
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Dhaka / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 6
+- অধ্যায়/উপবিষয়: ধ্বনি ও বর্ণ / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-DHK-006 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 6 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Chapter tag transcribed; primary board scan not yet cross-checked.
+
+### SSC25-DHK-BN2-MCQ-007
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Dhaka / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 7
+- অধ্যায়/উপবিষয়: সন্ধি / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-DHK-007 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 7 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Chapter tag transcribed; primary board scan not yet cross-checked.
+
+### SSC25-DHK-BN2-MCQ-008
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Dhaka / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 8
+- অধ্যায়/উপবিষয়: সমাস প্রক্রিয়ায় শব্দ গঠন / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-DHK-008 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 8 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Chapter tag transcribed; primary board scan not yet cross-checked.
+
+### SSC25-DHK-BN2-MCQ-009
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Dhaka / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 9
+- অধ্যায়/উপবিষয়: প্রত্যয় দিয়ে শব্দ গঠন / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-DHK-009 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 9 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Chapter tag transcribed; primary board scan not yet cross-checked.
+
+### SSC25-DHK-BN2-MCQ-010
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Dhaka / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 10
+- অধ্যায়/উপবিষয়: উপসর্গ দিয়ে শব্দ গঠন / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-DHK-010 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ঢাকা-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 10 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Chapter tag transcribed; primary board scan not yet cross-checked.
+
+### SSC25-MYM-BN2-MCQ-001
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Mymensingh / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 1
+- অধ্যায়/উপবিষয়: বাংলা ভাষার রীতি ও বিভাজন / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-MYM-001 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ময়মনসিংহ-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 1 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked.
+
+### SSC25-MYM-BN2-MCQ-002
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Mymensingh / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 2
+- অধ্যায়/উপবিষয়: বাংলা ভাষার রীতি ও বিভাজন / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-MYM-002 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ময়মনসিংহ-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 2 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked.
+
+### SSC25-MYM-BN2-MCQ-003
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Mymensingh / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 3
+- অধ্যায়/উপবিষয়: বাগযন্ত্র / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-MYM-003 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ময়মনসিংহ-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 3 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked.
+
+### SSC25-MYM-BN2-MCQ-004
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Mymensingh / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 4
+- অধ্যায়/উপবিষয়: প্রতিশব্দ / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-MYM-004 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ময়মনসিংহ-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 4 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked.
+
+### SSC25-MYM-BN2-MCQ-005
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Mymensingh / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 5
+- অধ্যায়/উপবিষয়: স্বরধ্বনি / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-MYM-005 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ময়মনসিংহ-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 5 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked.
+
+### SSC25-MYM-BN2-MCQ-006
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Mymensingh / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 6
+- অধ্যায়/উপবিষয়: সর্বনাম / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-MYM-006 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ময়মনসিংহ-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 6 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked.
+
+### SSC25-MYM-BN2-MCQ-007
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Mymensingh / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 7
+- অধ্যায়/উপবিষয়: বিশেষণ / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-MYM-007 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ময়মনসিংহ-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 7 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked.
+
+### SSC25-MYM-BN2-MCQ-008
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Mymensingh / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 8
+- অধ্যায়/উপবিষয়: সরল, জটিল ও যৌগিক বাক্য / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-MYM-008 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ময়মনসিংহ-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 8 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked.
+
+### SSC25-MYM-BN2-MCQ-009
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Mymensingh / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 9
+- অধ্যায়/উপবিষয়: ক্রিয়াবিশেষণ / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-MYM-009 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ময়মনসিংহ-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 9 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked.
+
+### SSC25-MYM-BN2-MCQ-010
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Mymensingh / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 10
+- অধ্যায়/উপবিষয়: যোজক / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-MYM-010 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-ময়মনসিংহ-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 10 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked.
+
+### SSC25-JES-BN2-MCQ-001
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Jessore / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 1
+- অধ্যায়/উপবিষয়: বাগযন্ত্র / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-JES-001 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-যশোর-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 1 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked; cross-board duplicate review pending.
+
+### SSC25-JES-BN2-MCQ-002
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Jessore / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 2
+- অধ্যায়/উপবিষয়: ধ্বনি ও বর্ণ / স্বরধ্বনি / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-JES-002 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-যশোর-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 2 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked; cross-board duplicate review pending.
+
+### SSC25-JES-BN2-MCQ-003
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Jessore / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 3
+- অধ্যায়/উপবিষয়: শব্দদ্বিত্ব / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-JES-003 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-যশোর-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 3 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked; cross-board duplicate review pending.
+
+### SSC25-JES-BN2-MCQ-004
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Jessore / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 4
+- অধ্যায়/উপবিষয়: বিশেষণ / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-JES-004 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-যশোর-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 4 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked; cross-board duplicate review pending.
+
+### SSC25-JES-BN2-MCQ-005
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Jessore / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 5
+- অধ্যায়/উপবিষয়: ধ্বনি ও বর্ণ / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-JES-005 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-যশোর-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 5 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked; cross-board duplicate review pending.
+
+### SSC25-JES-BN2-MCQ-006
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Jessore / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 6
+- অধ্যায়/উপবিষয়: ধ্বনি ও বর্ণ / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-JES-006 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-যশোর-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 6 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked; cross-board duplicate review pending.
+
+### SSC25-JES-BN2-MCQ-007
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Jessore / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 7
+- অধ্যায়/উপবিষয়: বর্ণের উচ্চারণ / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-JES-007 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-যশোর-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 7 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked; cross-board duplicate review pending.
+
+### SSC25-JES-BN2-MCQ-008
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Jessore / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 8
+- অধ্যায়/উপবিষয়: অনুসর্গ / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-JES-008 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-যশোর-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 8 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked; cross-board duplicate review pending.
+
+### SSC25-JES-BN2-MCQ-009
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Jessore / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 9
+- অধ্যায়/উপবিষয়: উপসর্গ দিয়ে শব্দ গঠন / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-JES-009 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-যশোর-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 9 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked; cross-board duplicate review pending.
+
+### SSC25-JES-BN2-MCQ-010
+- সাল/পরীক্ষার ধরন: 2025 / regular_full
+- বোর্ড ও পত্র: Jessore / Bangla 2nd
+- বিভাগ/প্রশ্ন নম্বর: MCQ / 10
+- অধ্যায়/উপবিষয়: প্রত্যয় দিয়ে শব্দ গঠন / —
+- প্রশ্নের ধরন: MCQ
+- Canonical ID / Duplicate group: SSC25-BN2-JES-010 / —
+- উৎস: Satt Academy — https://sattacademy.com/board-exams/বাংলা-২য়-পত্র-নবমদশম-শ্রেণি-মাধ্যমিক-যশোর-বোর্ড-2025/mcq
+- উৎস-লোকেটর: page 1, item 10 (HTML archive)
+- যাচাই/ট্রান্সক্রিপশন: B / metadata checked; full stem visible
+- উত্তর যাচাই / ২০২৭ সিলেবাস মিল: pending / review
+- নোট: Archive transcription; primary board scan not yet cross-checked; cross-board duplicate review pending.
+
+## ৭. এই batch-এর completeness warning
+এই appendix-এ ৩০টি রেকর্ড আছে; এগুলো কেবল ২০২৫ বাংলা ২য় পত্রের ঢাকা, ময়মনসিংহ ও যশোর বোর্ডের ৩০টি দৃশ্যমান প্রশ্নের মধ্যে প্রথম ১০টি করে। প্রতিটি বোর্ডের বাকি ২০টি MCQ, CQ/লিখিত অংশ, অন্য বিষয়, অন্য বছর ও অন্য বোর্ড এখনো সংগ্রহাধীন। সুতরাং এই batch-কে পূর্ণ দশ বছরের ডেটাবেজ বা পূর্ণ সাজেশন হিসেবে ব্যবহার করা যাবে না।
