@@ -1,6 +1,6 @@
 # SSC 2027 Bangla Second Paper — validation status
 
-**Status: first structured model bank drafted; 160 questions and model answers are present across eight topic areas. Full editorial sign-off is still pending.**
+**Status: first structured model bank drafted; all 160 questions and model answers received an AI-assisted editorial pass on 31 December 2026. The GitHub structural audit passes. Exact textbook line-by-line cross-check and independent teacher sign-off remain pending.**
 
 ## Confirmed assessment pattern
 
@@ -44,6 +44,23 @@ The first seven sections contain grammar-focused MCQs; the composition section h
 - Clarified direct-to-indirect speech with an explicit speaker/listener context.
 - Replaced a non-sandhi example with the genuine sandhi form `মহা + ঋষি = মহর্ষি`.
 - Built answer explanations for MCQs rather than listing only answer letters.
+
+
+## AI-assisted editorial pass — 31 December 2026
+
+All 160 prompts and their answer keys were reread after the structural bank was assembled. This pass checked whether the question stem has one defensible answer, whether the answer follows the stem, whether the example is within secondary-school grammar scope, and whether the composition answer responds to the assigned form.
+
+Corrections and refinements made:
+- Changed a non-transformational example (`হিম + আলয়`) in the Sandhi section to the standard sandhi example `মহা + ঋষি = মহর্ষি`.
+- Rephrased the Bengali consonant-classification question for `র` to ask the traditional textbook category `অন্তঃস্থ`, rather than mixing articulatory phonetics with school grammar categories.
+- Reframed the `দিয়ে` example as an instrumental postposition, not a বিভক্তি.
+- Replaced an ambiguous cause/instrument example with the clear `কলম দিয়ে চিঠি লেখে` instrumental relation.
+- Added two MCQs that test interpretation of explanatory passages/ideas, alongside sentence-condensation and proverb items.
+- Made the five spelling questions identify their target word so the stems are distinct.
+- Supplied complete source passages for all three summary/gist exercises; earlier prompts had only incomplete opening fragments.
+- Added an explicit speaker/listener context to the indirect-speech question.
+
+The editorial pass did not use a board-paper recurrence database. It is not a substitute for a specialist teacher's review or a line-by-line comparison with the exact NCTB textbook.
 
 ## Automated GitHub safeguard
 
