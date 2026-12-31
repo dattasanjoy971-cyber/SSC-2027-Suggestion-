@@ -55,48 +55,111 @@ The current Class 9–10 *English for Today* contents index lists 17 units and 7
 
 ### Lesson 1.1 — “Mr. Moti” (Rahad Abir)
 
-1. **Who is Sonabhan?**  
-   **Answer:** She is Ameen’s mother, who has raised him and cares deeply for him.
-2. **How old is Ameen when the war begins?**  
-   **Answer:** He is seventeen.
-3. **Why does Ameen say he wants to leave home?**  
-   **Answer:** He announces that he wants to join the war and return after training.
-4. **Why does Sonabhan have difficulty sleeping after Ameen’s announcement?**  
-   **Answer:** She is worried about being left alone and fears for her son’s safety.
-5. **What does Ameen take to the market?**  
-   **Answer:** He takes eggs, areca nuts and a bottle gourd to sell.
-6. **What does Sonabhan realise while watching Ameen leave?**  
-   **Answer:** She realises that her son has grown into a young man and resembles his late father.
-7. **What kind of activities fascinate Ameen?**  
-   **Answer:** He is fascinated by competitive fighting and contests such as bullfighting, cockfighting and boat racing.
-8. **Why do neighbours sometimes complain about Ameen?**  
-   **Answer:** As a boy, he gets into mischief, including taking date juice from neighbours.
-9. **How does Sonabhan respond to complaints about her son?**  
-   **Answer:** She apologises and, when she can, offers eggs to the complainants’ families.
-10. **Why does Sonabhan visit Ameen’s room at night?**  
-    **Answer:** She wants to look at her sleeping son and express the affection she feels for him.
-11. **Why does Sonabhan refuse to lend Moti to the boys?**  
-    **Answer:** She regards Moti as her own son and does not want him used for cockfighting.
-12. **Why does she briefly keep Moti confined?**  
-    **Answer:** She wants to prevent him from causing trouble at a neighbour’s house.
-13. **What happens to Moti?**  
-    **Answer:** Moti dies, leaving Sonabhan devastated.
-14. **Where does Sonabhan bury Moti?**  
-    **Answer:** She lays him to rest beside her husband’s grave.
-15. **What does the empty house at the end symbolise?**  
-    **Answer:** It reflects Sonabhan’s grief and the emotional emptiness caused by Moti’s death and Ameen’s absence.
-16. **Choose the best meaning of “stubbornness”.**  
-    (A) Flexibility (B) Obstinacy (C) Generosity (D) Patience  
-    **Answer: (B) Obstinacy.**
-17. **Choose the closest meaning of “forlorn”.**  
-    (A) Cheerful (B) Lonely and sad (C) Energetic (D) Proud  
+#### Part A — 20 MCQs
+
+1. Who is Sonabhan?  
+   (A) Ameen's sister (B) Ameen's mother (C) Ameen's teacher (D) Ameen's neighbour  
+   **Answer: (B) Ameen's mother.**
+2. How old is Ameen when the war begins?  
+   (A) Fifteen (B) Sixteen (C) Seventeen (D) Eighteen  
+   **Answer: (C) Seventeen.**
+3. What does Ameen want to do?  
+   (A) Move to a city (B) Join the war (C) Become a trader (D) Leave school permanently  
+   **Answer: (B) Join the war.**
+4. Why is Sonabhan anxious after Ameen's announcement?  
+   (A) She fears for his safety (B) She wants to sell the house (C) She is angry with a neighbour (D) She has lost her work  
+   **Answer: (A) She fears for his safety.**
+5. What does Ameen take to the market?  
+   (A) Fish and rice (B) Eggs, areca nuts and a bottle gourd (C) Flowers and fruit (D) Milk and vegetables  
+   **Answer: (B) Eggs, areca nuts and a bottle gourd.**
+6. Whom does Ameen resemble as he grows older?  
+   (A) His uncle (B) His grandfather (C) His late father (D) His teacher  
+   **Answer: (C) His late father.**
+7. Which activity is associated with Ameen's interests?  
+   (A) Boat racing (B) Painting (C) Chess (D) Gardening  
+   **Answer: (A) Boat racing.**
+8. What childhood behaviour sometimes causes complaints about Ameen?  
+   (A) Taking date juice from neighbours (B) Breaking school windows (C) Stealing books (D) Missing examinations  
+   **Answer: (A) Taking date juice from neighbours.**
+9. How does Sonabhan respond to some neighbours' complaints?  
+   (A) She argues with them (B) She apologises and offers eggs when possible (C) She leaves the village (D) She ignores everyone  
+   **Answer: (B) She apologises and offers eggs when possible.**
+10. Why does Sonabhan visit Ameen's room at night?  
+    (A) To wake him for work (B) To check the door (C) To look at her sleeping son affectionately (D) To search for money  
+    **Answer: (C) To look at her sleeping son affectionately.**
+11. Why does Sonabhan refuse to lend Moti to the boys?  
+    (A) Moti is ill (B) She does not want him used for cockfighting (C) Moti belongs to a neighbour (D) She wants to sell him  
+    **Answer: (B) She does not want him used for cockfighting.**
+12. How does Sonabhan regard Moti?  
+    (A) As a burden (B) As a stranger (C) As a member of her family (D) As a farm tool  
+    **Answer: (C) As a member of her family.**
+13. Why does Sonabhan temporarily confine Moti?  
+    (A) To prevent trouble at a neighbour's house (B) To train him for a race (C) To prepare him for sale (D) To hide him from Ameen  
+    **Answer: (A) To prevent trouble at a neighbour's house.**
+14. What happens to Moti?  
+    (A) He is sold (B) He runs away (C) He dies (D) He is given to Ameen  
+    **Answer: (C) He dies.**
+15. Where does Sonabhan bury Moti?  
+    (A) Near the river (B) Beside her husband's grave (C) In the market (D) Behind the school  
+    **Answer: (B) Beside her husband's grave.**
+16. What does “forlorn” most nearly mean?  
+    (A) Cheerful (B) Lonely and sad (C) Careless (D) Proud  
     **Answer: (B) Lonely and sad.**
-18. **What does the story suggest about Sonabhan’s relationship with Moti?**  
-    **Answer:** Her attachment to Moti is maternal; she treats him as a member of her family.
-19. **How does the story connect human and animal life?**  
-    **Answer:** It shows that animals can become emotionally significant companions and that people may love and mourn them like family members.
-20. **State one central theme of “Mr. Moti”.**  
-    **Answer:** The story explores maternal love, attachment, loneliness and the emotional bond between humans and animals.
+17. What does Sonabhan's attachment to Moti chiefly reveal?  
+    (A) Her interest in business (B) Her capacity for deep affection (C) Her fear of neighbours (D) Her dislike of animals  
+    **Answer: (B) Her capacity for deep affection.**
+18. Which theme is central to the story?  
+    (A) Industrial development (B) Maternal love and loneliness (C) Political competition (D) City life  
+    **Answer: (B) Maternal love and loneliness.**
+19. What contributes to the emptiness Sonabhan feels?  
+    (A) Ameen's absence and Moti's death (B) A new job (C) A village festival (D) A journey to the market  
+    **Answer: (A) Ameen's absence and Moti's death.**
+20. What human-animal relationship does the story highlight?  
+    (A) Animals are only property (B) Animals can become beloved family companions (C) Animals cannot form emotional bonds (D) Animals are unrelated to family life  
+    **Answer: (B) Animals can become beloved family companions.**
+
+#### Part B — 20 Written questions with model answers
+
+1. **Who is Sonabhan, and what is her family situation?**  
+   **Answer:** Sonabhan is Ameen's mother. She lives with her son and carries the memories of her late husband. Her affection for Ameen and Moti gives emotional meaning to her household.
+2. **Why does Ameen decide to leave home?**  
+   **Answer:** Ameen tells his mother that he wants to join the war. His decision reflects his desire to take part in the struggle, although it creates anxiety for Sonabhan.
+3. **Describe Sonabhan's feelings after hearing Ameen's decision.**  
+   **Answer:** She becomes restless and cannot sleep easily. She fears losing her son and worries about facing life alone. Her reaction shows the depth of a mother's love.
+4. **What details show that Ameen has grown up?**  
+   **Answer:** Sonabhan notices his maturity and strength and sees that he resembles his late father. These details make her realise that the child she raised has become a young man.
+5. **What does Ameen take to the market, and what does this suggest about his daily life?**  
+   **Answer:** He takes eggs, areca nuts and a bottle gourd. The details suggest a simple rural household in which family members take part in everyday work and trade.
+6. **What childhood habits of Ameen are mentioned in the story?**  
+   **Answer:** Ameen is described as mischievous. One example is taking date juice from neighbours, which sometimes leads them to complain to Sonabhan.
+7. **How does Sonabhan deal with complaints about Ameen?**  
+   **Answer:** She apologises to the neighbours and sometimes offers eggs to their families. Her response shows that she tries to maintain good relations while caring for her son.
+8. **Why is Moti important to Sonabhan?**  
+   **Answer:** Moti is not merely an animal to her. She loves him as a family member and gives him affection similar to the care she gives her son.
+9. **Why does Sonabhan refuse to lend Moti to the boys?**  
+   **Answer:** She does not want Moti to be used for cockfighting. Her refusal reflects her protective attitude and her belief that Moti should not be exposed to harm.
+10. **Why does Sonabhan confine Moti for a short time?**  
+    **Answer:** She wants to prevent him from causing trouble at a neighbour's house. Her action is intended to protect him and avoid conflict with others.
+11. **Explain the significance of Moti's death.**  
+    **Answer:** Moti's death removes a beloved companion from Sonabhan's life. It deepens her loneliness and makes the house feel emotionally empty.
+12. **Why does Sonabhan bury Moti beside her husband's grave?**  
+    **Answer:** The burial place reflects how deeply she values Moti. By placing him beside her husband, she symbolically includes him within the family circle.
+13. **How does the story portray maternal love?**  
+    **Answer:** Sonabhan worries about Ameen's safety, watches over him with affection and protects Moti as if he were her child. Her actions show that maternal love is expressed through care, sacrifice and emotional attachment.
+14. **Discuss the theme of loneliness in “Mr. Moti”.**  
+    **Answer:** Sonabhan faces loneliness because her husband has died and Ameen plans to leave. Moti's death adds to her sorrow. The story presents loneliness as the result of losing close relationships and companionship.
+15. **How does the rural setting contribute to the story?**  
+    **Answer:** The market, neighbours, household produce and village activities create a recognisable rural environment. These details make the characters' relationships and everyday struggles more realistic.
+16. **What does Ameen's resemblance to his father suggest?**  
+    **Answer:** It connects the present with the past. Sonabhan sees her late husband in her grown-up son, which intensifies her affection and emotional memories.
+17. **What does Sonabhan's treatment of Moti reveal about her character?**  
+    **Answer:** It reveals that she is compassionate, protective and capable of forming deep emotional bonds. She treats Moti with dignity and affection rather than as an object.
+18. **Explain the relationship between Moti's death and the story's ending.**  
+    **Answer:** Moti's death leaves Sonabhan without a companion at a time when Ameen is also away. The ending therefore emphasises grief, absence and the emptiness of her home.
+19. **What lesson can readers learn from the story?**  
+    **Answer:** Readers can learn to value affection, companionship and responsibility towards living beings. The story also reminds us that animals can be important members of a household.
+20. **Write a short critical appreciation of “Mr. Moti”.**  
+    **Answer:** “Mr. Moti” is an emotional story about a mother's love, rural life and the bond between humans and animals. Through Sonabhan, Ameen and Moti, the writer explores affection, separation and grief. The simple incidents of everyday life gradually reveal the depth of Sonabhan's loneliness. The story encourages readers to respect emotional bonds and treat animals with kindness.
 
 ### Lesson 1.2 — “Girl” (Jamaica Kincaid)
 
