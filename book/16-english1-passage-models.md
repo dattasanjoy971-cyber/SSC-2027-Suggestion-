@@ -24,9 +24,16 @@ English First Paper is 100 marks: Reading 70 + Writing 30. The passage practice 
 |---|---:|---:|
 | Seen Passage Models | 20 | 8 reviewed; 12 draft |
 | Unseen Passage Models | 20 | 8 reviewed; 12 draft |
-| **Total** | **40** | **8 reviewed; 32 draft** |
+| **Total** | **40** | **16 reviewed; 24 draft** |
 
-The earlier lesson-wise 20 MCQ + 20 written sets are supplementary material only. They do not count as any of the 40 passage models. Pairs 05–20 are retained as working drafts pending syllabus-source alignment and item-by-item editorial verification; their presence does not mean they are complete.
+The earlier lesson-wise 20 MCQ + 20 written sets are supplementary material only. They do not count as any of the 40 passage models. Pairs 09–20 remain working drafts pending syllabus-source alignment and item-by-item editorial verification. Pairs 01–08 have undergone an initial editorial pass; this is not independent subject-expert certification.
+
+
+## SSC 2027 syllabus coverage control
+
+The Seen passages are being mapped to the revised SSC 2027 English First Paper syllabus, not to the whole English For Today textbook indiscriminately. The listed units are Unit 1 (Sense of Self), Unit 2 (Climate Change), Unit 3 (Pastimes), Unit 6 (Our Neighbours), Unit 10 (Dreams), Unit 11 (Reading from English Literature), Unit 13 (Loneliness) and Unit 16 (Graffiti). Pairs 01–08 currently map to Unit 1, Unit 2, Unit 3, Unit 6 and Unit 10. Pairs 09–20 must be rebuilt around prescribed lessons from Units 11 and 13 and the applicable Unit 16 syllabus treatment; unrelated topics such as food adulteration, road safety or the Padma Bridge are not accepted as Seen-passage syllabus coverage unless the official syllabus explicitly includes them.
+
+Syllabus reference used for the lesson mapping: https://www.babarenglish.com/post/ssc-english-1st-syllabus-2026 (SSC Examination 2027, Subject Code 107; revised syllabus and listed units/lessons). Confirm against the latest official NCTB/education-board notice before final print.
 
 ## Model Pair 01
 
@@ -352,7 +359,7 @@ Safe drinking water protects health, but clear-looking water may still contain g
 
 ## Model Pair 04
 
-### A. Seen Passage Model 04 — “Human Being and Climate”
+### A. Seen Passage Model 04 — “Man and Climate”
 
 *Textbook-topic practice adaptation:* Newly authored for examination practice; not a verbatim textbook extract.
 
