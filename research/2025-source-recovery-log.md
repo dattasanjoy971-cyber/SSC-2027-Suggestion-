@@ -63,3 +63,25 @@ These are **topic-level overlaps**, not yet confirmed canonical duplicate groups
 
 **2025: source recovery improved; question transcription still incomplete.**
 No final ten-year chapter-frequency totals or database-derived final suggestion should be published until the ledger and coverage matrix demonstrate adequate, independently checked question-level coverage.
+
+## Dhaka English First Paper — item-level locator transcription (new)
+
+The Dhaka Board 2025 paper was read from the secondary compilation PDF, printed pages 135–137 (PDF pages 1–3). The item structure was entered into `data/question-ledger.csv` as 41 independently markable metadata records:
+
+| Component | Records |
+|---|---:|
+| Q1 MCQ sub-items | 7 |
+| Q2 short-answer sub-items | 5 |
+| Q3 gap-fill blanks | 5 |
+| Q4 information-transfer blanks | 5 |
+| Q5 summary task | 1 |
+| Q6 matching sentences | 5 |
+| Q7 rearrangement fragments | 8 |
+| Q8 paragraph prompt | 1 |
+| Q9 completing-story prompt | 1 |
+| Q10 chart-description prompt | 1 |
+| Q11 email prompt | 1 |
+| Q12 dialogue prompt | 1 |
+| **Total** | **41** |
+
+The ledger stores question number, independently markable sub-item locator, topic, question type, page locator and source provenance. It does **not** reproduce the full question text. The MCQ answers and written model answers have not been independently verified. Verification level remains B because the source is a secondary compilation; primary board scan cross-check is pending. The coverage matrix now records 41 transcribed metadata records and zero answer-verified records for this paper. This must not be interpreted as a fully verified paper or as 41 verbatim question stems.
