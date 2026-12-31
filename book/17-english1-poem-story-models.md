@@ -410,7 +410,7 @@ The questions and answers below are original practice material written in our ow
 ### Question 9. Answer any five of the following questions from the stories in your textbook. (2×5=10)
 
 1. Why is the title “Mr. Moti” significant?
-   **Model answer:** Moti is an animal, yet Sonabhan treats him with the affection usually given to a family member. The title draws attention to the unusual importance of this companion in her life.
+   **Model answer:** Moti is a rooster, yet Sonabhan treats him with the affection usually given to a family member. The title draws attention to the unusual importance of this companion in her life.
 2. How could Rosamond have avoided her disappointment?
    **Model answer:** She could have examined the jar carefully and considered the condition of her shoes before deciding. Listening to her mother's advice would have helped her make a wiser choice.
 3. Why does the story present Antonio as a loyal friend?
