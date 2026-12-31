@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Structural and item-count audit for the English First Paper passage bank."""
 from pathlib import Path
+from collections import Counter
 import re
 import sys
 
@@ -39,6 +40,8 @@ for n in seen:
     answers = re.findall(r"\d+\(([a-d])\)", key.group(1)) if key else []
     if len(answers) != 7:
         errors.append(f"Seen Model {n}: answer key must contain 7 MCQ answers")
+    elif max(Counter(answers).values()) > 3:
+        errors.append(f"Seen Model {n}: MCQ correct options are too concentrated in one position")
     model_answers = block.split("**Model answers**", 1)[-1].split("#### Question 3.", 1)[0]
     gap_answers = block.split("**Answers:**", 1)[-1]
     if len(re.findall(r"^\d+\.", model_answers, re.M)) != 5:
