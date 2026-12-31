@@ -26,7 +26,7 @@ English First Paper is 100 marks: Reading 70 + Writing 30. The passage practice 
 | Unseen Passage Models | 20 | 12 reviewed; 8 draft |
 | **Total** | **40** | **24 reviewed; 16 draft** |
 
-The earlier lesson-wise 20 MCQ + 20 written sets are supplementary material only. They do not count as any of the 40 passage models. Pairs 13–20 remain working drafts pending syllabus-source alignment and item-by-item editorial verification. Pairs 01–08 have undergone an initial editorial pass; this is not independent subject-expert certification.
+The earlier lesson-wise 20 MCQ + 20 written sets are supplementary material only. They do not count as any of the 40 passage models. Pairs 13–20 remain working drafts pending syllabus-source alignment and item-by-item editorial verification. Pairs 01–12 have undergone an initial editorial pass; this is not independent subject-expert certification.
 
 
 ## SSC 2027 syllabus coverage control
