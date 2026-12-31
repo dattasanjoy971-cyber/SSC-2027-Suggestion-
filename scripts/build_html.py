@@ -52,7 +52,7 @@ def render_md(text):
             para.append(line)
     flush()
     if in_list: out.append("</ol>")
-    return "\\n".join(out)
+    return "\n".join(out)
 
 def main():
     files=[p for p in sorted(BOOK.glob("*.md")) if re.match(r"^(0[1-9]|10|11|14|15|16|17|18)-",p.name)]
@@ -84,7 +84,7 @@ blockquote{border-left:4px solid #c49b50;padding:.5rem 1rem;background:#f7f9fb}
 <p>SSC 2027 | SUGGESTION &amp; ANSWER BOOK</p>
 <p>বাংলা ১ম ও ২য় • ইংরেজি ১ম ও ২য় • সাধারণ গণিত • পদার্থবিজ্ঞান • রসায়ন • জীববিজ্ঞান</p>
 <p><strong>প্রস্তুতকারক: সঞ্জয় দত্ত</strong></p></header>
-"""+"\\n".join(body)+"</main></body></html>"
+"""+"\n".join(body)+"</main></body></html>"
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text(html,encoding="utf-8")
     print(f"Created {OUT} ({OUT.stat().st_size} bytes; {len(files)} chapters)")
