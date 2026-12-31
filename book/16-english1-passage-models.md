@@ -560,7 +560,7 @@ Community radio can help people in coastal areas prepare for cyclones. Local pre
 (g) Volunteers helped people needing assistance.  
 (h) People followed evacuation advice when required.
 
-**Correct order:** b,f,d,a,g,h,c,e.
+**Correct order:** b,f,d,a,g,c,h,e.
 
 ---
 
@@ -646,7 +646,7 @@ A school in a crowded town converted an unused rooftop into a garden. Before sta
 (g) Groups began watering the plants.  
 (h) The rooftop became an outdoor classroom.
 
-**Correct order:** b,d,a,f,c,h,e,g.
+**Correct order:** b,d,a,f,g,c,h,e.
 
 ---
 
