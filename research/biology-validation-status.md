@@ -47,3 +47,33 @@ The 2027 Biology index confirms the 14 chapter sequence, while the biotechnology
 ## Historical paper database status
 
 Discovered archive indexes for Biology 2017, 2019, 2021 and 2023 are recorded in `data/source-discovery-log.csv`. These are discovery leads, not completed transcriptions. The sources are secondary archives; original board scans, complete question transcription, answer verification, canonical IDs and duplicate grouping remain outstanding. The 2021 special/limited exam remains separately classified and must not be weighted like regular full examinations.
+
+
+## Additional focused review — 31 December 2026
+
+A second editorial pass identified and corrected three issues in the Biology bank:
+- Chapter 1, Q8 asked for two branches but its answer listed three. The answer now clearly gives the two requested branches and identifies microbiology separately as another important specialised branch.
+- Chapter 1, Q19 repeated the taxonomy-order question already asked in Q13. It now asks for the human taxonomic classification from species to kingdom, with *Homo sapiens*, *Homo*, Hominidae, Primates, Mammalia, Chordata and Animalia.
+- Chapter 14, Q20 substantially duplicated Q8 on constructing recombinant DNA. It now asks about selection of transformed host cells, vector/DNA replication and expression of the inserted gene.
+
+The Biology bank still contains exactly 20 questions and 20 answer markers in each of its 14 chapter sections (280 total). This count is structural only; it is not evidence that all answers have passed expert review.
+
+## Assessment pattern and syllabus crosswalk
+
+The SSC 2027 Biology assessment structure is reported as 100 marks: theory 75 (creative 40, short-answer 10, MCQ 25) and practical 25. The official NCTB subject-wise assessment/mark-distribution notice is dated 6 February 2025; the linked government-hosted PDF could not be opened directly during this review. A secondary page reproducing the breakdown and a textbook chapter overview is recorded here:
+- https://www.shikkhaweb.com/en/ssc/2027/syllabus/biology
+- https://www.shikkhaweb.com/en/book/class-9-10/biology-9-10
+- Official NCTB portal: https://nctb.gov.bd/
+
+The 14 chapter headings in the bank are the detailed textbook sequence; secondary syllabus guides sometimes group related chapters together (for example gaseous exchange with excretion, and reproduction with heredity/evolution). The bank must preserve the textbook's actual chapter boundaries while mapping every question to the official 2027 full-syllabus scope. The practical 25-mark component also needs a separate coverage check; it must not be implied that the 280 written practice questions cover practical assessment.
+
+## Remaining sign-off gates
+
+- Line-by-line scientific fact and answer-key review across all 280 items is not complete.
+- Compare every item against the relevant textbook chapter/lesson and the latest official 2027 subject-specific notice/corrigenda; do not rely solely on secondary summaries.
+- Review all diagrams, labelled structures, practical tasks and experimental observations; add a practical-preparation section if the prescribed assessment requires it.
+- Recheck numerical and process details, including respiration/ATP, genetics, blood circulation, nephron function, endocrine control and reproduction.
+- Obtain independent subject-specialist review before marking the Biology subject complete.
+- Keep all 280 newly authored model questions clearly distinguished from historical board questions and recurrence-derived material.
+
+**Decision:** Biology is not signed off, and work on the next subject must not begin until these gates are completed.
