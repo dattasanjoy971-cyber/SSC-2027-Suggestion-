@@ -83,3 +83,14 @@ The new book therefore uses “high-priority practice” only for skills support
 - English 2nd writing: paragraph 10; email/letter/application 10; short composition 20.
 - Primary NCTB-titled assessment notice: https://bkhsl.edu.bd/uploads/file_uploads/ssc_exam_2027.pdf
 - Government e-Gov Cloud copy: https://drive.egovcloud.gov.bd/index.php/s/gFsEkHX33WKLut2/download
+
+
+## 7. Public 2027 suggestion-page cross-check (editorial, not primary evidence)
+The following pages were reviewed to widen the topic pool beyond the raw archive indexes:
+- Suggestion BD Bangla 2nd 2027: paragraph topics, summaries/gists, amplification, applications, personal letters, reports, essays and sample MCQs. https://suggestion.bd/ssc-bangla-2nd-paper-suggestion/
+- Suggestion BD combined Bangla 2027: application/letters and paragraph/essay suggestions. https://suggestion.bd/ssc-bangla-suggestion/
+- Babar English 2nd 2027 suggestion: grammar task list, paragraph topic list with cited board/year appearances, email/letter/application and composition. https://www.babarenglish.com/post/ssc-english-2nd-paper-suggestion-2026
+- Suggestion BD English 2nd 2027: grammar topics and writing topics. https://suggestion.bd/ssc-english-2nd-paper-suggestion/
+- Haque Academy 2027 English suggestion: paragraph topics, transformations and writing priorities. https://www.haqueacademy.net/ssc-examination-2027-english-suggestion/
+
+**Use policy:** These pages contribute topic candidates and revision coverage only. Their “guaranteed common”, “99%”, or other promotional language is not statistical evidence. Babar’s displayed paragraph totals (e.g. Tree Plantation 16, Load Shedding 15, Book Fair 15, School Library 12) are the publisher's claimed cumulative board appearances and may include years outside 2016–2025; this audit has not independently opened and recounted every cited board paper. They are not presented as the project's verified decade frequency. Old suggestion pages also include obsolete question numbers and formats; only topic ideas compatible with the official 2027 NCTB structure were retained.
