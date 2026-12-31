@@ -125,3 +125,10 @@ Ledger-এ এখন মোট ৫০টি প্রশ্ন occurrence metada
 - English 1st ঢাকা ২০২৫: May Day/Events and Festivals passage-এর ৭ MCQ metadata।
 
 এগুলো কেবল ২০২৫ সালের এক বোর্ডের দৃশ্যমান নমুনা। সাহিত্য পাঠের recurrence, English unit frequency বা A/B/C priority হিসাব করার মতো দশ বছরের denominator নেই। পূর্ণ সাজেশন প্রকাশের আগে বাকি MCQ/CQ, অন্যান্য বোর্ড এবং ২০১৬–২০২৫ সব eligible বছর সংগ্রহ করতে হবে।
+
+## ১০. রসায়ন, জীববিজ্ঞান ও English 2nd-এর প্রাথমিক evidence snapshot
+- **রসায়ন ঢাকা ২০২৫:** দৃশ্যমান প্রথম ১০ MCQ-তে পর্যায় সারণি, রসায়ন ও শক্তি, রাসায়নিক বন্ধন, এসিড-ক্ষারক সমতা, মোলের ধারণা, রাসায়নিক বিক্রিয়া ও খনিজ সম্পদ এসেছে।
+- **জীববিজ্ঞান ঢাকা ২০২৫:** প্রথম ১০ MCQ-তে জীবনীশক্তি, পরিবেশ, রেচন, চলন, সমন্বয়, প্রজনন, পুষ্টি-পরিপাক ও গ্যাসীয় বিনিময় ট্যাগ আছে।
+- **English 2nd ঢাকা ২০২৫:** প্রথম পাঁচটি written item grammar-task type অনুযায়ী gap filling, sentence making, verb forms ও narration কভার করে।
+
+এগুলো এক বছরের আংশিক পৃষ্ঠা-নমুনা; কোনো chapter priority বা পূর্ণ সাজেশন নয়। ২০১৬–২০২৫-এর সব eligible board-year-paper cell সংগ্রহ, dedup ও answer verification ছাড়া final priority প্রকাশ করা হবে না।
