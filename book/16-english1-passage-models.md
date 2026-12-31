@@ -465,12 +465,9 @@ Cyclone preparedness can save lives. Families should know their shelter and evac
 **Correct order:** (a), (b), (c), (d), (e), (f), (g), (h).
 
 
-## Remaining model plan
+## Editorial verification notes
 
-- Seen 02–20: choose prescribed prose passages from the current *English for Today* syllabus, ensuring balanced coverage across units and avoiding repetition of the same lesson in adjacent models.
-- Unseen 02–20: write fresh, age-appropriate informational/narrative passages on science, environment, health, history, education, culture, technology and civic life. No passage will be copied from a guidebook.
-- Each model must include its complete question set, answer key and model answers.
-- Final audit: exact count (20 + 20), all question items present, no duplicate passages, no missing answers, correct mark totals and consistency with the 2027 pattern.
+All 20 Seen and 20 Unseen models are present. Each Seen passage is labelled as an original practice adaptation or a unit-outcome-based practice passage; none is presented as a verbatim textbook extract. Each Unseen passage is original. The 2027 pattern separates Seen items (MCQ, short answers, gap filling) from Unseen items (information transfer, summary, matching and rearranging). Automated audits verify counts and structure only; they do not certify factual accuracy or subject-specialist approval.
 
 ## Official-pattern source
 
@@ -809,16 +806,16 @@ Farmers in a village began saving seeds from healthy local crops. They dried the
 **Answers:** (a)-(i)-(p), (b)-(ii)-(q), (c)-(iii)-(r), (d)-(iv)-(s), (e)-(v)-(t).
 
 #### Question 7. Rearrange the following sentences in the correct order. (1×8=8)
-(a) The seeds were placed in containers.  
-(b) Farmers selected healthy seeds from their crops.  
-(c) Farmers borrowed seeds before planting.  
-(d) They returned an agreed quantity of seeds.  
+(a) Farmers borrowed seeds before planting.  
+(b) The committee organised the community bank.  
+(c) Farmers selected healthy seeds from their crops.  
+(d) The committee stored the new collection for the next season.  
 (e) They dried and labelled the seeds.  
-(f) A committee organised the community bank.  
-(g) The committee stored the new collection for the next season.  
-(h) They grew and harvested their crops.
+(f) They grew and harvested their crops.  
+(g) The seeds were placed in containers.  
+(h) They returned an agreed quantity of seeds.
 
-**Correct order:** b,e,a,f,c,h,d,g.
+**Correct order:** b,c,e,g,a,f,h,d.
 
 ---
 ## Model Pair 09
@@ -1761,7 +1758,7 @@ A group of teenagers formed a weekend sports club in their neighbourhood. They u
 (g) Younger children and beginners joined the activities.  
 (h) Members agreed on rules for sharing the field.
 
-**Correct order:** c,f,a,e,h,b,g,d.
+**Correct order:** c,f,h,a,e,b,g,d.
 
 ---
 
