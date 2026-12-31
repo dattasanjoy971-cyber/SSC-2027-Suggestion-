@@ -339,3 +339,27 @@ ExaminerPro-র প্রকাশিত chapter-tag summary থেকে নি
 - English For Today: https://examinerpro.com/ssc/english-for-today
 
 **সিদ্ধান্ত:** বিজ্ঞান ও সাধারণ গণিতের চার বিষয়ের all-board archive aggregate এখন পাওয়া গেছে; কিন্তু এটি “প্রতিটি প্রশ্নপত্রের স্বাধীনভাবে যাচাইকৃত unique item census” নয়। ভাষা-পত্রের জন্যও পূর্ণ ১০ বছরের board-wise paper census বাকি। তাই চূড়ান্ত সাজেশন তৈরিতে archive aggregate-কে corroborating evidence হিসেবে ব্যবহার করতে হবে, একমাত্র ভিত্তি হিসেবে নয়।
+
+## ১১. ভাষা-পত্রের নতুন all-board source coverage (৩১ ডিসেম্বর ২০২৬)
+
+### English 2nd Paper
+- Babar English-এর SSC English 2nd archive-এ ২০১৬–২০২৫ বছরভিত্তিক index পাওয়া গেছে। ২০২৫ সালে ৫টি বোর্ডের আলাদা প্রশ্ন, ২০২৪ ও ২০২৩ সালে ৮–৯ বোর্ডের পৃথক প্রশ্ন, ২০২২ সালে ৭ বোর্ড, ২০২০ সালে ৭ বোর্ড এবং ২০১৯ সালে ৮ বোর্ডের আলাদা প্রশ্নের লিংক তালিকাভুক্ত। ২০১৮, ২০১৭ ও ২০১৬-এর জন্য বছরভিত্তিক archive index রয়েছে; এই তালিকা একা দিয়ে সব বোর্ডের পূর্ণ কভারেজ প্রমাণিত হয় না।
+- TeachingBD24-এ ২০১৬ ও ২০১৭ সালের all-board English 2nd question index আছে; দৃশ্যমান তালিকায় আটটি সাধারণ শিক্ষা বোর্ডের নাম রয়েছে।
+- Satt Academy-র ঢাকা বোর্ড English 2nd archive-এ ২০১৯, ২০২০, ২০২২, ২০২৩, ২০২৪ ও ২০২৫-এর CQ item counts যথাক্রমে ৩৪, ৩৫, ১৮, ৩৪, ৩৫ ও ৩৫ দেখানো হয়েছে। এগুলো platform question-bank counts; মূল প্রশ্নপত্রের verified counts নয়। ২০২১ নেই, এবং ২০২২ reduced-syllabus year আলাদা থাকবে।
+
+### বাংলা ২য় পত্র
+- Satt Academy-র ২০২৪ all-board বাংলা ২য় পত্র index-এ বোর্ডভিত্তিক MCQ ৩০ এবং CQ ১৯ item দেখানো হয়েছে। এটি ২০২৪-এর archive coverage, দশ বছরের census নয়।
+- 10 Minute School-এর ২০১৬ all-board Bangla 2nd solution collection-এ ঢাকা, কুমিল্লা, চট্টগ্রাম, রাজশাহী, যশোর, বরিশাল, সিলেট ও দিনাজপুর বোর্ডের প্রশ্ন-সমাধান থাকার কথা বলা হয়েছে। মূল প্রশ্ন/সমাধানের প্রতিটি পৃষ্ঠা আলাদাভাবে যাচাই না করা পর্যন্ত এটিকে index-level evidence ধরা হবে।
+
+### বর্তমান সিদ্ধান্ত ও ঘাটতি
+- English 2nd Paper-এর জন্য ২০১৬–২০২৫-এর একাধিক archive index এখন পাওয়া গেছে; তবু সব ৯ বোর্ডের প্রত্যেক সাল, অনুপস্থিত বছর, মূল প্রশ্নের পূর্ণতা এবং question-level duplicate যাচাই হয়নি।
+- Bangla 2nd Paper-এর জন্য ২০১৬ ও ২০২৪-এর all-board index এবং grammar MCQ topic bank পাওয়া গেছে; ২০১৭–২০২৫-এর প্রতিটি বোর্ডের complete paper census এখনও অসম্পূর্ণ।
+- তাই কোনো ভাষা-পত্রের জন্য এখনো নির্ভুল “১০ বছরের মোট unique প্রশ্ন” বা শতকরা অধ্যায়-পুনরাবৃত্তি ঘোষণা করা হচ্ছে না।
+
+**নতুন উৎস:**
+- Babar English SSC English 2nd archive: https://www.babarenglish.com/ssc-2/ssc-board-questions
+- TeachingBD24 English 2nd 2016: https://teachingbd24.com/ssc-board-english-2nd-paper-board-question-2016/
+- TeachingBD24 English 2nd 2017: https://teachingbd24.com/ssc-all-board-english-2nd-paper-board-question-2017/
+- Satt Academy Dhaka English 2nd archive: https://sattacademy.com/board-exams/নবম-দশম-শ্রেণি-মাধ্যমিক?board=ঢাকা-বোর্ড&subject=english-grammar-composition
+- Satt Academy 2024 Bangla 2nd all-board: https://sattacademy.com/board-exams/নবম-দশম-শ্রেণি-মাধ্যমিক?subject=বাংলা-ভাষার-ব্যাকরণ-ও-নির্মিতি-নতুন-সংস্করণ&year=2024
+- 10 Minute School Bangla 2nd all-board 2016: https://10minuteschool.com/content/ssc-bangla-2nd-paper-all-board-question-solution-2016/
