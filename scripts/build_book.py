@@ -79,8 +79,8 @@ styles.add(ParagraphStyle(
 
 def inline(s):
     s = escape(s.strip())
-    s = re.sub(r"\\*\\*(.+?)\\*\\*", r"<b>\\1</b>", s)
-    s = re.sub(r"(?<!\\*)\\*([^*]+?)\\*(?!\\*)", r"<i>\\1</i>", s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\\1</b>", s)
+    s = re.sub(r"(?<!\*)\*([^*]+?)\*(?!\*)", r"<i>\\1</i>", s)
     s = re.sub(r"`(.+?)`", r"<font name='Book'>\\1</font>", s)
     return s
 
@@ -168,6 +168,10 @@ class BookDocTemplate(BaseDocTemplate):
             topPadding=0, bottomPadding=0
         )
         self.addPageTemplates([PageTemplate(id="book", frames=[frame], onPage=self.decorate)])
+        self._heading_count = 0
+
+    def beforeDocument(self):
+        self._heading_count = 0
 
     def decorate(self, canvas, doc):
         w, h = A4
@@ -189,17 +193,11 @@ class BookDocTemplate(BaseDocTemplate):
     def afterFlowable(self, flowable):
         if isinstance(flowable, Paragraph) and flowable.style.name == "H1x":
             text = flowable.getPlainText()
-            key = "section-%d" % self.seq.nextf("heading")
+            self._heading_count += 1
+            key = "section-%d" % self._heading_count
             self.canv.bookmarkPage(key)
             self.canv.addOutlineEntry(text, key, 0, 0)
             self.notify("TOCEntry", (0, text, self.page, key))
-
-class Counter:
-    def __init__(self):
-        self.n = 0
-    def nextf(self, _name):
-        self.n += 1
-        return self.n
 
 def main():
     toc = TableOfContents()
@@ -249,7 +247,6 @@ def main():
         author="Sanjoy Datta",
         subject="বাংলা ইউনিকোড ফন্টে প্রস্তুত বিষয়ভিত্তিক সাজেশন ও উত্তরবই"
     )
-    doc.seq = Counter()
     doc.multiBuild(story)
     print(f"Created {OUT} ({OUT.stat().st_size} bytes)")
 
