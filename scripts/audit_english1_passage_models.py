@@ -65,7 +65,7 @@ for n in unseen:
     if len(rows) != 5:
         errors.append(f"Unseen Model {n}: matching table must have 5 rows")
     for line in rows:
-        if not re.search(r"\(i{1,3}|iv|v\)", line) or not re.search(r"\([p-t]\)", line):
+        if not re.search(r"\((?:i{1,3}|iv|v)\)", line) or not re.search(r"\([p-t]\)", line):
             errors.append(f"Unseen Model {n}: malformed matching row: {line}")
     match_answers = re.findall(r"\(([a-e])\)-\((i{1,3}|iv|v)\)-\(([p-t])\)", matching)
     if len(match_answers) != 5 or len({a for a, _, _ in match_answers}) != 5 or len({b for _, b, _ in match_answers}) != 5 or len({c for _, _, c in match_answers}) != 5:
